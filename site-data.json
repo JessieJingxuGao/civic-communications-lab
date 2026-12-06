@@ -20,7 +20,9 @@
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-05 20:38 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
-    "post_ordering": "editorial_recommendation_by_category_with_optional_recorded_views_sort"
+    "post_ordering": "editorial_recommendation_by_category_with_optional_recorded_views_sort",
+    "share_post_count": 28,
+    "community_post_count": 9
   },
   "navigation": [
     {
@@ -35,7 +37,7 @@
     },
     {
       "id": "thanks",
-      "label": "感谢跨社群支持",
+      "label": "跨社群支持",
       "href": "thanks.html"
     },
     {
@@ -62,7 +64,6 @@
         "2129027948925555128",
         "2129129611997155797",
         "2129277954030973087",
-        "2129401479224303978",
         "2129003446439211404",
         "2128826932359782863"
       ]
@@ -87,9 +88,7 @@
         "2129292089414611103",
         "2129297460233408865",
         "2129322419466752213",
-        "2129325713299841211",
-        "2129088964481196152",
-        "2129345396900327719"
+        "2129088964481196152"
       ]
     },
     {
@@ -106,12 +105,8 @@
       "label": "通勤与语言安全",
       "post_ids": [
         "2128961118282346500",
-        "2128278157702901782",
-        "2129061719028781308",
         "2128199753993478343",
-        "2129332359329649136",
-        "2129387197996429609",
-        "2129325713299841211"
+        "2129332359329649136"
       ]
     },
     {
@@ -125,21 +120,6 @@
         "2129026331862008143",
         "2129257264410153339",
         "2129338782310654169"
-      ]
-    },
-    {
-      "id": "thanks",
-      "label": "跨社群支持",
-      "post_ids": [
-        "2129290058700406826",
-        "2129326704438980941",
-        "2129061719028781308",
-        "2128278157702901782",
-        "2129325713299841211",
-        "2129387197996429609",
-        "2129345396900327719",
-        "2129346635608052094",
-        "2129401479224303978"
       ]
     }
   ],
@@ -1316,8 +1296,8 @@
     }
   },
   "thanks": {
-    "title": "请向跨社群支持者表达感谢",
-    "subtitle": "感谢他们公开声援、到场支持与推动实际援助。点开原帖留言致谢，也继续跟进后续行动。",
+    "title": "请转发跨社群支持",
+    "subtitle": "转发具体的声援与行动，也向支持者表达感谢。按社群筛选，查看他们为谁发声、提出了什么要求。",
     "intro": "他们已公开声援家属、要求追责或推动通勤安全。",
     "reader_action": "查看原帖或发言，点赞、留言、转发或关注，感谢具体支持，也继续跟进后续行动。",
     "supporters": [
@@ -1459,9 +1439,9 @@
       {
         "id": "gc22gc",
         "post_id": "2129401479224303978",
-        "name": "Grace Chong",
+        "name": "Grace Chong · 视频转发者",
         "role": "Bannon’s WarRoom 财务与运营负责人",
-        "summary": "转发 TikTok 创作者 accountabilitybestie 的视频；讲述者为梁案表达愤怒，要求社区正视暴力，并追问黑人议员党团的公共资源使用。",
+        "summary": "转发黑人创作者 accountabilitybestie 的视频：她为梁杰才发声，要求自己的社群正视暴力，并追问黑人议员党团如何使用公共资源。",
         "source_kind": "x_post",
         "source_url": "https://x.com/gc22gc/status/2129401479224303978",
         "profile_url": "https://x.com/gc22gc",
@@ -1486,44 +1466,50 @@
     ],
     "groups": [
       {
-        "id": "jewish-solidarity",
-        "title": "犹太社群 · 彼此声援",
+        "id": "jewish",
+        "title": "犹太社群",
         "supporter_ids": [
           "MarkTreyger718",
           "Lynn4NYC"
         ]
       },
       {
-        "id": "equal-protection",
-        "title": "不同受害者 · 同等保护",
-        "supporter_ids": [
-          "RepGraceMeng",
-          "nc-asian-alliance"
-        ]
-      },
-      {
-        "id": "indian-solidarity",
-        "title": "印度裔支持者 · 安全通勤",
+        "id": "indian",
+        "title": "印度裔支持者",
         "supporter_ids": [
           "jenifer-rajkumar",
           "sarithaforny"
         ]
       },
       {
-        "id": "riders-civil-rights",
-        "title": "乘客与民权组织 · 后续行动",
+        "id": "black-voices",
+        "title": "黑人创作者声援",
         "supporter_ids": [
-          "kirsten-john-foy",
-          "passengers-united"
+          "gc22gc"
         ]
       },
       {
-        "id": "public-solidarity",
-        "title": "跨社群声音 · 到场与传播",
+        "id": "asian",
+        "title": "亚裔跨社群倡议",
+        "supporter_ids": [
+          "RepGraceMeng",
+          "nc-asian-alliance"
+        ]
+      },
+      {
+        "id": "riders-rights",
+        "title": "乘客与民权组织",
+        "supporter_ids": [
+          "passengers-united",
+          "kirsten-john-foy"
+        ]
+      },
+      {
+        "id": "public",
+        "title": "公众与民选代表",
         "supporter_ids": [
           "chrismccreight",
-          "BehizyTweets",
-          "gc22gc"
+          "BehizyTweets"
         ]
       }
     ],
@@ -1545,7 +1531,20 @@
         "text": "共同监督执行：法律及心理援助持续到位，30 / 60 / 90 天回看承诺。"
       }
     ],
-    "boundary_note": "上方列出已公开声援者；这 4 项为进一步协作建议，尚非各方联合承诺。"
+    "boundary_note": "上方列出已公开声援者；这 4 项为进一步协作建议，尚非各方联合承诺。",
+    "recommended_supporter_ids": [
+      "MarkTreyger718",
+      "jenifer-rajkumar",
+      "RepGraceMeng",
+      "passengers-united",
+      "chrismccreight",
+      "gc22gc",
+      "BehizyTweets",
+      "Lynn4NYC",
+      "sarithaforny",
+      "nc-asian-alliance",
+      "kirsten-john-foy"
+    ]
   },
   "context_notes": {
     "jurisdiction": "市长 / NYPD：巡防、响应和翻译。\n州长 / MTA：设施、运营与安全投入。\n州议会：未成年人严重暴力的法律改革。",
@@ -1925,31 +1924,22 @@
     "2128958397215076633",
     "2129014631012114730",
     "2129231981661602054",
-    "2128278157702901782",
-    "2129290058700406826",
     "2129411754707030497",
     "2129404794133491809",
     "2129277954030973087",
     "2129054632655945997",
     "2129322419466752213",
-    "2129061719028781308",
     "2129205649670295770",
     "2129041772709810541",
-    "2129326704438980941",
     "2128199753993478343",
     "2129003446439211404",
-    "2129401479224303978",
     "2129257264410153339",
     "2129026331862008143",
-    "2129325713299841211",
     "2129332359329649136",
-    "2129345396900327719",
-    "2129387197996429609",
     "2129088964481196152",
     "2129338782310654169",
     "2128826932359782863",
     "2129000158985658532",
-    "2129346635608052094",
     "2128871263351296134"
   ],
   "media_coverage": {
