@@ -6,7 +6,7 @@ This repository brings source-based research into readable, shareable public res
 
 ## Current project
 
-**The march is over. The work is not.** — 游行结束了，问责还没有
+**The march is over. The work is not.** — 游行结束了，真正的工作还没有结束
 
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
