@@ -86,7 +86,7 @@
     document.getElementById('page-content').innerHTML=intro(monitor.meta.title,monitor.meta.subtitle)+`
       <div class="monitor-status${late||monitor.meta.status==='error'?' is-delayed':''}"><div><strong>${monitor.meta.schedule_active?'每 '+monitor.meta.interval_hours+' 小时检查':'定时检查待启用'}</strong><span>${status}</span></div><p>最近核查 ${time(monitor.meta.last_checked_at)} · 纽约时间</p></div>
       <div class="post-filters" role="group" aria-label="按发布者筛选动态">${filters}</div>
-      <div class="post-tools monitor-tools"><p class="post-count" id="monitor-count" role="status" aria-live="polite"></p><div class="monitor-selects"><label class="post-sort" for="monitor-type">表态<select id="monitor-type"><option value="all">全部类型</option>${Object.entries(actions).map(([id,label])=>`<option value="${id}">${label}</option>`).join('')}</select></label><label class="post-sort" for="monitor-sort">排序<select id="monitor-sort"><option value="newest">最新发布</option><option value="views">浏览量优先</option></select></label></div></div>
+      <div class="post-tools monitor-tools"><p class="post-count" id="monitor-count" role="status" aria-live="polite"></p><div class="monitor-selects"><label class="post-sort" for="monitor-type">表态<select id="monitor-type"><option value="all">全部类型</option>${Object.entries(actions).map(([id,label])=>`<option value="${id}">${label}</option>`).join('')}</select></label><label class="post-sort" for="monitor-sort">排序<select id="monitor-sort"><option value="views">浏览量优先</option><option value="newest">最新发布</option></select></label></div></div>
       <div class="card-grid" id="monitor-list">${newest.map(card).join('')}</div><p class="monitor-empty" id="monitor-empty" hidden>本次收录中暂无此类表态。</p>
       <details class="context-details monitor-scope"><summary>监测范围与最近核查</summary><div><p>${esc(monitor.meta.check_note)}</p><p>时间均为纽约时间；浏览量为核查时快照。检索未发现，不等于当事人没有发声。</p><p>本轮已核查 ${checked} / ${monitor.sources.length} 组来源。</p><ul>${monitor.sources.map(s=>`<li><strong>${esc(s.name)}</strong><span>${s.status==='checked'?'已核查 '+stamp(s.last_checked_at):s.status==='unavailable'?'暂未能核查':s.last_checked_at?'已初查 · 待补查':'待核查'}</span>${s.note?`<small>${esc(s.note)}</small>`:''}</li>`).join('')}</ul></div></details>`;
     let kind='all';
@@ -190,7 +190,7 @@
       ...categoryOrder.flatMap(id=>categories.get(id)?.post_ids||[]),
       ...sharePosts.keys()
     ])].filter(id=>sharePosts.has(id)&&!communityPostIds.has(id));
-    let sortMode='recommended',activeFilter='all';
+    let sortMode='views',activeFilter='all';
     const viewCount=id=>{
       const p=sharePosts.get(id);
       if(Number.isFinite(p?.views_snapshot))return p.views_snapshot;
@@ -207,7 +207,7 @@
         else container.insertBefore(card,before);
       });
     };
-    const sortControl='<label class="post-sort" for="post-sort">排序<select id="post-sort" aria-label="帖子排序"><option value="recommended">综合推荐</option><option value="views">浏览量优先</option></select></label>';
+    const sortControl='<label class="post-sort" for="post-sort">排序<select id="post-sort" aria-label="帖子排序"><option value="views">浏览量优先</option><option value="recommended">综合推荐</option></select></label>';
     const postCategories=id=>{
       const ids=[...(membership.get(id)||[])];
       return ids.sort((a,b)=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b));
@@ -291,6 +291,7 @@
         if(updateHash)history.replaceState(null,'',filter==='all'?'#posts':'#filter-'+filter);
         if(trackEvent)track('filter_click',{filter_id:filter,visible_count:visible,total_count:cards.length});
       };
+      setShareFilter('all');
     }
     if(page==='thanks') {
       setCommunityFilter=(filter,{updateHash=false,trackEvent=false}={})=>{

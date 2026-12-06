@@ -20,7 +20,7 @@
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-05 22:26 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
-    "post_ordering": "editorial_recommendation_by_category_with_optional_recorded_views_sort",
+    "post_ordering": "recorded_views_descending_by_default_with_optional_editorial_recommendation",
     "share_post_count": 32,
     "community_post_count": 13,
     "latest_content_check_at": "2026-12-06T06:28:02Z"
