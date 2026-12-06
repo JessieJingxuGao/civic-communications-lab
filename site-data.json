@@ -8,64 +8,42 @@
     "as_of_date": "2026-12-05",
     "metrics_checked": "2026-12-05 19:14 PT",
     "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
-    "post_count": 30,
+    "post_count": 32,
     "timeline_event_count": 24,
     "milestone_count": 9,
     "layout": {
-      "single_page": true,
+      "single_page": false,
       "shared_header": true,
-      "navigation_mode": "tabs",
-      "tab_count": 6
+      "navigation_mode": "pages",
+      "page_count": 4
     },
     "title_en": "The march is over. The work is not.",
     "share_template_languages": [
       "zh",
       "en"
     ],
-    "x_links_updated": "2026-12-05 20:08 PT"
+    "x_links_updated": "2026-12-05 20:16 PT"
   },
   "navigation": [
     {
-      "id": "accountability",
-      "label": "政府与司法",
-      "module": "posts",
-      "category_ids": [
-        "government",
-        "justice"
-      ]
-    },
-    {
-      "id": "support",
-      "label": "声援与安全",
-      "module": "posts",
-      "category_ids": [
-        "awareness",
-        "family",
-        "safety"
-      ]
-    },
-    {
-      "id": "media",
-      "label": "媒体责任",
-      "module": "posts",
-      "category_ids": [
-        "media"
-      ]
-    },
-    {
-      "id": "timeline",
-      "label": "时间线",
-      "module": "timeline"
+      "id": "share",
+      "label": "请转发支持",
+      "href": "index.html"
     },
     {
       "id": "thanks",
-      "label": "感谢支持",
-      "module": "thanks"
+      "label": "感谢跨社群支持",
+      "href": "thanks.html"
     },
     {
-      "id": "milestones",
-      "label": "附录清单",
-      "module": "milestones"
+      "id": "timeline",
+      "label": "回顾案件时间线",
+      "href": "timeline.html"
+    },
+    {
+      "id": "literacy",
+      "label": "谁负责，找谁办",
+      "href": "literacy.html"
     }
   ],
   "post_categories": [
@@ -96,7 +74,8 @@
       "post_ids": [
         "2129292089414611103",
         "2129088964481196152",
-        "2129297460233408865"
+        "2129297460233408865",
+        "2129322419466752213"
       ]
     },
     {
@@ -138,7 +117,8 @@
         "2129346635608052094",
         "2129326704438980941",
         "2129061719028781308",
-        "2129387197996429609"
+        "2129387197996429609",
+        "2129345396900327719"
       ]
     }
   ],
@@ -842,6 +822,54 @@
         "zh": "感谢 Passengers United 在梁案后以中英文邀请大家讨论地铁安全。请关注并参与线上论坛，让乘客、交通员工和应急人员共同推动安全改进。#JusticeForJacky",
         "en": "Thank you, Passengers United, for bringing riders, transit workers and responders together after Jacky’s death. Join the online forum and help turn this discussion into safer subways for everyone. #JusticeForJacky"
       }
+    },
+    {
+      "id": "2129322419466752213",
+      "name": "Mario Nawfal",
+      "role": "新闻聚合与 X 节目主持人",
+      "title": "让更多人看见跨桥游行",
+      "detail": "转发布鲁克林大桥游行视频，介绍梁杰才与家属的处境，扩大“为 Jacky 争取正义”的声量；视频标注来自现场记者 Oliya Scootercaster。",
+      "views": "87.4 万",
+      "x_views_display": "873.8K",
+      "url": "https://x.com/MarioNawfal/status/2129322419466752213",
+      "profile": "https://x.com/MarioNawfal",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness"
+      ],
+      "metrics_checked": "2026-12-05 20:16 PT",
+      "posted_date": "2026-12-05",
+      "additional_sources": [
+        {
+          "label": "现场记者的视频原帖",
+          "url": "https://x.com/ScooterCasterNY/status/2129303512559632753"
+        }
+      ],
+      "share_templates": {
+        "zh": "让更多人看见这场为 Jacky 发声的游行。感谢记录和传播现场的人；请继续关注家属、案件进展与地铁安全，让游行后的问责持续下去。#JusticeForJacky",
+        "en": "Help more people see this march for Jacky. Thank you to those documenting and sharing it. Keep following the family, the cases and subway safety. The march is over. The work is not. #JusticeForJacky"
+      }
+    },
+    {
+      "id": "2129345396900327719",
+      "name": "George · @BehizyTweets",
+      "role": "保守派政治评论账号",
+      "title": "感谢看见和平声援的人",
+      "detail": "引用 Mario 的游行视频，称赞参与者和平有序、展示美国国旗，并向亚裔美国人表达支持；这条适合回应善意、感谢扩大声量。",
+      "views": "55.3 万",
+      "x_views_display": "553,191",
+      "url": "https://x.com/BehizyTweets/status/2129345396900327719",
+      "profile": "https://x.com/BehizyTweets",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ],
+      "metrics_checked": "2026-12-05 20:16 PT",
+      "posted_date": "2026-12-05",
+      "share_templates": {
+        "zh": "感谢 George 看见并支持这场为 Jacky 发声的和平游行。欢迎更多人持续关注家属、司法进展和所有人的通勤安全，让这份支持延续下去。#JusticeForJacky",
+        "en": "Thank you, George, for recognizing this peaceful march for Jacky. Please keep standing with the family and following the cases. Safe rides home for all should unite us beyond this march. #JusticeForJacky"
+      }
     }
   ],
   "headline_demands": [
@@ -1243,7 +1271,7 @@
   },
   "thanks": {
     "title": "请向跨社群支持者表达感谢",
-    "subtitle": "他们已经公开声援｜犹太社群、印度裔个人、民权组织、乘客与移民社区",
+    "subtitle": "回应善意，感谢传播与实际行动；一起把安全诉求延续下去。",
     "intro": "感谢他们为 Jacky、家属与社区安全公开发声",
     "reader_action": "点开 X 原帖点赞、留言或转发致谢；也可关注支持者主页，继续跟进后续行动。",
     "supporters": [
@@ -1371,9 +1399,26 @@
         "source_note": "现场发言 · 未核实相关 X 原帖",
         "identity_url": "https://thearcofjustice.com/about-us/",
         "x_links_checked": "2026-12-05 20:08 PT"
+      },
+      {
+        "id": "BehizyTweets",
+        "post_id": "2129345396900327719",
+        "name": "George · @BehizyTweets",
+        "role": "保守派政治评论账号",
+        "summary": "引用 Mario 的游行视频，称赞参与者和平有序、展示美国国旗，并向亚裔美国人表达支持；这条适合回应善意、感谢扩大声量。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/BehizyTweets/status/2129345396900327719",
+        "profile_url": "https://x.com/BehizyTweets"
       }
     ],
     "groups": [
+      {
+        "id": "public-solidarity",
+        "title": "更多公众声援：看见和平行动，传递善意",
+        "supporter_ids": [
+          "BehizyTweets"
+        ]
+      },
       {
         "id": "jewish-solidarity",
         "title": "犹太社群：互相声援已有行动",
@@ -1499,5 +1544,452 @@
     "taaf_support": "https://x.com/taaforg/status/2128958397215076633",
     "aaldef": "https://www.aaldef.org/press-release/aaldef-statement-on-the-nyc-subway-attack-on-jacky-jie-cai-liang/",
     "uca": "https://x.com/ucasocial/status/2129036593025400891"
-  }
+  },
+  "literacy": {
+    "title": "谁负责，谁能帮忙？",
+    "subtitle": "认识政府、司法、社区组织与传播者，把具体要求交给有权限的人。",
+    "verified_date": "2026-12-05",
+    "groups": [
+      {
+        "id": "government",
+        "title": "公共安全与政策：先找能落实的人",
+        "items": [
+          {
+            "id": "city-government",
+            "name": "市长办公室与市议会",
+            "people": "Zohran Mamdani 是纽约市长，Julie Menin 是市议会议长，Susan Zhuang（庄文怡）是第43选区市议员。",
+            "role": "市长领导市政府行政工作并提出和执行预算，市议会通过地方法律、审议预算并监督市府部门。",
+            "ask": "向市长要求跨部门安全与语言服务方案，向议长及市议员要求预算审查、监督听证和公开执行进度。",
+            "limit": "市长和市议会不能替法院定罪判刑，也不能单方面修改州法规定的刑事责任年龄。",
+            "sources": [
+              {
+                "label": "纽约市官方：现任市长与意见渠道",
+                "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01226"
+              },
+              {
+                "label": "市议会：Julie Menin 的2026任职记录",
+                "url": "https://legistar.council.nyc.gov/PersonDetail.aspx?GUID=E58D6961-45B8-4F49-BF97-9B43E6CF9C28&ID=259825"
+              },
+              {
+                "label": "Susan Zhuang 官方议员页",
+                "url": "https://council.nyc.gov/district-43/"
+              },
+              {
+                "label": "市长与市议会的预算分工",
+                "url": "https://council.nyc.gov/budget/process/"
+              },
+              {
+                "label": "市议会的立法与听证程序",
+                "url": "https://council.nyc.gov/legislation/"
+              }
+            ]
+          },
+          {
+            "id": "nypd",
+            "name": "纽约市警察局（NYPD）",
+            "people": "相关执行人员包括交通警察局、辖区警员及承办案件的调查人员。",
+            "role": "NYPD 负责纽约市地铁巡防和警务，调查部门负责调查犯罪、寻找嫌疑人并为检方收集证据。",
+            "ask": "要求说明案发响应、证据保全、夜间巡防及家属沟通的时间线，并公布语言服务和警务改进措施。",
+            "limit": "警方负责调查与执法，不能决定最终定罪和刑罚，初步调查判断也不是法院裁决。",
+            "sources": [
+              {
+                "label": "NYPD 交通警察局职责",
+                "url": "https://www.nyc.gov/site/nypd/bureaus/transit-housing/transit.page"
+              },
+              {
+                "label": "NYPD 调查部门职责",
+                "url": "https://www.nyc.gov/site/nypd/bureaus/investigative/investigative-landing.page"
+              },
+              {
+                "label": "NYPD 语言服务安排",
+                "url": "https://www.nyc.gov/site/nypd/bureaus/administrative/equity-inclusion.page"
+              },
+              {
+                "label": "法院说明：刑事案件各阶段",
+                "url": "https://www.nycourts.gov/help/criminal/basic-steps-criminal-case"
+              }
+            ]
+          },
+          {
+            "id": "mta-governor",
+            "name": "MTA 与纽约州长",
+            "people": "Kathy Hochul 是纽约州长，MTA 是州级公共机构，其董事会任命依法涉及州长、州参议院及地方推荐程序。",
+            "role": "MTA 负责地铁运营和设施，州长通过任命、资金和州级政策影响其治理，并可支持地铁治安投入。",
+            "ask": "向 MTA 追问监控与求助设备可用率、故障整改和夜间服务，向州长追问资金落实及与市府的协同进度。",
+            "limit": "MTA 不等于 NYPD，地铁主要警务由 NYPD 承担，州长与 MTA 也不能替检方起诉或替法院判案。",
+            "sources": [
+              {
+                "label": "Kathy Hochul 州长官方介绍",
+                "url": "https://www.governor.ny.gov/about-governor-hochul"
+              },
+              {
+                "label": "州法：MTA 的性质与任命程序",
+                "url": "https://www.nysenate.gov/legislation/laws/PBA/1263"
+              },
+              {
+                "label": "MTA：纽约市交通运营与设施",
+                "url": "https://capitaldashboard.mta.info/transit-services"
+              },
+              {
+                "label": "MTA 安全报告：与 NYPD 及州长的分工",
+                "url": "https://www.mta.info/document/168406"
+              }
+            ]
+          },
+          {
+            "id": "state-legislature",
+            "name": "纽约州议会：参议院与众议院",
+            "people": "John C. Liu（刘醇逸）是纽约州第16选区参议员，Jenifer Rajkumar 是第38选区州众议员。",
+            "role": "州议员可提出法案和开展听证，州参众两院与州长依宪法程序共同制定或修改州法。",
+            "ask": "要求对未成年人严重暴力案件的年龄门槛、审理程序和处置规则举行听证，并公开法案编号、证据依据与实施评估。",
+            "limit": "一名议员的表态或市议会决议不等于州法已经改变，修法也不能由市长或州长单方面完成。",
+            "sources": [
+              {
+                "label": "John C. Liu 官方参议员页",
+                "url": "https://www.nysenate.gov/senators/john-c-liu/about"
+              },
+              {
+                "label": "Jenifer Rajkumar 官方州众议员页",
+                "url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/"
+              },
+              {
+                "label": "州参议院：法案如何成为法律",
+                "url": "https://www.nysenate.gov/how-bill-becomes-law"
+              },
+              {
+                "label": "州宪法：签署、否决及推翻否决",
+                "url": "https://www.nysenate.gov/legislation/laws/CNS/A4S7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "justice",
+        "title": "司法程序：区分调查、起诉与裁判",
+        "items": [
+          {
+            "id": "brooklyn-da",
+            "name": "布鲁克林地区检察官办公室（Brooklyn DA）",
+            "people": "Eric Gonzalez 是布鲁克林地区检察官，其办公室已就本案17岁被告的刑事追诉发布正式声明。",
+            "role": "地区检察官办公室评估证据、提出刑事指控并进行公诉，本案相关重罪指控由检方向大陪审团提交。",
+            "ask": "要求说明依法可披露的指控与升级条件、仇恨动机调查进展和家属联络安排，并持续核对正式公告。",
+            "limit": "检方提出的指控不等于定罪，大陪审团决定是否提出起诉书，最终裁判与刑罚由司法程序决定。",
+            "sources": [
+              {
+                "label": "Brooklyn DA：2026年12月4日本案声明",
+                "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+              },
+              {
+                "label": "纽约州法院：大陪审团的职责",
+                "url": "https://www.nycourts.gov/help/criminal/preliminary-hearing-and-grand-jury"
+              },
+              {
+                "label": "纽约州法院：审判与量刑",
+                "url": "https://www.nycourts.gov/help/criminal/basic-steps-criminal-case"
+              }
+            ]
+          },
+          {
+            "id": "law-department-family-court",
+            "name": "纽约市法律局家庭法院部门",
+            "people": "承办人员是市法律局的公诉律师，机构英文名为 Family Court Division，不能与家庭法院法官混为一谈。",
+            "role": "该部门调查并依法提起家庭法院的少年违法案件，包括从刑事法院少年庭移送而来的案件。",
+            "ask": "要求承办部门在法定范围内说明少年案件的处理阶段、受害者联络与援助安排，以及其向法院提出的处置建议。",
+            "limit": "该部门属于公诉方而不是裁判方，是否认定违法及采取何种少年处置由家庭法院依法决定，案件资料公开也受限制。",
+            "sources": [
+              {
+                "label": "市法律局：家庭法院部门职责",
+                "url": "https://www.nyc.gov/site/familycourtdivision/about/about.page"
+              },
+              {
+                "label": "市法律局：家庭法院程序与受害者联络",
+                "url": "https://www.nyc.gov/site/familycourtdivision/juvenile-delinquency/process-terminology.page"
+              },
+              {
+                "label": "市法律局：少年案件审理与处置阶段",
+                "url": "https://www.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page"
+              },
+              {
+                "label": "纽约州法院：家庭法院记录查阅规则",
+                "url": "https://www.nycourts.gov/new-york-city-family-court/records"
+              }
+            ]
+          },
+          {
+            "id": "courts",
+            "name": "法院：刑事法院少年庭与家庭法院",
+            "people": "案件由承办法官依法审理，刑事案件在适用时由陪审团裁定是否有罪，家庭法院少年案件由法官裁判。",
+            "role": "法院依据年龄、罪名、证据和现行法处理程序争议、审理案件，并在认定责任后裁定刑罚或少年处置。",
+            "ask": "向法院查询依法可公开的庭期、程序说明和裁判信息，将是否依证据和法定程序办案作为跟进重点。",
+            "limit": "不同年龄与罪名适用不同程序，法院不能因舆论要求跳过现行法，家庭法院记录也并非对公众无限制开放。",
+            "sources": [
+              {
+                "label": "纽约州法院：Raise the Age 与少年庭",
+                "url": "https://www.nycourts.gov/help/criminal/raise-age-rta"
+              },
+              {
+                "label": "纽约州法院：16至17岁重罪案件的移送规则",
+                "url": "https://www.nycourts.gov/help/criminal/adolescent-offenders"
+              },
+              {
+                "label": "纽约州法院：刑事审判与量刑",
+                "url": "https://www.nycourts.gov/help/criminal/basic-steps-criminal-case"
+              },
+              {
+                "label": "纽约州法院：家庭法院裁判和公开规则",
+                "url": "https://www.nycourts.gov/courts/9th-judicial-district/9jd-family-court-frequently-asked-questions-faqs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "federal",
+        "title": "联邦层面：家属协助与政策推动",
+        "items": [
+          {
+            "id": "federal-lawmakers",
+            "name": "联邦国会议员办公室",
+            "people": "Grace Meng（孟昭文）代表纽约州第6国会选区，Hakeem Jeffries 代表第8国会选区，两人均为联邦众议员。",
+            "role": "联邦议员参与联邦立法，并可在获得必要授权后替选民向联邦机构查询个案、争取及时答复。",
+            "ask": "如议员承诺协助家属赴美，可追问办理进度与联邦机构回复，并要求说明防仇恨和暴力预防政策支持。",
+            "limit": "议员办公室可以协助但不能保证签证获批，也不能指挥州法院定罪、决定州案刑罚或代替执法机构认定仇恨犯罪。",
+            "sources": [
+              {
+                "label": "Grace Meng 官方职务介绍",
+                "url": "https://meng.house.gov/about-0"
+              },
+              {
+                "label": "Hakeem Jeffries 官方职务介绍",
+                "url": "https://jeffries.house.gov/about/"
+              },
+              {
+                "label": "Grace Meng：联邦机构个案协助范围",
+                "url": "https://meng.house.gov/services/help-federal-agency"
+              },
+              {
+                "label": "Hakeem Jeffries：协助范围与结果限制",
+                "url": "https://jeffries.house.gov/serving-you/help-with-a-federal-agency/"
+              },
+              {
+                "label": "美国众议院：议员与联邦立法职责",
+                "url": "https://www.house.gov/the-house-explained"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "community-support",
+        "title": "社区组织与家属律师：连接资源、协同行动",
+        "items": [
+          {
+            "id": "taaf",
+            "name": "TAAF｜亚裔美国人基金会",
+            "people": "本案的公益法律援助通过律师 Jennifer Wu 对接。",
+            "role": "支持受害者、连接法律资源并推动社区安全，本案已为家属对接公益律师。",
+            "ask": "可询问家属认可的援助渠道、语言协助及后续支持进展。",
+            "limit": "TAAF 能协调资源和倡议，不能指挥警方、决定起诉或拨付政府预算。",
+            "sources": [
+              {
+                "label": "官方安全工作介绍",
+                "url": "https://www.taaf.org/our-work/safety"
+              },
+              {
+                "label": "本案法律援助声明",
+                "url": "https://x.com/taaforg/status/2128958397215076633"
+              }
+            ]
+          },
+          {
+            "id": "jennifer-wu",
+            "name": "Jennifer Wu｜家属公益律师",
+            "people": "Jennifer Wu 是 Groombridge, Wu, Baughman & Stone 律所合伙人及 TAAF 法律网络共同主席。",
+            "role": "代表家属维护权益，协助理解司法程序并与相关机构沟通。",
+            "ask": "可请其说明家属认可的支持方式及获家属授权公开的案件进展。",
+            "limit": "她代表家属利益，不能决定刑事罪名、判决或修改法律。",
+            "sources": [
+              {
+                "label": "TAAF 对本案律师身份的说明",
+                "url": "https://x.com/taaforg/status/2128958397215076633"
+              },
+              {
+                "label": "NYU 对其公益法律工作的介绍",
+                "url": "https://www.law.nyu.edu/news/Jennifer-wu-patent-litigation-anti-asian-violence"
+              },
+              {
+                "label": "本案采访与家属诉求",
+                "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+              }
+            ]
+          },
+          {
+            "id": "jcrc-ny",
+            "name": "JCRC-NY｜纽约犹太社区关系委员会",
+            "people": "Mark Treyger 是组织首席执行官，并已公开声援 Jacky 与亚裔社区。",
+            "role": "联系犹太社区与其他社群，促进共同安全议题上的沟通和合作。",
+            "ask": "可请其召集跨社群声援、转达共同安全诉求，并一起跟进政府承诺。",
+            "limit": "Treyger 此处以社区组织负责人发声，不能代政府执法，也不能代表所有犹太人。",
+            "sources": [
+              {
+                "label": "官方使命与职责",
+                "url": "https://www.jcrcny.org/about-us/"
+              },
+              {
+                "label": "官方人员名单",
+                "url": "https://www.jcrcny.org/about-us/staff/"
+              },
+              {
+                "label": "Treyger 声援原帖",
+                "url": "https://x.com/MarkTreyger718/status/2129290058700406826"
+              }
+            ]
+          },
+          {
+            "id": "passengers-united",
+            "name": "Passengers United｜乘客权益组织",
+            "people": "Charlton D’souza 是组织创会主席。",
+            "role": "由乘客推动公共交通安全、可及性和公平，向 MTA 与政府反映通勤者需求。",
+            "ask": "可提交具体车站、时段与安全问题，请其汇总诉求并跟进 MTA 和市府回应。",
+            "limit": "它是倡议组织，不运营地铁，也不能调派警力或承诺维修时间。",
+            "sources": [
+              {
+                "label": "组织官方介绍",
+                "url": "https://www.passengersunited.org/"
+              },
+              {
+                "label": "官方团队介绍",
+                "url": "https://www.passengersunited.org/meet-our-team.html"
+              },
+              {
+                "label": "本案后地铁安全论坛邀请",
+                "url": "https://x.com/PassengersUnite/status/2129387197996429609"
+              }
+            ]
+          },
+          {
+            "id": "arc-of-justice",
+            "name": "The Arc of Justice｜民权组织",
+            "people": "Kirsten John Foy 是组织创办人，并在本案集会发言。",
+            "role": "组织反暴力与民权行动，Foy 在本案呼吁投入受害者创伤支持及青少年暴力预防。",
+            "ask": "可请其连接社区伙伴，推动创伤支持与暴力预防的资金及实施计划。",
+            "limit": "它能组织倡议和监督，政府拨款与具体公共服务仍须由有权限的机构落实。",
+            "sources": [
+              {
+                "label": "组织官方介绍",
+                "url": "https://thearcofjustice.com/about-us/"
+              },
+              {
+                "label": "FOX5 集会发言录像",
+                "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s"
+              }
+            ]
+          },
+          {
+            "id": "nc-asian-coalition",
+            "name": "北卡亚裔联盟｜NC Asian American Coalition",
+            "people": "本案声明以组织名义署名，未列个人发言代表。",
+            "role": "推动北卡亚裔公共政策参与，并把 Jacky 与 Iryna Zarutska 的遇害连接为共同通勤安全诉求。",
+            "ask": "可邀请其共同追问交通安全方案、执行时间表与政府回应，并扩大跨地区声援。",
+            "limit": "它是社区倡议组织，不能代表纽约执法机关，也无权决定本案司法处理。",
+            "sources": [
+              {
+                "label": "组织官网",
+                "url": "https://www.ncaacoalition.org/"
+              },
+              {
+                "label": "12月5日组织署名声明",
+                "url": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "media-and-amplifiers",
+        "title": "媒体与转发者：先辨认信息来自哪里",
+        "items": [
+          {
+            "id": "media",
+            "name": "新闻报道、观点评论与个人转发",
+            "people": "ABC7 的 CeFaan Kim 是采访记者，NYPostOpinion 发布评论，Bill Ackman 等个人账号则发表评论或转发。",
+            "role": "记者采访核实，评论者表达判断，个人转发扩大传播，三者在同一事件中的信息角色不同。",
+            "ask": "向新闻机构要求来源、准确表述和更正，向评论者或转发者要求附原文、区分事实与观点并同步更正。",
+            "limit": "报道和热度都不能代替司法认定，评论与转发也不等于新增证据或政府承诺。",
+            "sources": [
+              {
+                "label": "ABC7 记者采访检察官",
+                "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+              },
+              {
+                "label": "NYPostOpinion 评论帖",
+                "url": "https://x.com/NYPostOpinion/status/2129003446439211404"
+              },
+              {
+                "label": "Bill Ackman 个人评论帖",
+                "url": "https://x.com/BillAckman/status/2129219784432623783"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "share_sections": [
+    {
+      "id": "government",
+      "title": "承诺不能止于致哀",
+      "subtitle": "回应迟缓、选择性关注与承诺兑现",
+      "description": "追问市长与各级官员：何时回应、把谁放在优先位置，承诺之后做了什么。",
+      "category_ids": [
+        "government"
+      ]
+    },
+    {
+      "id": "justice",
+      "title": "严重暴力必须追责",
+      "subtitle": "完整调查、成人审理诉求与家长责任",
+      "description": "从完整调查到少年司法改革，选择你认同的具体主张。",
+      "category_ids": [
+        "justice"
+      ]
+    },
+    {
+      "id": "media",
+      "title": "媒体必须说清事实",
+      "subtitle": "CNN、NYT、ABC：具体问题，具体回应",
+      "description": "核对编辑标准、措辞和报道时机，把批评落实到具体媒体与具体报道。",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "让所有人安全回家",
+      "subtitle": "地铁巡防、设施与即时语言服务",
+      "description": "让夜班劳动者与每位乘客得到保护，追问警力、预算与家属通知流程。",
+      "category_ids": [
+        "safety"
+      ]
+    },
+    {
+      "id": "family",
+      "title": "让家属获得持续援助",
+      "subtitle": "法律支持、家属赴美与筹款",
+      "description": "把声援变成家属能用上的帮助，并跟进已经作出的承诺。",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "awareness",
+      "title": "让更多人看见 Jacky",
+      "subtitle": "只想扩大声量，也有可以转发的内容",
+      "description": "分享人物故事、游行现场与悼念，让事件持续被看见。",
+      "category_ids": [
+        "awareness"
+      ]
+    }
+  ]
 }

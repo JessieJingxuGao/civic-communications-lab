@@ -1,12 +1,13 @@
 'use strict';
 
 (() => {
+  if(document.body.dataset.page==='share'&&['#thanks','#timeline','#milestones'].includes(location.hash))return;
   const id=window.CIVIC_ANALYTICS?.measurementId||'';
   const local=['localhost','127.0.0.1','[::1]'].includes(location.hostname);
   const enabled=/^G-[A-Z0-9]+$/.test(id)&&!local;
   window.civicTrack=(name,details={})=>{
     if(!enabled)return;
-    const allowed=['tab_click','post_click','profile_click','source_click','pdf_download','template_copy'];
+    const allowed=['nav_click','section_click','post_preview','post_click','profile_click','source_click','pdf_download','template_copy'];
     if(!allowed.includes(name))return;
     window.gtag('event',name,details);
   };
