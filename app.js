@@ -1,6 +1,7 @@
 'use strict';
 
 (() => {
+  const contentVersion=new URL(document.currentScript.src).searchParams.get('v');
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   let activeTab = 'accountability';
   const sharePosts = new Map();
@@ -164,7 +165,7 @@
   }
 
   selectTab(location.hash.slice(1));
-  fetch('site-data.json').then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();}).then(data=>{
+  fetch('site-data.json'+(contentVersion?'?v='+encodeURIComponent(contentVersion):'')).then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();}).then(data=>{
     render(data);document.getElementById('loading').hidden=true;
   }).catch(()=>{
     document.getElementById('loading').innerHTML='<div class="error-box">内容暂时无法载入。请刷新页面，或<a href="assets/the-march-is-over.pdf">下载完整 PDF</a>。</div>';

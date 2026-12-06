@@ -42,6 +42,8 @@ Open `http://localhost:4173`. The six tabs also support direct links, for exampl
 
 Keep claim attribution, source URLs, and verification dates with updates. Do not label historical counts as current. Photographs and linked posts remain subject to their original owners' rights.
 
+When publishing content or UI changes, update the `v=` release token on the stylesheet and app script in `index.html`. The app uses that same token for its content request so existing readers receive the new JSON with the new interface.
+
 ## Analytics
 
 **Current status: not active.** The owner chose to publish first and add a new GA4 Measurement ID later. No analytics data is currently sent and no live traffic count is claimed.
