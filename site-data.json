@@ -1965,25 +1965,19 @@
         ]
       },
       {
-        "id": "asian",
-        "title": "亚裔跨社群倡议",
-        "supporter_ids": [
-          "RepGraceMeng",
-          "nc-asian-alliance"
-        ]
-      },
-      {
         "id": "riders-rights",
         "title": "乘客与民权组织",
         "supporter_ids": [
           "passengers-united",
-          "kirsten-john-foy"
+          "kirsten-john-foy",
+          "nc-asian-alliance"
         ]
       },
       {
         "id": "public",
         "title": "公众与民选代表",
         "supporter_ids": [
+          "RepGraceMeng",
           "chrismccreight",
           "BehizyTweets",
           "isaiahrmartin",

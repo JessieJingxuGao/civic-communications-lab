@@ -25,7 +25,7 @@
     const alias=page==='share'&&legacyAnchors[hash];
     const id=typeof alias==='string'?alias:hash;
     if(page==='thanks'&&id.startsWith('community-')) {
-      setCommunityFilter?.(id==='community-posts'?'all':id.slice(10));
+      setCommunityFilter?.(['community-posts','community-asian'].includes(id)?'all':id.slice(10));
       if(scroll)document.getElementById('community-posts')?.scrollIntoView({behavior:'instant'});
       return false;
     }
