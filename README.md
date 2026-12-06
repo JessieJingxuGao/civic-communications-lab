@@ -10,11 +10,12 @@ This repository brings source-based research into readable, shareable public res
 
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
-- 28 linked X posts, with poster identities, specific demands, and recorded view counts.
-- Chinese-first interface, with 28 pairs of Chinese and English sharing templates. Each post card has a language switch and a copy button that includes the original post URL. These are reader templates, not quotes from the authors.
+- 30 selected X posts, with poster identities, specific demands, and recorded view counts; additional source links include Passengers United's English post.
+- Chinese-first interface, with 30 pairs of Chinese and English sharing templates. Each post card has a language switch and a copy button that includes the original post URL. These are reader templates, not quotes from the authors.
 - Six tabs beneath one shared header: government and justice, awareness and safety, media, timeline, thanks, and an appendix.
 - 24 timeline events, linked evidence, a six-page downloadable PDF, and nine follow-up milestones.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
+- On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. Foy and NC Asian American Coalition link to their X profiles and the original video/statement; no verified case-specific X post is claimed for them.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
 
 ## Site

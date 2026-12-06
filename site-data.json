@@ -8,7 +8,7 @@
     "as_of_date": "2026-12-05",
     "metrics_checked": "2026-12-05 19:14 PT",
     "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
-    "post_count": 28,
+    "post_count": 30,
     "timeline_event_count": 24,
     "milestone_count": 9,
     "layout": {
@@ -21,7 +21,8 @@
     "share_template_languages": [
       "zh",
       "en"
-    ]
+    ],
+    "x_links_updated": "2026-12-05 20:08 PT"
   },
   "navigation": [
     {
@@ -135,7 +136,9 @@
       "post_ids": [
         "2129290058700406826",
         "2129346635608052094",
-        "2129326704438980941"
+        "2129326704438980941",
+        "2129061719028781308",
+        "2129387197996429609"
       ]
     }
   ],
@@ -793,6 +796,52 @@
         "zh": "感谢 Grace Meng 同时悼念梁杰才与 Javits Frimpong。支持防仇恨与暴力干预投入，让不同族裔的纽约人都能安全回家。#JusticeForJacky",
         "en": "Thank you, Grace Meng, for mourning Jacky Liang and Javits Frimpong. Support hate prevention and violence intervention funding so New Yorkers of every background can get home safely. #JusticeForJacky"
       }
+    },
+    {
+      "id": "2129061719028781308",
+      "name": "Jenifer Rajkumar",
+      "role": "印度裔纽约州众议员",
+      "title": "安全保障不能在高峰时段结束",
+      "detail": "悼念梁杰才并支持全面追责；推动 Safe Subways Act、全天候地铁安全指挥、有效求助点和监控，也要求青少年暴力预防及家属援助。",
+      "views": "3,061",
+      "x_views_display": "3,061",
+      "url": "https://x.com/JeniferRajkumar/status/2129061719028781308",
+      "profile": "https://x.com/JeniferRajkumar",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks",
+        "safety"
+      ],
+      "posted_date": "2026-12-04",
+      "metrics_checked": "2026-12-05 20:08 PT",
+      "identity_url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/",
+      "share_templates": {
+        "zh": "感谢 Jenifer Rajkumar 为梁杰才和夜班劳动者发声。支持全天候地铁安全、及时求助和暴力预防，请把 Safe Subways Act 与家属援助落实为行动。#JusticeForJacky",
+        "en": "Thank you, Jenifer Rajkumar, for standing with Jacky and late-shift workers. Turn the Safe Subways Act, emergency help, violence prevention and family support into action. Safe rides home for all. #JusticeForJacky"
+      }
+    },
+    {
+      "id": "2129387197996429609",
+      "name": "Passengers United",
+      "role": "乘客权益组织",
+      "title": "让梁案之后的讨论转成安全行动",
+      "detail": "组织在梁案后发布中英文帖，邀请乘客、公共交通员工和应急人员参加线上论坛，讨论如何恢复地铁安全；此前公开信要求加强巡查、医疗转介及安全投入。",
+      "views": "61",
+      "x_views_display": "61",
+      "url": "https://x.com/PassengersUnite/status/2129387197996429609",
+      "profile": "https://x.com/PassengersUnite",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks",
+        "safety"
+      ],
+      "posted_date": "2026-12-05",
+      "metrics_checked": "2026-12-05 20:08 PT",
+      "identity_url": "https://www.passengersunited.org/",
+      "share_templates": {
+        "zh": "感谢 Passengers United 在梁案后以中英文邀请大家讨论地铁安全。请关注并参与线上论坛，让乘客、交通员工和应急人员共同推动安全改进。#JusticeForJacky",
+        "en": "Thank you, Passengers United, for bringing riders, transit workers and responders together after Jacky’s death. Join the online forum and help turn this discussion into safer subways for everyone. #JusticeForJacky"
+      }
     }
   ],
   "headline_demands": [
@@ -1196,7 +1245,7 @@
     "title": "请向跨社群支持者表达感谢",
     "subtitle": "他们已经公开声援｜犹太社群、印度裔个人、民权组织、乘客与移民社区",
     "intro": "感谢他们为 Jacky、家属与社区安全公开发声",
-    "reader_action": "点开原帖点赞或留言致谢，关注后续行动；也欢迎转发，让跨社群声援被更多人看见。",
+    "reader_action": "点开 X 原帖点赞、留言或转发致谢；也可关注支持者主页，继续跟进后续行动。",
     "supporters": [
       {
         "id": "MarkTreyger718",
@@ -1252,13 +1301,21 @@
         "id": "jenifer-rajkumar",
         "name": "Jenifer Rajkumar",
         "role": "印度裔纽约州众议员",
-        "summary": "主张全天候地铁安全、有效求助点与监控、青少年预防；推动 Safe Subways Act。",
-        "source_kind": "office_statement_report",
-        "source_label": "12/5 办公室声明报道",
+        "summary": "悼念梁杰才并支持全面追责；推动 Safe Subways Act、全天候地铁安全指挥、有效求助点和监控，也要求青少年暴力预防及家属援助。",
+        "source_kind": "x_post",
+        "source_label": "X 原帖",
         "statement_date": "2026-12-05",
         "source_key": "raj",
-        "source_url": "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/",
-        "identity_url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/story/107498"
+        "source_url": "https://x.com/JeniferRajkumar/status/2129061719028781308",
+        "identity_url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/story/107498",
+        "post_id": "2129061719028781308",
+        "profile_url": "https://x.com/JeniferRajkumar",
+        "additional_sources": [
+          {
+            "label": "12/5 办公室声明报道",
+            "url": "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/"
+          }
+        ]
       },
       {
         "id": "nc-asian-alliance",
@@ -1266,21 +1323,38 @@
         "role": "亚裔社区组织",
         "summary": "将梁案与乌克兰移民 Iryna Zarutska 的通勤遇害并列，要求跨党派执法、公交通勤安全及政府行动时间表。",
         "source_kind": "organization_statement_republished",
-        "source_label": "组织 12/5 声明",
+        "source_label": "阅读署名声明",
         "statement_date": "2026-12-05",
         "source_key": "nc",
-        "source_url": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776"
+        "source_url": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776",
+        "profile_url": "https://x.com/NCAACoalition",
+        "profile_label": "组织 X 主页",
+        "source_note": "署名声明 · 未核实相关 X 原帖",
+        "identity_url": "https://www.ncaacoalition.org/",
+        "x_links_checked": "2026-12-05 20:08 PT"
       },
       {
         "id": "passengers-united",
         "name": "Passengers United",
         "role": "乘客权益组织",
-        "summary": "要求加强站内巡查、医疗转介，并将拥堵费收入用于安全；把议题扩展到每位乘客。",
-        "source_kind": "open_letter_report",
-        "source_label": "12/5 公开信报道",
+        "summary": "组织在梁案后发布中英文帖，邀请乘客、公共交通员工和应急人员参加线上论坛，讨论如何恢复地铁安全；此前公开信要求加强巡查、医疗转介及安全投入。",
+        "source_kind": "x_post",
+        "source_label": "X 原帖",
         "statement_date": "2026-12-05",
         "source_key": "letter",
-        "source_url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
+        "source_url": "https://x.com/PassengersUnite/status/2129387197996429609",
+        "post_id": "2129387197996429609",
+        "profile_url": "https://x.com/PassengersUnite",
+        "additional_sources": [
+          {
+            "label": "英文 X 原帖",
+            "url": "https://x.com/PassengersUnite/status/2129346746618888338"
+          },
+          {
+            "label": "12/5 公开信报道",
+            "url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
+          }
+        ]
       },
       {
         "id": "kirsten-john-foy",
@@ -1288,10 +1362,15 @@
         "role": "The Arc of Justice 创办人",
         "summary": "现场要求市长投入亚裔受害者创伤支持及青少年暴力预防；可连接民权与社区服务组织。",
         "source_kind": "recorded_remarks",
-        "source_label": "FOX5 现场发言",
+        "source_label": "观看现场发言（FOX5）",
         "statement_date": "2026-12-05",
         "source_key": "foy",
-        "source_url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s"
+        "source_url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s",
+        "profile_url": "https://x.com/KirstenJohnFoy",
+        "profile_label": "本人 X 主页",
+        "source_note": "现场发言 · 未核实相关 X 原帖",
+        "identity_url": "https://thearcofjustice.com/about-us/",
+        "x_links_checked": "2026-12-05 20:08 PT"
       }
     ],
     "groups": [

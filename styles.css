@@ -26,6 +26,7 @@ h1{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-weight:600;line-h
 .copy-template:hover{background:#10594f}.copy-template:disabled{opacity:.65;cursor:wait}
 .copy-status{font-size:13px;color:var(--green);line-height:1.65;margin-top:8px}
 .copy-status:empty{display:none}
+.source-note{font-size:14px;color:var(--muted);margin:0 0 14px;line-height:1.6}
 @media(max-width:620px){.hero-description{margin-top:18px}.share-text{font-size:16px}.share-template summary{padding-top:16px}}
 @media print{.share-template{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

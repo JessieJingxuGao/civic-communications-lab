@@ -148,7 +148,7 @@
     const thanksCard=id=>{
       const s=supporters.get(id);
       if(s.post_id)return card(s.post_id,{title:'',role:s.role,detail:s.summary,additional_sources:s.additional_sources});
-      return `<article class="post-card"><p class="poster-name">${esc(s.name)}</p><p class="poster-role">${esc(s.role)}</p><p class="post-detail">${esc(s.summary)}</p><div class="post-meta">${sourceLink(s.source_url,s.source_label,s.id)}</div></article>`;
+      return `<article class="post-card" data-supporter-id="${esc(s.id)}"><p class="poster-name">${esc(s.name)}</p><p class="poster-role">${esc(s.role)}</p><p class="post-detail">${esc(s.summary)}</p>${s.source_note?`<p class="source-note">${esc(s.source_note)}</p>`:''}<div class="post-meta"><div class="card-actions">${sourceLink(s.source_url,s.source_label,s.id)}${s.profile_url?`<a href="${esc(s.profile_url)}" target="_blank" rel="noopener" data-track="profile_click" data-item-id="${esc(s.id)}">${esc(s.profile_label||'X 主页')}</a>`:''}</div></div></article>`;
     };
     document.getElementById('panel-thanks').innerHTML=
       intro(thanks.title,thanks.subtitle)+
