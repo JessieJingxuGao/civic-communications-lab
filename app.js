@@ -171,7 +171,8 @@
 
     function sharePage() {
       const filters=filterOptions.map(f=>`<button type="button" class="post-filter" data-post-filter="${f.id}" aria-pressed="${f.id==='all'}" aria-controls="post-list">${esc(f.label)}</button>`).join('');
-      return `<section id="posts">${intro('请转发支持','每条都附具体诉求、作者身份与原帖链接。默认按内容质量与传播量综合推荐。')}<div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div></section><aside class="next-page"><h3>也向跨社群支持者说声谢谢</h3><p>感谢公开声援与实际行动，让共同的安全诉求继续得到支持。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
+      const opening=`<div class="share-intro">${intro('请转发支持',data.share_intro.lead)}<ul class="share-demands">${data.share_intro.demands.map(d=>`<li><strong>${esc(d.title)}</strong><span>${esc(d.detail)}</span></li>`).join('')}</ul></div>`;
+      return `<section>${opening}<div id="posts"><div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div></div></section><aside class="next-page"><h3>也向跨社群支持者说声谢谢</h3><p>感谢公开声援与实际行动，让共同的安全诉求继续得到支持。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
     }
 
     function thanksPage() {
