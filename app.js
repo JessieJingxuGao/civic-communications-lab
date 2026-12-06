@@ -5,6 +5,17 @@
   const page = document.body.dataset.page || 'share';
   const legacyRoutes = {thanks:'thanks.html', timeline:'timeline.html', milestones:'literacy.html#milestones'};
   const legacyAnchors = {accountability:'government', support:'awareness'};
+  const filterOptions = [
+    {id:'all',label:'全部'},
+    {id:'government',label:'政府问责'},
+    {id:'justice',label:'司法追责'},
+    {id:'media',label:'媒体责任'},
+    {id:'safety',label:'地铁安全'},
+    {id:'family',label:'家属支持'},
+    {id:'awareness',label:'扩大声量'},
+    {id:'thanks',label:'跨社群支持'}
+  ];
+  let setShareFilter;
   function followHash({scroll=false}={}) {
     const hash=location.hash.slice(1);
     const route=page==='share'&&legacyRoutes[hash];
@@ -14,6 +25,15 @@
     }
     const alias=page==='share'&&legacyAnchors[hash];
     const id=typeof alias==='string'?alias:hash;
+    if(page==='share') {
+      const filter=id.startsWith('filter-')?id.slice(7):id;
+      if(filterOptions.some(option=>option.id===filter)) {
+        setShareFilter?.(filter);
+        document.getElementById('posts')?.scrollIntoView({behavior:'instant'});
+        return false;
+      }
+      if(!id||id==='posts')setShareFilter?.('all');
+    }
     if(id&&(scroll||typeof alias==='string'))document.getElementById(id)?.scrollIntoView({behavior:'instant'});
     return false;
   }
@@ -85,6 +105,8 @@
   },true);
   window.addEventListener('resize',()=>document.querySelectorAll('.share-template[open]').forEach(resizeTemplate));
   document.addEventListener('click',async event=>{
+    const filterButton=event.target.closest('[data-post-filter]');
+    if(filterButton){setShareFilter?.(filterButton.dataset.postFilter,{updateHash:true,trackEvent:true});return;}
     const retry=event.target.closest('[data-retry-preview]');
     if(retry){showPreview(retry.closest('.post-preview'));return;}
     const languageButton=event.target.closest('[data-share-language]');
@@ -113,6 +135,24 @@
 
   function render(data) {
     data.posts.forEach(p=>sharePosts.set(p.id,p));
+    const categories=new Map((data.post_categories||[]).map(c=>[c.id,c]));
+    const categoryLabels=new Map(filterOptions.map(c=>[c.id,c.label]));
+    const membership=new Map([...sharePosts.keys()].map(id=>[id,new Set()]));
+    categories.forEach(category=>category.post_ids.forEach(id=>membership.get(id)?.add(category.id)));
+    const categoryOrder=filterOptions.filter(c=>c.id!=='all').map(c=>c.id);
+    const orderedPostIds=[...new Set([
+      ...(data.share_featured_ids||[]),
+      ...categoryOrder.flatMap(id=>categories.get(id)?.post_ids||[]),
+      ...sharePosts.keys()
+    ])].filter(id=>sharePosts.has(id));
+    const postCategories=id=>{
+      const ids=[...(membership.get(id)||[])];
+      return ids.sort((a,b)=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b));
+    };
+    const categoryPills=id=>{
+      const ids=postCategories(id);
+      return `<div class="post-categories" aria-label="帖子诉求">${ids.length?ids.map(c=>`<span class="post-category">${esc(categoryLabels.get(c)||categories.get(c)?.label||c)}</span>`).join(''):'<span class="post-category">其他诉求</span>'}</div>`;
+    };
     let shareIndex=0;
     const template=p=>{
       if(!p.share_templates)return '';
@@ -122,25 +162,16 @@
     const card=(id,override={})=>{
       const p={...sharePosts.get(id),...override};
       const initials=p.name.split(/\s+/).filter(Boolean).map(x=>x[0]).slice(0,2).join('').toUpperCase();
-      return `<article class="post-card" data-post-id="${p.id}">${p.title?`<h4 class="ask">${esc(p.title)}</h4>`:''}<div class="poster"><span class="avatar" aria-hidden="true">${esc(initials)}</span><div><p class="poster-name">${esc(p.name)}</p><p class="poster-role">${esc(p.role)}</p></div></div><p class="post-detail">${esc(p.detail)}</p><div class="post-meta"><span class="views" title="核查：${esc(p.metrics_checked)}">X · 约 ${esc(p.views)} 浏览</span><div class="card-actions"><a href="${esc(p.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${p.id}">查看原帖</a><a href="${esc(p.profile)}" target="_blank" rel="noopener" data-track="profile_click" data-post-id="${p.id}">作者主页</a></div></div>${extraSources(p.additional_sources)}<details class="post-preview" data-post-id="${p.id}" data-state="idle"><summary>预览 X 原帖<span>原文 · 图片 / 视频</span></summary><div class="preview-body"><p class="preview-status" role="status" aria-live="polite"></p><div class="x-embed"></div><button type="button" class="retry-preview" data-retry-preview hidden>重新载入预览</button></div></details>${template(p)}</article>`;
+      return `<article class="post-card" data-post-id="${p.id}" data-categories="${esc(postCategories(p.id).join(' '))}">${page==='share'?categoryPills(p.id):''}${p.title?`<h4 class="ask">${esc(p.title)}</h4>`:''}<div class="poster"><span class="avatar" aria-hidden="true">${esc(initials)}</span><div><p class="poster-name">${esc(p.name)}</p><p class="poster-role">${esc(p.role)}</p></div></div><p class="post-detail">${esc(p.detail)}</p><div class="post-meta"><span class="views" title="核查：${esc(p.metrics_checked)}">X · 约 ${esc(p.views)} 浏览</span><div class="card-actions"><a href="${esc(p.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${p.id}">查看原帖</a><a href="${esc(p.profile)}" target="_blank" rel="noopener" data-track="profile_click" data-post-id="${p.id}">作者主页</a></div></div>${extraSources(p.additional_sources)}<details class="post-preview" data-post-id="${p.id}" data-state="idle"><summary>预览 X 原帖<span>原文 · 图片 / 视频</span></summary><div class="preview-body"><p class="preview-status" role="status" aria-live="polite"></p><div class="x-embed"></div><button type="button" class="retry-preview" data-retry-preview hidden>重新载入预览</button></div></details>${template(p)}</article>`;
     };
-    const category=id=>data.post_categories.find(c=>c.id===id).post_ids;
-    const postGrid=ids=>`<div class="card-grid">${ids.map(id=>card(id)).join('')}</div>`;
     const official=data.context_notes.official_actions;
     const officialBox=`<aside class="note-box official-note"><h3>已发生的行动，也要继续跟进</h3><p>${esc(official.detail)}</p>${sources([{url:official.source_url,label:'现场报道'}])}</aside>`;
 
     function sharePage() {
-      const sectionLinks=data.share_sections.map(s=>`<a href="#${s.id}" data-track="section_click" data-item-id="${s.id}"><strong>${esc(s.title)}</strong><span>${esc(s.subtitle)}</span></a>`).join('');
-      const sections=data.share_sections.map(s=>{
-        const ids=s.category_ids.flatMap(category);
-        let content=postGrid(ids);
-        if(s.id==='media'){
-          const m=data.context_notes.media,c=m.procedure_correction;
-          content+=`<details class="context-details"><summary>继续追问：更正、编辑标准与后续报道</summary><div><h4>要求 CNN 更正程序表述</h4><p>${esc(c.detail)} ${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p><p class="boundary-note">${esc(m.coverage_note)}</p></div></details>`;
-        }
-        return `<section class="post-section ${s.id}" id="${s.id}" aria-labelledby="heading-${s.id}"><div class="section-heading"><p class="minor-label">${esc(s.subtitle)}</p><h3 id="heading-${s.id}">${esc(s.title)}</h3><p>${esc(s.description)}</p></div>${content}<a class="back-to-menu" href="#posts">回到诉求目录</a></section>`;
-      }).join('');
-      return `<section id="posts">${intro('请转发支持','全部诉求放在这一页。先读作者与主张，展开原帖预览，再复制中英文转发文案。')}<nav class="demand-directory" aria-label="按诉求跳到帖子">${sectionLinks}</nav></section>${sections}<aside class="next-page"><h3>也请让支持者知道：他们的声音被听见了</h3><p>感谢跨社群的声援，让一次转发变成持续联系。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
+      const filters=filterOptions.map(f=>`<button type="button" class="post-filter" data-post-filter="${f.id}" aria-pressed="${f.id==='all'}" aria-controls="post-list">${esc(f.label)}</button>`).join('');
+      const m=data.context_notes.media,c=m.procedure_correction;
+      const mediaContext=`<details class="context-details media-context" id="media-context"><summary>继续追问：更正、编辑标准与后续报道</summary><div><h4>要求 CNN 更正程序表述</h4><p>${esc(c.detail)} ${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p><p class="boundary-note">${esc(m.coverage_note)}</p></div></details>`;
+      return `<section id="posts">${intro('请转发支持','先看全部帖子，也可按诉求筛选；展开原帖预览，复制中英文转发文案。')}<div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div>${mediaContext}</section><aside class="next-page"><h3>也请让支持者知道：他们的声音被听见了</h3><p>感谢跨社群的声援，让一次转发变成持续联系。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
     }
 
     function thanksPage() {
@@ -164,6 +195,26 @@
     }
     const renderPage={share:sharePage,thanks:thanksPage,timeline:timelinePage,literacy:literacyPage};
     document.getElementById('page-content').innerHTML=(renderPage[page]||sharePage)();
+    if(page==='share') {
+      const cards=[...document.querySelectorAll('#post-list > .post-card')];
+      const buttons=[...document.querySelectorAll('[data-post-filter]')];
+      const count=document.getElementById('post-count');
+      const mediaContext=document.getElementById('media-context');
+      setShareFilter=(filter,{updateHash=false,trackEvent=false}={})=>{
+        const option=filterOptions.find(f=>f.id===filter);
+        if(!option)return;
+        let visible=0;
+        cards.forEach(card=>{
+          card.hidden=filter!=='all'&&!membership.get(card.dataset.postId)?.has(filter);
+          if(!card.hidden){visible++;card.querySelectorAll('.share-template[open]').forEach(resizeTemplate);}
+        });
+        buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.postFilter===filter)));
+        count.textContent=filter==='all'?`显示全部 ${visible} 条帖子`:`${option.label} · 显示 ${visible} / ${cards.length} 条帖子`;
+        mediaContext.hidden=!['all','media'].includes(filter);
+        if(updateHash)history.replaceState(null,'',filter==='all'?'#posts':'#filter-'+filter);
+        if(trackEvent)track('filter_click',{filter_id:filter,visible_count:visible,total_count:cards.length});
+      };
+    }
   }
 
   fetch('site-data.json'+(contentVersion?'?v='+encodeURIComponent(contentVersion):''))

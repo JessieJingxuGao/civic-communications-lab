@@ -3,12 +3,12 @@
   "meta": {
     "title": "游行结束了，问责还没有。",
     "title_zh": "游行结束了，问责还没有",
-    "subtitle_zh": "选择诉求，复制中英文转发文案；也向跨社群支持者表达感谢。",
+    "subtitle_zh": "司法追责、媒体纠错与安全承诺兑现。",
     "language": "zh-Hans",
     "as_of_date": "2026-12-05",
     "metrics_checked": "2026-12-05 19:14 PT",
     "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
-    "post_count": 32,
+    "post_count": 37,
     "timeline_event_count": 24,
     "milestone_count": 9,
     "layout": {
@@ -22,7 +22,8 @@
       "zh",
       "en"
     ],
-    "x_links_updated": "2026-12-05 20:16 PT"
+    "x_links_updated": "2026-12-05 20:38 PT",
+    "share_layout": "single_feed_with_optional_pill_filters"
   },
   "navigation": [
     {
@@ -54,7 +55,9 @@
         "2129003446439211404",
         "2128826932359782863",
         "2129129611997155797",
-        "2129277954030973087"
+        "2129277954030973087",
+        "2129027948925555128",
+        "2129401479224303978"
       ]
     },
     {
@@ -65,7 +68,9 @@
         "2129041772709810541",
         "2129205649670295770",
         "2129000158985658532",
-        "2128871263351296134"
+        "2128871263351296134",
+        "2129027948925555128",
+        "2129404794133491809"
       ]
     },
     {
@@ -75,7 +80,9 @@
         "2129292089414611103",
         "2129088964481196152",
         "2129297460233408865",
-        "2129322419466752213"
+        "2129322419466752213",
+        "2129345396900327719",
+        "2129325713299841211"
       ]
     },
     {
@@ -94,7 +101,10 @@
         "2128961118282346500",
         "2128278157702901782",
         "2128199753993478343",
-        "2129332359329649136"
+        "2129332359329649136",
+        "2129061719028781308",
+        "2129387197996429609",
+        "2129325713299841211"
       ]
     },
     {
@@ -106,19 +116,23 @@
         "2129338782310654169",
         "2129257264410153339",
         "2129349926530499016",
-        "2129026331862008143"
+        "2129026331862008143",
+        "2129411754707030497"
       ]
     },
     {
       "id": "thanks",
-      "label": "感谢支持",
+      "label": "跨社群支持",
       "post_ids": [
         "2129290058700406826",
         "2129346635608052094",
         "2129326704438980941",
         "2129061719028781308",
         "2129387197996429609",
-        "2129345396900327719"
+        "2129345396900327719",
+        "2128278157702901782",
+        "2129401479224303978",
+        "2129325713299841211"
       ]
     }
   ],
@@ -856,20 +870,174 @@
       "role": "保守派政治评论账号",
       "title": "感谢看见和平声援的人",
       "detail": "引用 Mario 的游行视频，称赞参与者和平有序、展示美国国旗，并向亚裔美国人表达支持；这条适合回应善意、感谢扩大声量。",
-      "views": "55.3 万",
-      "x_views_display": "553,191",
+      "views": "57.9 万",
+      "x_views_display": "578,589",
       "url": "https://x.com/BehizyTweets/status/2129345396900327719",
       "profile": "https://x.com/BehizyTweets",
       "category_id": "thanks",
       "category_ids": [
-        "thanks"
+        "thanks",
+        "awareness"
       ],
-      "metrics_checked": "2026-12-05 20:16 PT",
+      "metrics_checked": "2026-12-05 20:38 PT",
       "posted_date": "2026-12-05",
       "share_templates": {
         "zh": "感谢 George 看见并支持这场为 Jacky 发声的和平游行。欢迎更多人持续关注家属、司法进展和所有人的通勤安全，让这份支持延续下去。#JusticeForJacky",
         "en": "Thank you, George, for recognizing this peaceful march for Jacky. Please keep standing with the family and following the cases. Safe rides home for all should unite us beyond this march. #JusticeForJacky"
-      }
+      },
+      "views_snapshot": 578589
+    },
+    {
+      "id": "2129027948925555128",
+      "handle": "JohnMChell",
+      "name": "John M. Chell",
+      "role": "前 NYPD Chief of Department · 已退休",
+      "title": "此前如何干预，为什么没能阻止悲剧？",
+      "detail": "引用据报的少年被捕记录，质问纽约市与州民主党官员：此前采取过哪些干预和保护公众措施，今后要改变什么？他将悲剧归因于民主党政策，要求向家属交代。",
+      "views": "38 万",
+      "x_views_display": "380,139",
+      "metrics_checked": "2026-12-05 20:38 PT",
+      "posted_date": "2026-12-04",
+      "url": "https://x.com/JohnMChell/status/2129027948925555128",
+      "profile": "https://x.com/JohnMChell",
+      "category_id": "government",
+      "category_ids": [
+        "government",
+        "justice"
+      ],
+      "share_templates": {
+        "zh": "请纽约市与州政府交代：此前面对涉案少年的风险，做过哪些干预？哪些环节失效？公布调查、责任部门和整改期限，让家属与公众看到改变。#JusticeForJacky",
+        "en": "NYC and state officials: what interventions followed the reported arrests, what failed, and what will change? Give Jacky's family answers, identify responsible agencies, and publish a plan with deadlines. #JusticeForJacky"
+      },
+      "additional_sources": [
+        {
+          "label": "核对涉案者年龄与司法程序",
+          "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+        }
+      ],
+      "views_snapshot": 380139
+    },
+    {
+      "id": "2129411754707030497",
+      "handle": "Valley101_Qian",
+      "name": "陈茜 · Qian Chen",
+      "role": "硅谷101联合创始人 · 前 CNBC 记者",
+      "title": "陈茜质问：媒体为何采用双重标准？",
+      "detail": "将美国媒体对黄仁勋外表与私生活的关注，对照梁案的族裔披露和措辞，质疑新闻价值排序及标准不一；引用 Qu 对 ABC 的批评，要求编辑取舍接受公众监督。",
+      "views": "1.33 万",
+      "x_views_display": "13,344",
+      "metrics_checked": "2026-12-05 20:38 PT",
+      "posted_date": "2026-12-05",
+      "url": "https://x.com/Valley101_Qian/status/2129411754707030497",
+      "profile": "https://x.com/Valley101_Qian",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ],
+      "share_templates": {
+        "zh": "媒体的编辑取舍需要一致标准。请 ABC 回应梁案措辞争议，也请美国媒体解释族裔披露与新闻价值判断，给予受害者及后续追责应有的关注。#JusticeForJacky",
+        "en": "Editorial choices need consistent standards. ABC should address the wording of its Jacky Liang coverage. Newsrooms should explain their decisions on race and newsworthiness, and keep reporting on the victim and accountability. #JusticeForJacky"
+      },
+      "additional_sources": [
+        {
+          "label": "硅谷101：陈茜介绍",
+          "url": "https://sv101.fireside.fm/hosts/qian"
+        },
+        {
+          "label": "她引用的 ABC 措辞批评",
+          "url": "https://x.com/quxiaoyin/status/2129349926530499016"
+        }
+      ],
+      "views_snapshot": 13344
+    },
+    {
+      "id": "2129404794133491809",
+      "handle": "MichaelforNY",
+      "name": "Michael Novakhov",
+      "role": "纽约州第45选区众议员 · 共和党",
+      "title": "调查反亚裔仇恨动机，审议 A10124",
+      "detail": "呼吁将梁杰才之死按潜在反亚裔仇恨犯罪调查，并推进他提出的 A10124：排除仇恨犯罪者获得 youthful offender（YO）特殊处置的资格。该法案仍在委员会审议。",
+      "views": "2,974",
+      "x_views_display": "2,974",
+      "metrics_checked": "2026-12-05 20:38 PT",
+      "posted_date": "2026-12-05",
+      "url": "https://x.com/MichaelforNY/status/2129404794133491809",
+      "profile": "https://x.com/MichaelforNY",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ],
+      "share_templates": {
+        "zh": "支持完整调查梁案是否存在反亚裔仇恨动机。请州议会公开审议 A10124，说明仇恨犯罪与 youthful offender 特殊处置的适用规则，并公布进展。#JusticeForJacky",
+        "en": "Investigate whether anti-Asian bias motivated the attack on Jacky Liang. NY lawmakers: publicly review A10124 on hate crimes and youthful-offender eligibility, explain the rules, and report progress. #JusticeForJacky"
+      },
+      "additional_sources": [
+        {
+          "label": "A10124：法案原文与进展",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A10124"
+        },
+        {
+          "label": "州众议院：议员介绍",
+          "url": "https://assembly.state.ny.us/mem/Michael-Novakhov/"
+        }
+      ],
+      "views_snapshot": 2974
+    },
+    {
+      "id": "2129401479224303978",
+      "handle": "gc22gc",
+      "name": "Grace Chong",
+      "role": "Bannon’s WarRoom 财务与运营负责人",
+      "title": "让跨社群问责的声音被听见",
+      "detail": "分享一位黑人女性的 TikTok 发言：为梁杰才遇害表达愤怒，要求所在社区正视暴力，并追问黑人议员党团如何使用公共资源解决问题。Grace 是转发者，视频讲述者是 accountabilitybestie。",
+      "views": "2.28 万",
+      "x_views_display": "22,818",
+      "metrics_checked": "2026-12-05 20:38 PT",
+      "posted_date": "2026-12-05",
+      "url": "https://x.com/gc22gc/status/2129401479224303978",
+      "profile": "https://x.com/gc22gc",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks",
+        "government"
+      ],
+      "share_templates": {
+        "zh": "感谢跨社群为 Jacky 发声。请把这份声援变成共同要求：追究施暴者责任、认真预防青少年暴力，并让民选官员交代公共资源如何保护居民。#JusticeForJacky",
+        "en": "Thank you for speaking up for Jacky across community lines. Let this solidarity become shared demands: accountability for violence, serious youth-violence prevention, and answers on how public resources protect residents. #JusticeForJacky"
+      },
+      "additional_sources": [],
+      "views_snapshot": 22818
+    },
+    {
+      "id": "2129325713299841211",
+      "handle": "chrismccreight",
+      "name": "Chris McCreight",
+      "role": "纽约州第46选区候任众议员 · 民主党",
+      "title": "亚裔在纽约的安全，必须明确而响亮地支持",
+      "detail": "分享亲自参加布鲁克林大桥游行的照片，表示与数千纽约人一起为梁杰才争取公道；强调亚裔美国人在纽约应当有安全感，此刻更需要把这个要求大声说出来。",
+      "views": "6,860",
+      "x_views_display": "6,860",
+      "metrics_checked": "2026-12-05 20:38 PT",
+      "posted_date": "2026-12-05",
+      "url": "https://x.com/chrismccreight/status/2129325713299841211",
+      "profile": "https://x.com/chrismccreight",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness",
+        "safety",
+        "thanks"
+      ],
+      "share_templates": {
+        "zh": "感谢 Chris McCreight 与纽约市民一起为 Jacky 游行。亚裔在纽约安全生活是基本要求；请让现场声援延续为持续监督与行动。Safe rides home for all. #JusticeForJacky",
+        "en": "Thank you, Chris McCreight, for marching for Jacky. Asian Americans deserve to feel safe in NYC. Keep this solidarity going through sustained attention and action. Safe rides home for all. #JusticeForJacky"
+      },
+      "additional_sources": [
+        {
+          "label": "PIX11：游行现场及候任议员身份",
+          "url": "https://www.aol.com/articles/yorkers-demand-accountability-death-chef-223604000.html"
+        }
+      ],
+      "views_snapshot": 6860
     }
   ],
   "headline_demands": [
@@ -1409,14 +1577,43 @@
         "source_kind": "x_post",
         "source_url": "https://x.com/BehizyTweets/status/2129345396900327719",
         "profile_url": "https://x.com/BehizyTweets"
+      },
+      {
+        "id": "gc22gc",
+        "post_id": "2129401479224303978",
+        "name": "Grace Chong",
+        "role": "Bannon’s WarRoom 财务与运营负责人",
+        "summary": "分享一位黑人女性的 TikTok 发言：为梁杰才遇害表达愤怒，要求所在社区正视暴力，并追问黑人议员党团如何使用公共资源解决问题。Grace 是转发者，视频讲述者是 accountabilitybestie。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/gc22gc/status/2129401479224303978",
+        "profile_url": "https://x.com/gc22gc",
+        "additional_sources": []
+      },
+      {
+        "id": "chrismccreight",
+        "post_id": "2129325713299841211",
+        "name": "Chris McCreight",
+        "role": "纽约州第46选区候任众议员 · 民主党",
+        "summary": "分享亲自参加布鲁克林大桥游行的照片，表示与数千纽约人一起为梁杰才争取公道；强调亚裔美国人在纽约应当有安全感，此刻更需要把这个要求大声说出来。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/chrismccreight/status/2129325713299841211",
+        "profile_url": "https://x.com/chrismccreight",
+        "additional_sources": [
+          {
+            "label": "PIX11：游行现场及候任议员身份",
+            "url": "https://www.aol.com/articles/yorkers-demand-accountability-death-chef-223604000.html"
+          }
+        ]
       }
     ],
     "groups": [
       {
         "id": "public-solidarity",
-        "title": "更多公众声援：看见和平行动，传递善意",
+        "title": "公众与民选代表：让跨社群声援延续",
         "supporter_ids": [
-          "BehizyTweets"
+          "BehizyTweets",
+          "gc22gc",
+          "chrismccreight"
         ]
       },
       {
@@ -1991,5 +2188,14 @@
         "awareness"
       ]
     }
+  ],
+  "share_featured_ids": [
+    "2129027948925555128",
+    "2129411754707030497",
+    "2129404794133491809",
+    "2129401479224303978",
+    "2129325713299841211",
+    "2129345396900327719",
+    "2129322419466752213"
   ]
 }
