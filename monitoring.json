@@ -5,10 +5,10 @@
     "subtitle": "跟进谁在声援、谁在追问，以及承诺之后采取了什么行动。",
     "interval_hours": 3,
     "schedule_active": true,
-    "last_attempt_at": "2026-12-06T05:50:58Z",
-    "last_checked_at": "2026-12-06T05:59:33Z",
+    "last_attempt_at": "2026-12-06T06:19:00Z",
+    "last_checked_at": "2026-12-06T06:28:02Z",
     "status": "partial",
-    "check_note": "首轮已核实 31 条公开原帖；未完成的来源逐项标明。后续按监测名单检查新表态，并刷新能够取得的浏览量。"
+    "check_note": "本轮复核公开账号时间线与已收录原帖，新增 4 条官员记录，刷新已收录帖可取得的浏览量；全站六页同步核查。部分来源的新帖检索仍待补查。"
   },
   "sources": [
     {
@@ -23,9 +23,12 @@
         "纽约州长 Kathy Hochul \"Jie Cai Liang\"",
         "纽约州长 Kathy Hochul 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/GovKathyHochul"
+      ]
     },
     {
       "id": "mayor",
@@ -39,9 +42,12 @@
         "纽约市长 Zohran Mamdani \"Jie Cai Liang\"",
         "纽约市长 Zohran Mamdani 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/NYCMayor"
+      ]
     },
     {
       "id": "menin",
@@ -55,9 +61,12 @@
         "市议会议长 Julie Menin \"Jie Cai Liang\"",
         "市议会议长 Julie Menin 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/SpeakerMenin"
+      ]
     },
     {
       "id": "zhuang",
@@ -71,9 +80,12 @@
         "市议员 Susan Zhuang \"Jie Cai Liang\"",
         "市议员 Susan Zhuang 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/CMSusanZhuang"
+      ]
     },
     {
       "id": "meng",
@@ -87,9 +99,12 @@
         "联邦众议员 Grace Meng \"Jie Cai Liang\"",
         "联邦众议员 Grace Meng 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/RepGraceMeng"
+      ]
     },
     {
       "id": "jeffries",
@@ -103,9 +118,12 @@
         "众院民主党领袖 Hakeem Jeffries \"Jie Cai Liang\"",
         "众院民主党领袖 Hakeem Jeffries 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/RepJeffries"
+      ]
     },
     {
       "id": "timmons",
@@ -119,9 +137,12 @@
         "联邦众议员 William Timmons \"Jie Cai Liang\"",
         "联邦众议员 William Timmons 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/RepTimmons"
+      ]
     },
     {
       "id": "schumer",
@@ -135,9 +156,12 @@
         "联邦参议员 Chuck Schumer \"Jie Cai Liang\"",
         "联邦参议员 Chuck Schumer 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/SenSchumer"
+      ]
     },
     {
       "id": "torres",
@@ -151,9 +175,12 @@
         "联邦众议员 Ritchie Torres \"Jie Cai Liang\"",
         "联邦众议员 Ritchie Torres 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/RitchieTorres"
+      ]
     },
     {
       "id": "duckworth",
@@ -167,9 +194,12 @@
         "联邦参议员 Tammy Duckworth \"Jie Cai Liang\"",
         "联邦参议员 Tammy Duckworth 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/SenDuckworth"
+      ]
     },
     {
       "id": "novakhov",
@@ -183,9 +213,12 @@
         "州众议员 Michael Novakhov \"Jie Cai Liang\"",
         "州众议员 Michael Novakhov 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:53:39Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/MichaelforNY"
+      ]
     },
     {
       "id": "rajkumar",
@@ -199,9 +232,9 @@
         "州众议员 Jenifer Rajkumar \"Jie Cai Liang\"",
         "州众议员 Jenifer Rajkumar 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:58:03Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已查近期公开时间线及两条相关原帖。",
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
       "checked_urls": [
         "https://www.teapaw.org/JeniferRajkumar"
       ],
@@ -219,12 +252,11 @@
         "州参议员 John Liu \"Jie Cai Liang\"",
         "州参议员 John Liu 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:58:03Z",
-      "status": "pending",
-      "note": "已初查账号、姓名及官网；尚未定位可核实 X 原帖，继续补查。",
+      "last_checked_at": "2026-12-06T06:25:19Z",
+      "status": "checked",
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
       "checked_urls": [
-        "https://www.teapaw.org/LiuNewYork",
-        "https://api.fxtwitter.com/LiuNewYork/status/2126431565828022765"
+        "https://www.teapaw.org/LiuNewYork"
       ],
       "coverage_note": "检查公开时间线首批20条，最新显示2026-11-27；该图片帖首张已人工查看，是悼念Andrea Stewart-Cousins，非本案。以John Liu/Jacky Liang、LiuNewYork/Liang及州参院网站检索未定位相关X原帖；媒体记录他出席及发言，不能据此声称其沉默，也不能保证时间线镜像完整。",
       "last_queries": [
@@ -246,11 +278,12 @@
         "市主计长 Mark Levine \"Jie Cai Liang\"",
         "市主计长 Mark Levine 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:58:03Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已查个人公开时间线及办公室声明；办公室完整时间线待补查。",
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
       "checked_urls": [
-        "https://www.teapaw.org/MarkLevineNYC"
+        "https://www.teapaw.org/MarkLevineNYC",
+        "https://www.teapaw.org/NYCComptroller"
       ],
       "coverage_note": "检查MarkLevineNYC公开时间线首批21条，发现本人声明及转发的办公室12/5声明；分别核对单帖JSON。未另行完整读取办公室时间线。"
     },
@@ -267,13 +300,11 @@
         "市公益维护人 Jumaane Williams \"Jie Cai Liang\"",
         "市公益维护人 Jumaane Williams 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:58:03Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已查个人、办公室公开时间线及完整声明。",
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
       "checked_urls": [
-        "https://www.teapaw.org/JumaaneWilliams",
-        "https://www.teapaw.org/nycpa",
-        "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang"
+        "https://www.teapaw.org/nycpa"
       ],
       "coverage_note": "检查个人账号首批19条和办公室nycpa首批21条；读取官方12/4完整声明并核对X原帖。办公室另有12/3相关帖2128540680179818706，本次存入最新12/4帖。"
     },
@@ -289,9 +320,12 @@
         "布鲁克林地区检察官办公室 \"Jie Cai Liang\"",
         "布鲁克林地区检察官办公室 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:50:58Z",
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/BrooklynDA"
+      ]
     },
     {
       "id": "nypd",
@@ -305,9 +339,9 @@
         "纽约市警察局 NYPD \"Jie Cai Liang\"",
         "纽约市警察局 NYPD 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:58:03Z",
-      "status": "pending",
-      "note": "已初查 NYPDnews 近期时间线；分局、高管及视频内容待补查。",
+      "last_checked_at": "2026-12-06T06:25:19Z",
+      "status": "checked",
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
       "checked_urls": [
         "https://www.teapaw.org/NYPDnews"
       ],
@@ -329,9 +363,9 @@
         "纽约大都会运输署 MTA \"Jie Cai Liang\"",
         "纽约大都会运输署 MTA 梁杰才 梁杰财"
       ],
-      "last_checked_at": "2026-12-06T05:58:03Z",
-      "status": "pending",
-      "note": "已初查 MTA 近期时间线；NYCT、发布会及会议记录待补查。",
+      "last_checked_at": "2026-12-06T06:25:19Z",
+      "status": "checked",
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
       "checked_urls": [
         "https://www.teapaw.org/MTA"
       ],
@@ -352,8 +386,8 @@
         "纽约市法律局／家庭法院案件 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:58:03Z",
-      "status": "unavailable",
-      "note": "未核实官方 X 账号；继续跟进官方新闻稿及可公开法院记录。",
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。",
       "checked_urls": [
         "https://www.nyc.gov/main/your-government/social-media",
         "https://www.nyc.gov/site/law/",
@@ -378,8 +412,8 @@
         "CBS News／CBS New York 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:50:58Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "abc",
@@ -394,8 +428,8 @@
         "ABC News／ABC7 New York 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:53:39Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "cnn",
@@ -410,8 +444,8 @@
         "CNN 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:53:39Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "nyt",
@@ -426,8 +460,8 @@
         "The New York Times 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:53:39Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "ap",
@@ -443,7 +477,7 @@
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
       "status": "pending",
-      "note": "检查公开时间线前两页及网页搜索，未取得本案可验证X原帖；不表示AP没有报道或发声。"
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "fox5",
@@ -458,8 +492,8 @@
         "FOX5 New York 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:53:39Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "nbc",
@@ -475,7 +509,7 @@
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
       "status": "pending",
-      "note": "公开时间线可见12/1的相关旧帖，超出48小时窗口；所检查页面没有取得窗口内相关原帖，账号搜索镜像未给出可用结果。不能据此断言无报道。"
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "dailynews",
@@ -490,8 +524,8 @@
         "New York Daily News 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:50:58Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "nypost",
@@ -506,8 +540,8 @@
         "New York Post／NY Post Opinion 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:53:39Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "gothamist",
@@ -522,8 +556,8 @@
         "Gothamist／WNYC／Elizabeth Kim 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:53:39Z",
-      "status": "checked",
-      "note": "已核实所列 X 原帖及公开时间线。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "worldjournal",
@@ -536,8 +570,8 @@
         "世界日报 梁杰才 梁杰财"
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
-      "status": "unavailable",
-      "note": "核对已收录官网报道与官方社交页面，仅确认其Facebook入口；未核实本案对应官方X账号和原帖。已有官网报道不等于尚未发声。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "cbsny",
@@ -551,8 +585,8 @@
         "CBS New York \"Jie Cai Liang\""
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
-      "status": "unavailable",
-      "note": "公开时间线镜像显示9月帖子，无法证明当前动态；账号搜索未给出可用结果。全国CBSNews账号最新游行帖已在原监测数据中。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "abc7",
@@ -566,8 +600,8 @@
         "ABC7 New York \"Jie Cai Liang\""
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
-      "status": "checked",
-      "note": "公开时间线前两页与帖JSON交叉核对，纳入3条内容不同的报道。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "nypostnews",
@@ -581,8 +615,8 @@
         "New York Post \"Jie Cai Liang\""
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
-      "status": "checked",
-      "note": "新闻账号时间线第二页找到游行报道，已核对JSON。"
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
     },
     {
       "id": "gothamistnews",
@@ -596,8 +630,41 @@
         "Gothamist \"Jie Cai Liang\""
       ],
       "last_checked_at": "2026-12-06T05:59:33Z",
+      "status": "pending",
+      "note": "本轮尚未完成此来源的新帖检索；已收录帖的可取得浏览量已刷新。"
+    },
+    {
+      "id": "paladino",
+      "name": "纽约市议员 Vickie Paladino",
+      "kind": "official",
+      "handles": [
+        "VickieforNYC"
+      ],
+      "queries": [
+        "VickieforNYC Jacky Liang",
+        "VickieforNYC 梁杰才"
+      ],
+      "last_checked_at": "2026-12-06T06:25:19Z",
       "status": "checked",
-      "note": "公开时间线和帖JSON交叉核对，纳入游行与死讯2条。"
+      "note": "已检查公开时间线首屏及相关原帖；不覆盖完整历史、所有回复或视频文字。",
+      "checked_urls": [
+        "https://www.teapaw.org/VickieforNYC"
+      ]
+    },
+    {
+      "id": "lander",
+      "name": "候任联邦众议员 Brad Lander",
+      "kind": "official",
+      "handles": [
+        "bradlander"
+      ],
+      "queries": [
+        "bradlander Jacky Liang",
+        "bradlander 梁杰才"
+      ],
+      "last_checked_at": "2026-12-06T06:22:48Z",
+      "status": "checked",
+      "note": "核实所列原帖及公开时间线；仅覆盖本轮可见内容。"
     }
   ],
   "entries": [
@@ -615,8 +682,8 @@
       "follow_up": "后续司法、安全整改与承诺兑现报道",
       "published_at": "2026-12-06T04:57:46Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 15090,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 21931,
+      "metrics_checked_at": "2026-12-06T06:23:21.405599Z",
       "source_ids": [
         "cbs"
       ],
@@ -639,8 +706,8 @@
       "follow_up": "是否继续追踪家属需求、司法进展和公共安全承诺",
       "published_at": "2026-12-06T04:30:21Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 21086,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 23773,
+      "metrics_checked_at": "2026-12-06T06:23:21.431797Z",
       "source_ids": [
         "abc"
       ],
@@ -663,8 +730,8 @@
       "follow_up": "是否继续追踪政策回应及官员承诺落实",
       "published_at": "2026-12-06T03:13:46Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 2654,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 2760,
+      "metrics_checked_at": "2026-12-06T06:23:21.417751Z",
       "source_ids": [
         "dailynews"
       ],
@@ -687,8 +754,8 @@
       "follow_up": "A10124 委员会审议、听证与投票；调查是否回应仇恨动机问题",
       "published_at": "2026-12-06T02:37:20Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 3940,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 4080,
+      "metrics_checked_at": "2026-12-06T06:23:21.331752Z",
       "source_ids": [
         "novakhov"
       ],
@@ -712,8 +779,8 @@
       "follow_up": "后续报道是否追踪市长及交通安全部门的具体措施",
       "published_at": "2026-12-06T01:12:03Z",
       "verified_at": "2026-12-06T05:59:33Z",
-      "views": 10607,
-      "metrics_checked_at": "2026-12-06T05:59:33Z",
+      "views": 10939,
+      "metrics_checked_at": "2026-12-06T06:23:21.545612Z",
       "source_ids": [
         "abc7"
       ],
@@ -737,8 +804,8 @@
       "follow_up": "市长与NYPD、MTA是否回应具体安全措施及期限",
       "published_at": "2026-12-06T00:04:57Z",
       "verified_at": "2026-12-06T05:59:33Z",
-      "views": 52011,
-      "metrics_checked_at": "2026-12-06T05:59:33Z",
+      "views": 53370,
+      "metrics_checked_at": "2026-12-06T06:23:21.518556Z",
       "source_ids": [
         "nypostnews"
       ],
@@ -762,8 +829,8 @@
       "follow_up": "检方何时寻求并取得升级指控；12月14日庭审进展",
       "published_at": "2026-12-05T23:55:08Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 700,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 704,
+      "metrics_checked_at": "2026-12-06T06:23:21.511117Z",
       "source_ids": [
         "fox5"
       ],
@@ -789,8 +856,8 @@
       "follow_up": "州长与州议会是否回应制度检讨要求",
       "published_at": "2026-12-05T23:43:37Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 32363,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 35100,
+      "metrics_checked_at": "2026-12-06T06:23:21.578177Z",
       "source_ids": [
         "timmons"
       ],
@@ -816,8 +883,8 @@
       "follow_up": "游行后与相关机构的会面及安全政策要求",
       "published_at": "2026-12-05T22:51:00Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 16996,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 17358,
+      "metrics_checked_at": "2026-12-06T06:23:21.559612Z",
       "source_ids": [
         "zhuang"
       ],
@@ -840,8 +907,8 @@
       "follow_up": "州级公共安全政策、MTA 资源和少年司法制度回应",
       "published_at": "2026-12-05T22:23:38Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 212723,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 219962,
+      "metrics_checked_at": "2026-12-06T06:23:21.584013Z",
       "source_ids": [
         "hochul"
       ],
@@ -866,8 +933,8 @@
       "follow_up": "市议会预算、听证及具体项目推进",
       "published_at": "2026-12-05T21:49:30Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 17837,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 18442,
+      "metrics_checked_at": "2026-12-06T06:23:21.041096Z",
       "source_ids": [
         "menin"
       ],
@@ -890,8 +957,8 @@
       "follow_up": "资金规模、申请对象、拨款进度及项目效果",
       "published_at": "2026-12-05T21:27:01Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 27069,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 27844,
+      "metrics_checked_at": "2026-12-06T06:23:21.085970Z",
       "source_ids": [
         "meng"
       ],
@@ -914,8 +981,8 @@
       "follow_up": "是否继续核对官员回应与公共安全承诺落实",
       "published_at": "2026-12-05T21:24:51Z",
       "verified_at": "2026-12-06T05:59:33Z",
-      "views": 13571,
-      "metrics_checked_at": "2026-12-06T05:59:33Z",
+      "views": 13753,
+      "metrics_checked_at": "2026-12-06T06:23:21.723104Z",
       "source_ids": [
         "gothamistnews"
       ],
@@ -939,8 +1006,8 @@
       "follow_up": "具体审计项目、公共安全支出监督及社区行动",
       "published_at": "2026-12-05T20:34:52Z",
       "verified_at": "2026-12-06T05:58:03Z",
-      "views": 9527,
-      "metrics_checked_at": "2026-12-06T05:58:03Z",
+      "views": 9673,
+      "metrics_checked_at": "2026-12-06T06:23:21.689363Z",
       "source_ids": [
         "levine"
       ],
@@ -963,8 +1030,8 @@
       "follow_up": "家属持续需要哪些援助；市长探望后的后续行动",
       "published_at": "2026-12-05T19:16:34Z",
       "verified_at": "2026-12-06T05:59:33Z",
-      "views": 24141,
-      "metrics_checked_at": "2026-12-06T05:59:33Z",
+      "views": 24266,
+      "metrics_checked_at": "2026-12-06T06:23:21.698301Z",
       "source_ids": [
         "abc7"
       ],
@@ -990,8 +1057,8 @@
       "follow_up": "市长如何回应社区要求，后续采访是否追踪承诺",
       "published_at": "2026-12-05T18:13:18Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 141609,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 145193,
+      "metrics_checked_at": "2026-12-06T06:23:20.884112Z",
       "source_ids": [
         "gothamist"
       ],
@@ -1014,8 +1081,8 @@
       "follow_up": "警务与早期干预方案、资金和执行责任人",
       "published_at": "2026-12-05T15:18:19Z",
       "verified_at": "2026-12-06T05:58:03Z",
-      "views": 991,
-      "metrics_checked_at": "2026-12-06T05:58:03Z",
+      "views": 1000,
+      "metrics_checked_at": "2026-12-06T06:23:21.700213Z",
       "source_ids": [
         "rajkumar"
       ],
@@ -1038,8 +1105,8 @@
       "follow_up": "后续司法监督及具体社区支持措施",
       "published_at": "2026-12-05T14:33:54Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 94598,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 95406,
+      "metrics_checked_at": "2026-12-06T06:23:21.730882Z",
       "source_ids": [
         "torres"
       ],
@@ -1062,12 +1129,14 @@
       "follow_up": "是否提出后续援助或监督行动",
       "published_at": "2026-12-05T14:17:42Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 23711,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 23870,
+      "metrics_checked_at": "2026-12-06T06:23:21.712395Z",
       "source_ids": [
         "duckworth"
       ],
-      "related_post_ids": [],
+      "related_post_ids": [
+        "2129264112425386087"
+      ],
       "evidence_urls": [
         "https://api.fxtwitter.com/SenDuckworth/status/2129218660300730525"
       ]
@@ -1086,8 +1155,8 @@
       "follow_up": "是否更新指控及后续庭审安排",
       "published_at": "2026-12-05T13:30:15Z",
       "verified_at": "2026-12-06T05:59:33Z",
-      "views": 3084,
-      "metrics_checked_at": "2026-12-06T05:59:33Z",
+      "views": 3092,
+      "metrics_checked_at": "2026-12-06T06:23:21.847539Z",
       "source_ids": [
         "abc7"
       ],
@@ -1111,8 +1180,8 @@
       "follow_up": "NYPD／MTA 安全措施、责任人、预算与时间表",
       "published_at": "2026-12-05T04:59:02Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 3758950,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 3795742,
+      "metrics_checked_at": "2026-12-06T06:23:21.869261Z",
       "source_ids": [
         "mayor"
       ],
@@ -1135,8 +1204,8 @@
       "follow_up": "法案审议、全天候安全协调机制及求助设施落实",
       "published_at": "2026-12-05T03:54:04Z",
       "verified_at": "2026-12-06T05:58:03Z",
-      "views": 3097,
-      "metrics_checked_at": "2026-12-06T05:58:03Z",
+      "views": 3107,
+      "metrics_checked_at": "2026-12-06T06:23:21.178983Z",
       "source_ids": [
         "rajkumar"
       ],
@@ -1159,8 +1228,8 @@
       "follow_up": "是否运用审计、预算监督等职责跟进安全措施",
       "published_at": "2026-12-05T03:00:46Z",
       "verified_at": "2026-12-06T05:58:03Z",
-      "views": 17305,
-      "metrics_checked_at": "2026-12-06T05:58:03Z",
+      "views": 17325,
+      "metrics_checked_at": "2026-12-06T06:23:21.861749Z",
       "source_ids": [
         "levine"
       ],
@@ -1183,8 +1252,8 @@
       "follow_up": "是否跟进涉案者司法程序、家属经历与安全改革",
       "published_at": "2026-12-05T03:00:14Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 1914242,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 1922278,
+      "metrics_checked_at": "2026-12-06T06:23:21.876817Z",
       "source_ids": [
         "nyt"
       ],
@@ -1207,8 +1276,8 @@
       "follow_up": "是否跟进起诉、媒体措辞争议及政府安全措施",
       "published_at": "2026-12-05T02:04:42Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 1843828,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 1847367,
+      "metrics_checked_at": "2026-12-06T06:23:21.944730Z",
       "source_ids": [
         "cnn"
       ],
@@ -1231,8 +1300,8 @@
       "follow_up": "家属签证协助结果；调查程序与证据说明",
       "published_at": "2026-12-05T00:46:57Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 680312,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 681704,
+      "metrics_checked_at": "2026-12-06T06:23:20.559313Z",
       "source_ids": [
         "jeffries"
       ],
@@ -1255,8 +1324,8 @@
       "follow_up": "官员是否回应对迟缓发声和选择性关注的批评",
       "published_at": "2026-12-05T00:02:31Z",
       "verified_at": "2026-12-06T05:53:39Z",
-      "views": 15123,
-      "metrics_checked_at": "2026-12-06T05:53:39Z",
+      "views": 15139,
+      "metrics_checked_at": "2026-12-06T06:23:20.720583Z",
       "source_ids": [
         "nypost"
       ],
@@ -1280,8 +1349,8 @@
       "follow_up": "后续监督、资源投入和预防措施的具体安排",
       "published_at": "2026-12-04T23:57:50Z",
       "verified_at": "2026-12-06T05:58:03Z",
-      "views": 24096,
-      "metrics_checked_at": "2026-12-06T05:58:03Z",
+      "views": 24148,
+      "metrics_checked_at": "2026-12-06T06:23:21.875643Z",
       "source_ids": [
         "williams"
       ],
@@ -1305,8 +1374,8 @@
       "follow_up": "FOX5 已报道法医结论；继续核对检方是否正式升级指控及 12/14 庭审进展。",
       "published_at": "2026-12-04T21:58:03Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 99906,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 100028,
+      "metrics_checked_at": "2026-12-06T06:23:21.995564Z",
       "source_ids": [
         "da"
       ],
@@ -1332,8 +1401,8 @@
       "follow_up": "司法程序、受害者援助与安全措施的后续报道",
       "published_at": "2026-12-04T21:42:20Z",
       "verified_at": "2026-12-06T05:59:33Z",
-      "views": 28120,
-      "metrics_checked_at": "2026-12-06T05:59:33Z",
+      "views": 28141,
+      "metrics_checked_at": "2026-12-06T06:23:22.018727Z",
       "source_ids": [
         "gothamistnews"
       ],
@@ -1357,14 +1426,117 @@
       "follow_up": "签证协助办理结果与持续家属服务",
       "published_at": "2026-12-04T17:27:57Z",
       "verified_at": "2026-12-06T05:50:58Z",
-      "views": 1424189,
-      "metrics_checked_at": "2026-12-06T05:50:58Z",
+      "views": 1425606,
+      "metrics_checked_at": "2026-12-06T06:23:22.010892Z",
       "source_ids": [
         "schumer"
       ],
       "related_post_ids": [],
       "evidence_urls": [
         "https://api.fxtwitter.com/SenSchumer/status/2128904153137094901"
+      ]
+    },
+    {
+      "id": "2129065937961709777",
+      "url": "https://x.com/VickieforNYC/status/2129065937961709777",
+      "name": "Hon. Vickie Paladino",
+      "handle": "VickieforNYC",
+      "role": "纽约市议员",
+      "action_type": "criticism",
+      "title": "Paladino 要求严惩施暴者、增加地铁警力",
+      "summary": "Paladino批评市议会亚太裔党团的回应过弱，主张严厉追责、加强地铁警力，并批评纽约刑事司法和减监禁政策。她对案件后果的绝对化说法属于政治评论。",
+      "target": "纽约市议会亚太裔党团／市政府／纽约州司法政策",
+      "follow_up": "跟踪是否提出可执行的预算、巡防或立法方案。",
+      "published_at": "2026-12-05T04:10:50Z",
+      "views": 75473,
+      "evidence_urls": [
+        "https://api.fxtwitter.com/VickieforNYC/status/2129065937961709777",
+        "https://www.teapaw.org/VickieforNYC"
+      ],
+      "kind": "official",
+      "verified_at": "2026-12-06T06:25:19Z",
+      "metrics_checked_at": "2026-12-06T06:25:19Z",
+      "source_ids": [
+        "paladino"
+      ],
+      "related_post_ids": []
+    },
+    {
+      "id": "2127873604507287977",
+      "url": "https://x.com/CMSusanZhuang/status/2127873604507287977",
+      "name": "Council Member Susan Zhuang",
+      "handle": "CMSusanZhuang",
+      "role": "纽约市议员",
+      "action_type": "action",
+      "title": "庄文怡称已与 Jeffries 协调家属签证与社区援助",
+      "summary": "12月1日，庄文怡称其办公室正与联邦众议员Hakeem Jeffries协调家属签证，持续联络家属，并转介社区支持组织。",
+      "target": "受害者家属援助／跨境探亲协调",
+      "follow_up": "核实签证协调及持续家属援助的实际结果。",
+      "published_at": "2026-12-01T21:12:55Z",
+      "views": 13073,
+      "evidence_urls": [
+        "https://api.fxtwitter.com/CMSusanZhuang/status/2127873604507287977",
+        "https://www.teapaw.org/CMSusanZhuang"
+      ],
+      "kind": "official",
+      "verified_at": "2026-12-06T06:25:19Z",
+      "metrics_checked_at": "2026-12-06T06:25:19Z",
+      "source_ids": [
+        "zhuang"
+      ],
+      "related_post_ids": []
+    },
+    {
+      "id": "2129264112425386087",
+      "url": "https://x.com/NYCMayor/status/2129264112425386087",
+      "name": "Mayor Zohran Kwame Mamdani",
+      "handle": "NYCMayor",
+      "role": "纽约市长官方账号",
+      "action_type": "commitment",
+      "title": "市长探望家属声明的简体中文版本",
+      "summary": "市长官方账号以简体中文重发探望家属及地铁安全承诺，方便中文读者阅读。内容与已有英文声明属同一事件。",
+      "target": "市长办公室／家属／地铁安全承诺",
+      "follow_up": "继续检验安全承诺的具体执行。",
+      "published_at": "2026-12-05T17:18:18Z",
+      "views": 159071,
+      "evidence_urls": [
+        "https://api.fxtwitter.com/NYCMayor/status/2129264112425386087",
+        "https://www.teapaw.org/NYCMayor"
+      ],
+      "kind": "official",
+      "verified_at": "2026-12-06T06:25:19Z",
+      "metrics_checked_at": "2026-12-06T06:25:19Z",
+      "source_ids": [
+        "mayor"
+      ],
+      "related_post_ids": [
+        "2129218660300730525"
+      ]
+    },
+    {
+      "id": "2129335712495370519",
+      "url": "https://x.com/bradlander/status/2129335712495370519",
+      "name": "Brad Lander",
+      "handle": "bradlander",
+      "role": "纽约第10选区候任联邦众议员 · 前纽约市主计长",
+      "kind": "official",
+      "action_type": "support",
+      "title": "跨越社群差异，让夜班后的地铁成为安全的归途",
+      "summary": "Brad Lander 感谢集会组织者与到场声援者，强调梁杰才首先是一位父亲、勤劳厨师和邻居。帖子呼吁各级政府与不同社群共同反对暴力和仇恨，让下班乘地铁回家成为安全、安心的日常。",
+      "target": "各级政府 · 地铁安全 · 跨社群合作",
+      "follow_up": "跟进跨社群协作如何转为安全政策、预算与可检验承诺。",
+      "published_at": "2026-12-05T22:02:49Z",
+      "verified_at": "2026-12-06T06:22:48Z",
+      "views": 88261,
+      "metrics_checked_at": "2026-12-06T06:22:48Z",
+      "source_ids": [
+        "lander"
+      ],
+      "related_post_ids": [],
+      "evidence_urls": [
+        "https://api.fxtwitter.com/bradlander/status/2129335712495370519",
+        "https://teapaw.org/bradlander",
+        "https://voterguide.abundanceny.org/past-elections/general-2026/questionnaires/brad-lander"
       ]
     }
   ],
@@ -1435,6 +1607,40 @@
         "2128904153137094901"
       ],
       "note": "首次核查；收录截图原帖与后续法医进展，部分账号访问或检索范围受限。"
+    },
+    {
+      "attempted_at": "2026-12-06T06:19:00Z",
+      "completed_at": "2026-12-06T06:28:02Z",
+      "status": "partial",
+      "checked_source_ids": [
+        "hochul",
+        "mayor",
+        "menin",
+        "zhuang",
+        "meng",
+        "jeffries",
+        "timmons",
+        "schumer",
+        "torres",
+        "duckworth",
+        "novakhov",
+        "rajkumar",
+        "liu",
+        "levine",
+        "williams",
+        "da",
+        "nypd",
+        "mta",
+        "paladino",
+        "lander"
+      ],
+      "new_entry_ids": [
+        "2129065937961709777",
+        "2127873604507287977",
+        "2129264112425386087",
+        "2129335712495370519"
+      ],
+      "note": "首次全站更新：有限范围补查新作者、新闻、时间线、法案与公共职责；部分来源未完成新帖检索。"
     }
   ]
 }

@@ -1,0 +1,1045 @@
+{
+  "schema_version": 1,
+  "automation_id": "jacky-liang",
+  "interval_hours": 3,
+  "scope": "all_six_tabs",
+  "watchlist": {
+    "query_terms": [
+      "Jacky Liang",
+      "Jie Cai Liang",
+      "Jiecai Liang",
+      "梁杰才",
+      "梁杰财",
+      "#JusticeForJacky",
+      "#JusticeForJackyLiang",
+      "#LockThemUp"
+    ],
+    "share_accounts": [
+      "AndrewYang",
+      "BillAckman",
+      "CMSusanZhuang",
+      "JeniferRajkumar",
+      "JohnMChell",
+      "LeeKuanYimby",
+      "MarioNawfal",
+      "MichaelRapaport",
+      "MichaelforNY",
+      "MrAndyNgo",
+      "NYPostOpinion",
+      "RepJeffries",
+      "RepTimmons",
+      "SamAntar",
+      "SongYadongLFG",
+      "SpeakerMenin",
+      "TiffanyFong",
+      "Valley101_Qian",
+      "cabot_phillips",
+      "danieldaekim",
+      "lizkimtweets",
+      "mattvanswol",
+      "nspin310",
+      "quxiaoyin",
+      "shannonrwatts",
+      "taaforg",
+      "ycinnewyork"
+    ],
+    "community_accounts": [
+      "BehizyTweets",
+      "JeniferRajkumar",
+      "KirstenJohnFoy",
+      "Lynn4NYC",
+      "MarkTreyger718",
+      "NCAACoalition",
+      "PassengersUnite",
+      "RepGraceMeng",
+      "TeachCoalition",
+      "TheJewishAlly",
+      "bradlander",
+      "chrismccreight",
+      "gc22gc",
+      "isaiahrmartin",
+      "sarithaforny",
+      "sydneyaltfield"
+    ],
+    "official_and_media_accounts_file": "monitoring.json",
+    "article_sources_file": "site-data.json:media_coverage",
+    "official_policy_urls": [
+      "https://www.nysenate.gov/legislation/bills/2025/A8042",
+      "https://www.nysenate.gov/legislation/bills/2025/A10124",
+      "https://comptroller.nyc.gov/about/duties-of-the-comptroller/",
+      "https://www.advocate.nyc.gov/about/the-office",
+      "https://portal.311.nyc.gov/article/?kanumber=KA-01204"
+    ],
+    "discovery_note": "名单不是全集；每轮搜索新作者、新组织及引用回应，把核实的新来源加入相应列表。"
+  },
+  "tab_checks": {
+    "share": {
+      "status": "partial",
+      "checked_at": "2026-12-06T06:25:19Z",
+      "added_ids": [
+        "2129314237268758779",
+        "2129233915202490390",
+        "2129361078824095909",
+        "2129431940096823617"
+      ],
+      "updated_ids": [
+        "2129219784432623783",
+        "2129349926530499016",
+        "2129338782310654169",
+        "2129231981661602054",
+        "2129257264410153339",
+        "2129353905259913518",
+        "2128961118282346500",
+        "2129129611997155797",
+        "2128826932359782863",
+        "2129000158985658532",
+        "2129014631012114730",
+        "2129297460233408865",
+        "2128958397215076633",
+        "2129054632655945997",
+        "2129041772709810541",
+        "2129205649670295770",
+        "2129003446439211404",
+        "2129026331862008143",
+        "2129277954030973087",
+        "2128871263351296134",
+        "2129292089414611103",
+        "2129088964481196152",
+        "2128199753993478343",
+        "2129332359329649136",
+        "2129322419466752213",
+        "2129027948925555128",
+        "2129411754707030497",
+        "2129404794133491809"
+      ],
+      "checked_urls": [
+        "https://www.teapaw.org/BillAckman",
+        "https://www.teapaw.org/BrooklynDA",
+        "https://www.teapaw.org/CMSusanZhuang",
+        "https://www.teapaw.org/GovKathyHochul",
+        "https://www.teapaw.org/JeniferRajkumar",
+        "https://www.teapaw.org/JohnMChell",
+        "https://www.teapaw.org/LiuNewYork",
+        "https://www.teapaw.org/MTA",
+        "https://www.teapaw.org/MarkLevineNYC",
+        "https://www.teapaw.org/MichaelforNY",
+        "https://www.teapaw.org/MrAndyNgo",
+        "https://www.teapaw.org/NYCComptroller",
+        "https://www.teapaw.org/NYCMayor",
+        "https://www.teapaw.org/NYPDnews",
+        "https://www.teapaw.org/RepGraceMeng",
+        "https://www.teapaw.org/RepJeffries",
+        "https://www.teapaw.org/RepTimmons",
+        "https://www.teapaw.org/RitchieTorres",
+        "https://www.teapaw.org/SamAntar",
+        "https://www.teapaw.org/SenDuckworth",
+        "https://www.teapaw.org/SenSchumer",
+        "https://www.teapaw.org/SpeakerMenin",
+        "https://www.teapaw.org/Valley101_Qian",
+        "https://www.teapaw.org/VickieforNYC",
+        "https://www.teapaw.org/nycpa",
+        "https://www.teapaw.org/quxiaoyin"
+      ],
+      "note": "检查所列账号公开时间线首屏，补入4条诉求帖，并刷新原有28条浏览量；未覆盖全部作者或回复。"
+    },
+    "monitor": {
+      "status": "partial",
+      "checked_at": "2026-12-06T06:28:02Z",
+      "added_ids": [
+        "2129065937961709777",
+        "2127873604507287977",
+        "2129264112425386087",
+        "2129335712495370519"
+      ],
+      "updated_ids": [
+        "2129440139050934328",
+        "2129433239815131255",
+        "2129413963678900316",
+        "2129404794133491809",
+        "2129383336044814666",
+        "2129366447058993217",
+        "2129363976093835551",
+        "2129361078824095909",
+        "2129347838047924438",
+        "2129340948458926555",
+        "2129332359329649136",
+        "2129326704438980941",
+        "2129326158348996961",
+        "2129313577160806751",
+        "2129293871779578302",
+        "2129277954030973087",
+        "2129233915202490390",
+        "2129222738979991568",
+        "2129218660300730525",
+        "2129206721054662787",
+        "2129078068656456059",
+        "2129061719028781308",
+        "2129048305552228838",
+        "2129048169946235225",
+        "2129034197155168268",
+        "2129014631012114730",
+        "2129003446439211404",
+        "2129002267952972166",
+        "2128972122584154353",
+        "2128968168060170547",
+        "2128904153137094901"
+      ],
+      "checked_urls": [
+        "https://www.teapaw.org/BillAckman",
+        "https://www.teapaw.org/BrooklynDA",
+        "https://www.teapaw.org/CMSusanZhuang",
+        "https://www.teapaw.org/GovKathyHochul",
+        "https://www.teapaw.org/JeniferRajkumar",
+        "https://www.teapaw.org/JohnMChell",
+        "https://www.teapaw.org/LiuNewYork",
+        "https://www.teapaw.org/MTA",
+        "https://www.teapaw.org/MarkLevineNYC",
+        "https://www.teapaw.org/MichaelforNY",
+        "https://www.teapaw.org/MrAndyNgo",
+        "https://www.teapaw.org/NYCComptroller",
+        "https://www.teapaw.org/NYCMayor",
+        "https://www.teapaw.org/NYPDnews",
+        "https://www.teapaw.org/RepGraceMeng",
+        "https://www.teapaw.org/RepJeffries",
+        "https://www.teapaw.org/RepTimmons",
+        "https://www.teapaw.org/RitchieTorres",
+        "https://www.teapaw.org/SamAntar",
+        "https://www.teapaw.org/SenDuckworth",
+        "https://www.teapaw.org/SenSchumer",
+        "https://www.teapaw.org/SpeakerMenin",
+        "https://www.teapaw.org/Valley101_Qian",
+        "https://www.teapaw.org/VickieforNYC",
+        "https://www.teapaw.org/nycpa",
+        "https://www.teapaw.org/quxiaoyin"
+      ],
+      "note": "逐来源状态见 monitoring.json；补入4条官员原帖，市长中文声明与英文帖关联，不重复计算探望事件。"
+    },
+    "thanks": {
+      "status": "partial",
+      "checked_at": "2026-12-06T06:22:48Z",
+      "added_ids": [
+        "2129408761672716414",
+        "2129335712495370519",
+        "2129400785645740403",
+        "2129372938495529029"
+      ],
+      "updated_ids": [
+        "2129290058700406826",
+        "2129346635608052094",
+        "2128278157702901782",
+        "2129326704438980941",
+        "2129061719028781308",
+        "2129387197996429609",
+        "2129345396900327719",
+        "2129401479224303978",
+        "2129325713299841211"
+      ],
+      "checked_urls": [
+        "https://x.com/sydneyaltfield/status/2129408761672716414",
+        "https://x.com/bradlander/status/2129335712495370519",
+        "https://x.com/isaiahrmartin/status/2129400785645740403",
+        "https://x.com/TheJewishAlly/status/2129372938495529029",
+        "https://teachcoalition.org/fl/",
+        "https://voterguide.abundanceny.org/past-elections/general-2026/questionnaires/brad-lander",
+        "https://ballotpedia.org/Isaiah_Martin_(Texas)",
+        "https://x.com/TheJewishAlly"
+      ],
+      "note": "补入Sydney等4位声援者，刷新原有9条浏览量；身份有资料支持，个人声明不等于机构声明。其余社群仍持续扩展发现。"
+    },
+    "timeline": {
+      "status": "partial",
+      "checked_at": "2026-12-06T06:26:32Z",
+      "added_ids": [
+        "official-mta-20261204",
+        "org-chicago-20261205",
+        "org-mobilization-20261205",
+        "support-fundraiser-20261205",
+        "official-visas-20261201"
+      ],
+      "updated_ids": [
+        "justice-03"
+      ],
+      "checked_urls": [
+        "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
+        "https://www.worldjournal.com/wj/amp/story/121469/9922694",
+        "https://www.worldjournal.com/wj/story/121470/9922759",
+        "https://www.worldjournal.com/wj/story/121470/9922759",
+        "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+        "https://x.com/CMSusanZhuang/status/2127873604507287977"
+      ],
+      "note": "增加5个行动或声援节点，细化法医死因；未核实升级指控等预测不作为已发生事实。"
+    },
+    "literacy": {
+      "status": "partial",
+      "checked_at": "2026-12-06T06:25:19Z",
+      "added_ids": [
+        "comptroller",
+        "public-advocate"
+      ],
+      "updated_ids": [
+        "state-legislature"
+      ],
+      "checked_urls": [
+        "https://www.nysenate.gov/legislation/bills/2025/A8042",
+        "https://www.nysenate.gov/legislation/bills/2025/A10124",
+        "https://comptroller.nyc.gov/about/duties-of-the-comptroller/",
+        "https://www.advocate.nyc.gov/about/the-office",
+        "https://portal.311.nyc.gov/article/?kanumber=KA-01204"
+      ],
+      "note": "官方页面核查A8042/A10124及两个市级监督办公室职权；未重新验证所有旧机构条目，沿用原核查记录。"
+    },
+    "media": {
+      "status": "partial",
+      "checked_at": "2026-12-06T06:26:32Z",
+      "added_ids": [
+        "ap-march",
+        "pix11-medical-examiner",
+        "gothamist-march",
+        "world-chicago",
+        "world-community-mobilization"
+      ],
+      "updated_ids": [
+        "abc7-rally",
+        "abc7-interview",
+        "cnn-follow",
+        "cbs-death"
+      ],
+      "checked_urls": [
+        "https://apnews.com/article/16a45ae71f458404233451efbe35f29b",
+        "https://www.aol.com/articles/chef-jacky-liang-killed-blunt-023829000.html",
+        "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+        "https://www.worldjournal.com/wj/amp/story/121469/9922694",
+        "https://www.worldjournal.com/wj/story/121470/9922759",
+        "https://www.worldjournal.com/wj/story/121470/9922754",
+        "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+        "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
+        "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+      ],
+      "note": "新增5篇有不同信息价值的报道，更新4篇旧稿；部分原站受限，使用公开正文、索引及授权转载，未宣称覆盖所有媒体。"
+    }
+  },
+  "source_checks": {
+    "account_searches": [
+      {
+        "handle": "BillAckman",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/BillAckman",
+        "items_reviewed": 19,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 10:59 PM UTC",
+          "Dec 5, 2026 · 5:24 PM UTC",
+          "Dec 1, 2026 · 8:59 PM UTC",
+          "Dec 3, 2026 · 11:13 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/Big_Picture_89/status/2129265718898098446",
+          "https://x.com/ginamilan_/status/2129016388941472064",
+          "https://x.com/VickieforNYC/status/2129065937961709777"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "BrooklynDA",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/BrooklynDA",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Oct 14, 2026 · 6:48 PM UTC",
+          "Dec 5, 2026 · 2:12 PM UTC",
+          "Nov 25, 2026 · 8:26 PM UTC",
+          "Nov 25, 2026 · 6:18 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/BrooklynDA/status/2128972122584154353"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "CMSusanZhuang",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/CMSusanZhuang",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 10:51 PM UTC",
+          "Dec 5, 2026 · 3:02 AM UTC",
+          "Nov 30, 2026 · 6:15 PM UTC",
+          "Nov 28, 2026 · 1:24 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/CMSusanZhuang/status/2129347838047924438",
+          "https://x.com/CMSusanZhuang/status/2129048669492035809",
+          "https://x.com/CMSusanZhuang/status/2128961118282346500",
+          "https://x.com/CMSusanZhuang/status/2128240154154529191",
+          "https://x.com/CMSusanZhuang/status/2127891777105387757",
+          "https://x.com/CMSusanZhuang/status/2127879173410554306",
+          "https://x.com/CMSusanZhuang/status/2127873604507287977"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "GovKathyHochul",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/GovKathyHochul",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 4, 2026 · 4:21 PM UTC",
+          "Dec 5, 2026 · 10:23 PM UTC",
+          "Nov 26, 2026 · 2:02 AM UTC",
+          "Nov 25, 2026 · 9:04 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/GovKathyHochul/status/2129340948458926555"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "JeniferRajkumar",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/JeniferRajkumar",
+        "items_reviewed": 22,
+        "visible_date_examples": [
+          "Nov 25, 2026 · 9:00 PM UTC",
+          "Dec 5, 2026 · 3:18 PM UTC",
+          "Nov 10, 2026 · 10:31 PM UTC",
+          "Nov 8, 2026 · 3:19 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/JeniferRajkumar/status/2129233915202490390",
+          "https://x.com/JeniferRajkumar/status/2129061719028781308"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "JohnMChell",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/JohnMChell",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Apr 27, 2026 · 2:21 PM UTC",
+          "Dec 6, 2026 · 2:37 AM UTC",
+          "Nov 28, 2026 · 3:05 PM UTC",
+          "Nov 27, 2026 · 9:59 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [],
+        "result": "本次可见时间线文字未定位相关帖",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "LiuNewYork",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/LiuNewYork",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Nov 27, 2026 · 9:42 PM UTC",
+          "Nov 19, 2026 · 3:30 PM UTC",
+          "Dec 17, 2025 · 1:39 AM UTC",
+          "Nov 21, 2025 · 3:28 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [],
+        "result": "本次可见时间线文字未定位相关帖",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "MTA",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/MTA",
+        "items_reviewed": 25,
+        "visible_date_examples": [
+          "Dec 4, 2026 · 11:18 PM UTC",
+          "Dec 4, 2026 · 11:23 PM UTC",
+          "Nov 1, 2026 · 12:36 PM UTC",
+          "Nov 1, 2026 · 12:36 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [],
+        "result": "本次可见时间线文字未定位相关帖",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "MarkLevineNYC",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/MarkLevineNYC",
+        "items_reviewed": 27,
+        "visible_date_examples": [
+          "Oct 3, 2026 · 6:54 PM UTC",
+          "Dec 5, 2026 · 3:00 AM UTC",
+          "Nov 13, 2026 · 2:21 AM UTC",
+          "Nov 13, 2026 · 2:21 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/MarkLevineNYC/status/2129048305552228838"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "MichaelforNY",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/MichaelforNY",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Nov 4, 2026 · 6:44 PM UTC",
+          "Dec 6, 2026 · 2:37 AM UTC",
+          "Nov 23, 2026 · 12:04 AM UTC",
+          "Nov 19, 2026 · 1:36 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/MichaelforNY/status/2129404794133491809"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "MrAndyNgo",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/MrAndyNgo",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Oct 13, 2026 · 5:02 PM UTC",
+          "Dec 6, 2026 · 4:25 AM UTC",
+          "Dec 4, 2026 · 1:21 AM UTC",
+          "Dec 4, 2026 · 1:15 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/MrAndyNgo/status/2129431940096823617",
+          "https://x.com/MrAndyNgo/status/2129338782310654169",
+          "https://x.com/MrAndyNgo/status/2129332983341445160",
+          "https://x.com/MrAndyNgo/status/2129027273470992710",
+          "https://x.com/MrAndyNgo/status/2128692706759016565",
+          "https://x.com/MrAndyNgo/status/2128949682390843657"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "NYCComptroller",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/NYCComptroller",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 8:34 PM UTC",
+          "Dec 4, 2026 · 9:10 PM UTC",
+          "Nov 12, 2026 · 4:00 PM UTC",
+          "Nov 11, 2026 · 2:15 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/NYCComptroller/status/2129313577160806751"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "NYCMayor",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/NYCMayor",
+        "items_reviewed": 18,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 6:12 PM UTC",
+          "Dec 5, 2026 · 4:59 AM UTC",
+          "Dec 1, 2026 · 5:23 PM UTC",
+          "Dec 1, 2026 · 4:18 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/NYCMayor/status/2129078068656456059",
+          "https://x.com/NYCMayor/status/2129264112425386087",
+          "https://x.com/NYCMayor/status/2129262584020816128",
+          "https://x.com/NYCMayor/status/2128244404267995444"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "NYPDnews",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/NYPDnews",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 11:30 PM UTC",
+          "Dec 5, 2026 · 4:04 AM UTC",
+          "Nov 28, 2026 · 10:27 PM UTC",
+          "Nov 26, 2026 · 6:00 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [],
+        "result": "本次可见时间线文字未定位相关帖",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "RepGraceMeng",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/RepGraceMeng",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 9:27 PM UTC",
+          "Dec 5, 2026 · 5:00 PM UTC",
+          "Nov 30, 2026 · 7:46 PM UTC",
+          "Nov 30, 2026 · 3:46 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/RepGraceMeng/status/2129326704438980941",
+          "https://x.com/RepGraceMeng/status/2129007734250975281"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "RepJeffries",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/RepJeffries",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 11:03 PM UTC",
+          "Dec 5, 2026 · 12:46 AM UTC",
+          "Nov 22, 2026 · 7:14 PM UTC",
+          "Nov 22, 2026 · 12:28 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/RepJeffries/status/2129014631012114730"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "RepTimmons",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/RepTimmons",
+        "items_reviewed": 19,
+        "visible_date_examples": [
+          "Mar 26, 2025 · 4:06 PM UTC",
+          "Dec 5, 2026 · 11:43 PM UTC",
+          "Dec 2, 2026 · 12:19 AM UTC",
+          "Dec 1, 2026 · 8:49 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/RepTimmons/status/2129361078824095909",
+          "https://x.com/JayneZirkle/status/2129311572115775493"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "RitchieTorres",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/RitchieTorres",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Aug 4, 2020 · 10:32 PM UTC",
+          "Dec 5, 2026 · 10:56 PM UTC",
+          "Nov 22, 2026 · 7:41 PM UTC",
+          "Nov 19, 2026 · 10:11 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/RitchieTorres/status/2129222738979991568"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "SamAntar",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/SamAntar",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Jun 25, 2026 · 12:21 PM UTC",
+          "Dec 6, 2026 · 2:32 AM UTC",
+          "Dec 5, 2026 · 12:07 AM UTC",
+          "Dec 4, 2026 · 11:38 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/SamAntar/status/2129403547288478151",
+          "https://x.com/SamAntar/status/2129314237268758779",
+          "https://x.com/SamAntar/status/2129205649670295770"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "SenDuckworth",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/SenDuckworth",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 2:17 PM UTC",
+          "Dec 5, 2026 · 2:50 AM UTC",
+          "Nov 25, 2026 · 12:21 AM UTC",
+          "Nov 24, 2026 · 1:37 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/SenDuckworth/status/2129218660300730525"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "SenSchumer",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/SenSchumer",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 4, 2026 · 8:32 PM UTC",
+          "Dec 4, 2026 · 5:27 PM UTC",
+          "Nov 30, 2026 · 9:22 PM UTC",
+          "Nov 27, 2026 · 7:43 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/SenSchumer/status/2128904153137094901"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "SpeakerMenin",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/SpeakerMenin",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 5, 2026 · 9:49 PM UTC",
+          "Dec 5, 2026 · 3:16 PM UTC",
+          "Dec 2, 2026 · 8:21 PM UTC",
+          "Dec 2, 2026 · 6:07 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/SpeakerMenin/status/2129332359329649136",
+          "https://x.com/SpeakerMenin/status/2128982324947603550",
+          "https://x.com/SpeakerMenin/status/2128222979402219983"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "Valley101_Qian",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/Valley101_Qian",
+        "items_reviewed": 20,
+        "visible_date_examples": [
+          "Dec 6, 2026 · 3:04 AM UTC",
+          "Dec 2, 2026 · 11:40 PM UTC",
+          "Nov 12, 2026 · 2:22 PM UTC",
+          "Nov 12, 2026 · 2:51 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [],
+        "result": "本次可见时间线文字未定位相关帖",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "VickieforNYC",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/VickieforNYC",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Feb 20, 2026 · 11:49 PM UTC",
+          "Dec 5, 2026 · 1:39 AM UTC",
+          "Dec 5, 2026 · 9:29 PM UTC",
+          "Dec 5, 2026 · 3:08 AM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/spencerpratt/status/2129212702362919401",
+          "https://x.com/soblackandblue/status/2129375488896372822",
+          "https://x.com/AriKagan48/status/2129022783342653741",
+          "https://x.com/janccrc/status/2129383961826570296"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "nycpa",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/nycpa",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Oct 9, 2026 · 2:55 AM UTC",
+          "Dec 4, 2026 · 11:57 PM UTC",
+          "Nov 27, 2026 · 3:40 PM UTC",
+          "Nov 27, 2026 · 2:00 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [
+          "https://x.com/nycpa/status/2129002267952972166",
+          "https://x.com/nycpa/status/2128540680179818706"
+        ],
+        "result": "找到相关公开帖；本轮推荐与更新见records",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": "quxiaoyin",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "checked_public_timeline_limited",
+        "timeline_url": "https://www.teapaw.org/quxiaoyin",
+        "items_reviewed": 21,
+        "visible_date_examples": [
+          "Sep 18, 2026 · 3:17 PM UTC",
+          "Dec 6, 2026 · 6:00 AM UTC",
+          "Dec 1, 2026 · 8:53 AM UTC",
+          "Nov 30, 2026 · 9:53 PM UTC"
+        ],
+        "related_post_urls_in_visible_text": [],
+        "result": "本次可见时间线文字未定位相关帖",
+        "limitation": "只查看公开时间线首屏；包括转帖，不是完整历史、回复、视频文字或所有下属账号检索。未找到不表示未发声。"
+      },
+      {
+        "handle": null,
+        "name": "NYC Law Department",
+        "checked_at": "2026-12-06T06:25:19Z",
+        "check_status": "not_rechecked_this_round",
+        "result": "此前官方社交目录只确认LinkedIn，尚无已核实官方X账号；本轮未重新检索法律局官网。"
+      }
+    ],
+    "community_verification": [
+      {
+        "post_id": "2129408761672716414",
+        "status": "verified",
+        "checked_at": "2026-12-06T06:22:48Z",
+        "exact_author": "sydneyaltfield",
+        "published_at": "2026-12-06T02:53:05Z",
+        "published_pt": "2026-12-05 18:53:05 PT",
+        "views": 834,
+        "likes": 49,
+        "reposts": 7,
+        "sources": [
+          "https://api.fxtwitter.com/sydneyaltfield/status/2129408761672716414",
+          "https://teapaw.org/sydneyaltfield",
+          "https://teachcoalition.org/fl/"
+        ],
+        "note": "个人账号声明；简介写明 views are my own。不可写成 Teach Coalition 正式机构声明。"
+      },
+      {
+        "post_id": "2129335712495370519",
+        "status": "verified",
+        "checked_at": "2026-12-06T06:22:48Z",
+        "exact_author": "bradlander",
+        "published_at": "2026-12-05T22:02:49Z",
+        "published_pt": "2026-12-05 14:02:49 PT",
+        "views": 88261,
+        "likes": 1412,
+        "reposts": 177,
+        "sources": [
+          "https://api.fxtwitter.com/bradlander/status/2129335712495370519",
+          "https://teapaw.org/bradlander",
+          "https://voterguide.abundanceny.org/past-elections/general-2026/questionnaires/brad-lander"
+        ],
+        "note": "候任国会议员身份由X账号简介确认；犹太身份由本人在候选人问卷中明确自述。该帖声援并倡议合作，不等于已经公布具体安全预算。"
+      },
+      {
+        "post_id": "2129400785645740403",
+        "status": "verified",
+        "checked_at": "2026-12-06T06:22:48Z",
+        "exact_author": "isaiahrmartin",
+        "published_at": "2026-12-06T02:21:24Z",
+        "published_pt": "2026-12-05 18:21:24 PT",
+        "views": 66762,
+        "likes": 2778,
+        "reposts": 245,
+        "sources": [
+          "https://api.fxtwitter.com/isaiahrmartin/status/2129400785645740403",
+          "https://teapaw.org/isaiahrmartin",
+          "https://ballotpedia.org/Isaiah_Martin_(Texas)"
+        ],
+        "note": "未核实其族裔自述，按公众与政治活动身份归类，不按外貌、名字推断。"
+      },
+      {
+        "post_id": "2129372938495529029",
+        "status": "verified",
+        "checked_at": "2026-12-06T06:22:48Z",
+        "exact_author": "TheJewishAlly",
+        "published_at": "2026-12-06T00:30:45Z",
+        "published_pt": "2026-12-05 16:30:45 PT",
+        "views": 768,
+        "likes": 58,
+        "reposts": 12,
+        "sources": [
+          "https://api.fxtwitter.com/TheJewishAlly/status/2129372938495529029",
+          "https://teapaw.org/TheJewishAlly",
+          "https://x.com/TheJewishAlly"
+        ],
+        "note": "账号自述 Non Jewish woman，不可归为犹太裔身份；是明确的犹太社群盟友。"
+      }
+    ],
+    "media_coverage": [
+      {
+        "publisher": "AP",
+        "status": "new_march_report_verified",
+        "url": "https://apnews.com/article/16a45ae71f458404233451efbe35f29b",
+        "limitation": "公开搜索索引可读，直接打开受限。"
+      },
+      {
+        "publisher": "ABC7",
+        "status": "existing_articles_refreshed",
+        "urls": [
+          "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+          "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+        ]
+      },
+      {
+        "publisher": "CNN / KESQ",
+        "status": "existing_republication_refreshed",
+        "url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
+      },
+      {
+        "publisher": "CBS New York",
+        "status": "existing_article_refreshed",
+        "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+      },
+      {
+        "publisher": "PIX11",
+        "status": "new_report_via_republisher_verified",
+        "url": "https://www.aol.com/articles/chef-jacky-liang-killed-blunt-023829000.html",
+        "limitation": "原站抓取受限；使用可核实的 AOL 转载链接。"
+      },
+      {
+        "publisher": "Gothamist",
+        "status": "new_march_report_verified",
+        "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack"
+      },
+      {
+        "publisher": "世界日报",
+        "status": "new_cross_city_and_community_reporting_verified",
+        "urls": [
+          "https://www.worldjournal.com/wj/amp/story/121469/9922694",
+          "https://www.worldjournal.com/wj/story/121470/9922759",
+          "https://www.worldjournal.com/wj/story/121470/9922754"
+        ]
+      },
+      {
+        "publisher": "The Guardian",
+        "status": "ap_syndication_verified",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march"
+      },
+      {
+        "publisher": "NBC / BBC / Reuters",
+        "status": "no_additional_article_verified_in_limited_search",
+        "limitation": "检索覆盖有限；不是认定媒体未报道或沉默。"
+      },
+      {
+        "publisher": "FOX5",
+        "status": "direct_article_not_independently_read",
+        "url": "https://www.fox5ny.com/news/brooklyn-subway-beating-victims-death-ruled-homicide",
+        "limitation": "本轮打开受限；法医信息已有 ABC7 和 PIX11 支持。"
+      }
+    ]
+  },
+  "pending_claims": [
+    {
+      "topic": "最年幼涉案者可能升级谋杀指控",
+      "url": "https://www.worldjournal.com/wj/story/121470/9922706",
+      "finding": "世界日报转述消息人士称预计下周升级；属于报道预期，不能加入已发生的司法里程碑。",
+      "next_check": "市法律局或正式法庭程序可公开信息。"
+    },
+    {
+      "topic": "最年幼涉案者周一再出庭",
+      "url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
+      "sort_date": "2026-12-07",
+      "finding": "CNN 报道周一返回家庭法院；本轮没有法院或市法律局独立确认。",
+      "status": "secondary_reported_future_date"
+    }
+  ],
+  "excluded_claims": [
+    {
+      "url": "https://x.com/SamAntar/status/2129403547288478151",
+      "reason": "帖子称州长、议长、市长在39分钟内发声；可见原帖UTC时间分别为12月2日20:07、20:21、21:46，跨度约99分钟。不要推荐或照抄39分钟主张。",
+      "comparison_urls": [
+        "https://x.com/GovKathyHochul/status/2128219559706628557",
+        "https://x.com/SpeakerMenin/status/2128222979402219983",
+        "https://x.com/NYCMayor/status/2128244404267995444"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "attempted_at": "2026-12-06T06:19:00Z",
+      "completed_at": "2026-12-06T06:28:02Z",
+      "status": "partial",
+      "tabs": {
+        "share": {
+          "status": "partial",
+          "added_ids": [
+            "2129314237268758779",
+            "2129233915202490390",
+            "2129361078824095909",
+            "2129431940096823617"
+          ],
+          "updated_count": 28
+        },
+        "monitor": {
+          "status": "partial",
+          "added_ids": [
+            "2129065937961709777",
+            "2127873604507287977",
+            "2129264112425386087",
+            "2129335712495370519"
+          ],
+          "updated_count": 31
+        },
+        "thanks": {
+          "status": "partial",
+          "added_ids": [
+            "2129408761672716414",
+            "2129335712495370519",
+            "2129400785645740403",
+            "2129372938495529029"
+          ],
+          "updated_count": 9
+        },
+        "timeline": {
+          "status": "partial",
+          "added_ids": [
+            "official-mta-20261204",
+            "org-chicago-20261205",
+            "org-mobilization-20261205",
+            "support-fundraiser-20261205",
+            "official-visas-20261201"
+          ],
+          "updated_count": 1
+        },
+        "literacy": {
+          "status": "partial",
+          "added_ids": [
+            "comptroller",
+            "public-advocate"
+          ],
+          "updated_count": 1
+        },
+        "media": {
+          "status": "partial",
+          "added_ids": [
+            "ap-march",
+            "pix11-medical-examiner",
+            "gothamist-march",
+            "world-chicago",
+            "world-community-mobilization"
+          ],
+          "updated_count": 4
+        }
+      },
+      "note": "全站首轮补查；新收录不等于刚发布。历史内容保留，未核实范围如实记录。"
+    }
+  ]
+}

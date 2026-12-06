@@ -250,10 +250,9 @@
     }
 
     function timelinePage() {
-      const dateOrder=['11/25 夜','11/25-26','11/26','11/27-12/2','11/30','12/1','12/2','12/2、4','12/3','12/4','12/4 晚','12/5','12/14'];
       const events=data.timeline.groups.flatMap(g=>g.events.map(event=>({...event,category:g.title})));
-      const dates=[...new Set(events.map(e=>e.date_label))].sort((a,b)=>dateOrder.indexOf(a)-dateOrder.indexOf(b));
-      const history=dates.map(date=>`<section class="timeline-day"><h3 class="timeline-date">${esc(date)}</h3><div class="timeline-entries">${events.filter(e=>e.date_label===date).map(ev=>`<article class="timeline-event"><p class="event-category">${esc(ev.category)}</p><h4>${esc(ev.title)}</h4><p>${esc(ev.detail)}</p><div class="source-row">${sourceLink(ev.source_url,'来源 ↗',ev.id)}${(ev.additional_sources||[]).map(x=>sourceLink(x.url,x.label)).join('')}</div></article>`).join('')}</div></section>`).join('');
+      const days=[...new Map(events.map(e=>[e.sort_date+'|'+e.date_label,{date:e.date_label,sort:e.sort_date}])).values()].sort((a,b)=>a.sort.localeCompare(b.sort));
+      const history=days.map(({date,sort})=>`<section class="timeline-day"><h3 class="timeline-date">${esc(date)}</h3><div class="timeline-entries">${events.filter(e=>e.date_label===date&&e.sort_date===sort).map(ev=>`<article class="timeline-event"><p class="event-category">${esc(ev.category)}</p><h4>${esc(ev.title)}</h4><p>${esc(ev.detail)}</p><div class="source-row">${sourceLink(ev.source_url,'来源 ↗',ev.id)}${(ev.additional_sources||[]).map(x=>sourceLink(x.url,x.label)).join('')}</div></article>`).join('')}</div></section>`).join('');
       return intro(data.timeline.title,data.timeline.context)+`<div class="case-dates"><p><strong>11/25</strong><span>下班途中遇袭</span></p><p><strong>12/4</strong><span>抢救九天后去世</span></p><p><strong>12/5</strong><span>跨桥声援游行</span></p></div><div class="timeline-list">${history}</div><details class="context-details evidence-details"><summary>相关影像</summary><div class="evidence-strip"><figure><img loading="lazy" src="assets/jacky.jpg" width="640" height="360" alt="梁杰才生前照"><figcaption>生前照：Jimmy Wu / ABC</figcaption></figure><figure><img loading="lazy" src="assets/incident.jpg" width="640" height="640" alt="地铁站袭击画面"><figcaption>地铁站袭击画面</figcaption></figure></div></details><aside class="next-page"><h3>从公共承诺到你的权利</h3><a href="literacy.html" class="button button-green">了解你的权利，追问具体责任</a></aside>`;
     }
 
@@ -325,7 +324,7 @@
     });
   }
 
-  fetch(page==='monitor'?'monitoring.json?check='+Math.floor(Date.now()/180000):'site-data.json'+(contentVersion?'?v='+encodeURIComponent(contentVersion):''),page==='monitor'?{cache:'no-store'}:{})
+  fetch((page==='monitor'?'monitoring.json':'site-data.json')+'?check='+Math.floor(Date.now()/180000)+(contentVersion?'&v='+encodeURIComponent(contentVersion):''),{cache:'no-store'})
     .then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();})
     .then(data=>{
       if(page==='monitor')monitorPage(data);else render(data);
