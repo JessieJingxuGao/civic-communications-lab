@@ -93,42 +93,16 @@
     } finally {clearTimeout(timer);}
   }
 
-  function resizeTemplate(box) {
-    const text=box.querySelector('.share-text');text.style.height='auto';
-    text.style.height=Math.min(text.scrollHeight+2,360)+'px';
-  }
   document.addEventListener('toggle',event=>{
     const box=event.target;
     if(!box.open)return;
-    if(box.matches('.share-template'))resizeTemplate(box);
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
-  window.addEventListener('resize',()=>document.querySelectorAll('.share-template[open]').forEach(resizeTemplate));
-  document.addEventListener('click',async event=>{
+  document.addEventListener('click',event=>{
     const filterButton=event.target.closest('[data-post-filter]');
     if(filterButton){setShareFilter?.(filterButton.dataset.postFilter,{updateHash:true,trackEvent:true});return;}
     const retry=event.target.closest('[data-retry-preview]');
     if(retry){showPreview(retry.closest('.post-preview'));return;}
-    const languageButton=event.target.closest('[data-share-language]');
-    if(languageButton){
-      const box=languageButton.closest('.share-template'), language=languageButton.dataset.shareLanguage;
-      const post=sharePosts.get(box.dataset.postId);box.dataset.language=language;
-      box.querySelectorAll('[data-share-language]').forEach(button=>button.setAttribute('aria-pressed',String(button===languageButton)));
-      const text=box.querySelector('.share-text');text.value=post.share_templates[language]+'\n\n'+post.url;
-      text.lang=language==='zh'?'zh-Hans':'en';box.querySelector('.copy-status').textContent='';resizeTemplate(box);return;
-    }
-    const copyButton=event.target.closest('[data-copy-template]');
-    if(copyButton){
-      const box=copyButton.closest('.share-template'), text=box.querySelector('.share-text');
-      const status=box.querySelector('.copy-status'), language=box.dataset.language;copyButton.disabled=true;
-      try{
-        if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
-        await navigator.clipboard.writeText(text.value);
-        if(box.dataset.language===language)status.textContent='已复制文案和原帖链接，可粘贴到 X。';
-        track('template_copy',{post_id:box.dataset.postId,language});
-      }catch{text.focus();text.select();status.textContent='请长按文案或按 Ctrl / ⌘ + C 复制。';}
-      finally{copyButton.disabled=false;}return;
-    }
     const link=event.target.closest('a[data-track]');
     if(link)track(link.dataset.track,{item_id:link.dataset.itemId||'',post_id:link.dataset.postId||'',destination:link.dataset.destination||'',link_url:link.href.split('?')[0]});
   });
@@ -171,12 +145,6 @@
       const ids=postCategories(id);
       return `<div class="post-categories" aria-label="帖子诉求">${ids.length?ids.map(c=>`<span class="post-category">${esc(categoryLabels.get(c)||categories.get(c)?.label||c)}</span>`).join(''):'<span class="post-category">其他诉求</span>'}</div>`;
     };
-    let shareIndex=0;
-    const template=p=>{
-      if(!p.share_templates)return '';
-      const controlId='share-'+(++shareIndex);
-      return `<details class="share-template" data-post-id="${p.id}" data-language="zh"><summary>转发文案<span>中 / EN</span></summary><div class="share-body"><div class="share-languages" role="group" aria-label="选择转发文案语言"><button type="button" data-share-language="zh" aria-pressed="true" aria-controls="${controlId}">中文</button><button type="button" data-share-language="en" aria-pressed="false" aria-controls="${controlId}" lang="en">English</button></div><label class="sr-only" for="${controlId}">转发 ${esc(p.name)} 帖子的参考文案与原帖链接</label><textarea class="share-text" id="${controlId}" lang="zh-Hans" rows="7" readonly spellcheck="false">${esc(p.share_templates.zh+'\n\n'+p.url)}</textarea><button class="copy-template" type="button" data-copy-template>复制文案与链接</button><p class="copy-status" role="status" aria-live="polite"></p></div></details>`;
-    };
     const card=(id,override={})=>{
       const p={...sharePosts.get(id),...override};
       const heading=page==='thanks'?'h4':'h3';
@@ -188,7 +156,7 @@
         <div class="poster"><p class="poster-name">${esc(p.name)}</p><p class="poster-role">${esc(p.role)}</p></div>
         <div class="post-meta"><span class="views" title="核查：${esc(p.metrics_checked)}">约 ${esc(p.views)} 浏览</span><div class="card-actions"><a href="${esc(p.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${p.id}">查看原帖 ↗</a><a href="${esc(p.profile)}" target="_blank" rel="noopener" data-track="profile_click" data-post-id="${p.id}">作者主页</a></div></div>
         ${extraSources(p.additional_sources)}
-        <div class="card-expanders"><details class="post-preview" data-post-id="${p.id}" data-state="idle"><summary>预览原帖<span>X</span></summary><div class="preview-body"><p class="preview-status" role="status" aria-live="polite"></p><div class="x-embed"></div><button type="button" class="retry-preview" data-retry-preview hidden>重新载入预览</button></div></details>${template(p)}</div>
+        <div class="card-expanders"><details class="post-preview" data-post-id="${p.id}" data-state="idle"><summary>预览原帖<span>X</span></summary><div class="preview-body"><p class="preview-status" role="status" aria-live="polite"></p><div class="x-embed"></div><button type="button" class="retry-preview" data-retry-preview hidden>重新载入预览</button></div></details></div>
       </article>`;
     };
 
@@ -196,7 +164,7 @@
       const filters=filterOptions.map(f=>`<button type="button" class="post-filter" data-post-filter="${f.id}" aria-pressed="${f.id==='all'}" aria-controls="post-list">${esc(f.label)}</button>`).join('');
       const m=data.context_notes.media,c=m.procedure_correction;
       const mediaContext=`<details class="context-details media-context" id="media-context"><summary>继续追问：更正、编辑标准与后续报道</summary><div><h4>要求 CNN 更正程序表述</h4><p>${esc(c.detail)} ${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p><p class="boundary-note">${esc(m.coverage_note)}</p></div></details>`;
-      return `<section id="posts">${intro('请转发支持','每条都附具体诉求、作者身份与中英文转发文案。默认按内容质量与传播量综合推荐。')}<div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div>${mediaContext}</section><aside class="next-page"><h3>也向跨社群支持者说声谢谢</h3><p>感谢公开声援与实际行动，让共同的安全诉求继续得到支持。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
+      return `<section id="posts">${intro('请转发支持','每条都附具体诉求、作者身份与原帖链接。默认按内容质量与传播量综合推荐。')}<div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div>${mediaContext}</section><aside class="next-page"><h3>也向跨社群支持者说声谢谢</h3><p>感谢公开声援与实际行动，让共同的安全诉求继续得到支持。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
     }
 
     function thanksPage() {
@@ -240,7 +208,7 @@
         let visible=0;
         cards.forEach(card=>{
           card.hidden=filter!=='all'&&!membership.get(card.dataset.postId)?.has(filter);
-          if(!card.hidden){visible++;card.querySelectorAll('.share-template[open]').forEach(resizeTemplate);}
+          if(!card.hidden)visible++;
         });
         buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.postFilter===filter)));
         const orderLabel=sortMode==='views'?'浏览量优先':'综合推荐';

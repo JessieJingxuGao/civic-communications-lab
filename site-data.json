@@ -18,10 +18,6 @@
       "page_count": 4
     },
     "title_en": "The march is over. The work is not.",
-    "share_template_languages": [
-      "zh",
-      "en"
-    ],
     "x_links_updated": "2026-12-05 20:38 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
     "post_ordering": "editorial_recommendation_by_category_with_optional_recorded_views_sort"
@@ -158,10 +154,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "CNN，请公开何时披露受害者与涉案者族裔的编辑标准，并说明本案如何适用。同类报道应采用一致规则。#JusticeForJacky",
-        "en": "CNN: publish your standards for identifying the race of victims and suspects, and explain how they apply to Jacky's case. Comparable reporting should follow consistent rules. #JusticeForJacky"
-      },
       "target": "CNN"
     },
     {
@@ -184,10 +176,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "ABC 应清楚呈现梁被暴力袭击后死亡的经过。请回应“succumbed to injuries”的措辞争议，以及删帖、道歉的要求。#JusticeForJacky",
-        "en": "ABC should clearly state that Jacky died after a violent assault. Respond to concerns about \"succumbed to injuries\" and the call to remove the post and apologize. #JusticeForJacky"
-      },
       "target": "ABC News"
     },
     {
@@ -211,10 +199,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "NYT，请解释梁案社媒帖省略族裔信息的编辑取舍，并公开判断新闻相关性的标准，让读者能检验是否一致。#JusticeForJacky",
-        "en": "NYT: explain why race was omitted from your post about Jacky. Publish the criteria for deciding when that information is relevant, so readers can assess consistency. #JusticeForJacky"
-      },
       "target": "The New York Times"
     },
     {
@@ -238,10 +222,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "NYT，请回应这两起地铁死亡案报道的对照，说明为何族裔信息的呈现不同，并公开两案适用的编辑标准。#JusticeForJacky",
-        "en": "NYT: respond to this comparison of two subway deaths. Explain the different treatment of racial details and publish the editorial standards applied to both cases. #JusticeForJacky"
-      },
       "target": "The New York Times"
     },
     {
@@ -261,10 +241,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "NYT，请回应选择性披露族裔的质疑，说明梁案与其他暴力案件适用的规则。公开标准，让读者核对。#JusticeForJacky",
-        "en": "NYT: address the criticism of selective racial disclosure. Explain the rules applied to Jacky's case and other violent crimes, and make those standards public. #JusticeForJacky"
-      },
       "target": "The New York Times"
     },
     {
@@ -284,10 +260,6 @@
       "category_ids": [
         "justice"
       ],
-      "share_templates": {
-        "zh": "我支持完整调查梁案，包括是否存在仇恨动机。对无力自卫者继续施暴绝不能被淡化，请以证据查明每名涉案者的行为，依法追责。 #JusticeForJacky",
-        "en": "I want a full investigation, including whether bias played a role. Violence against someone unable to defend himself must not be minimized; establish each suspect's actions and pursue justice based on evidence. #JusticeForJacky"
-      },
       "target": "警方／检方"
     },
     {
@@ -310,10 +282,6 @@
       "category_ids": [
         "safety"
       ],
-      "share_templates": {
-        "zh": "支持增加警力、加强地铁巡防和及时翻译服务。请市府公布人员配置、落实时间，并解释梁家属通知过程中的沟通问题。#JusticeForJacky",
-        "en": "Support stronger subway patrols and timely interpretation. City officials should publish staffing plans and timelines, and explain the communication problems in notifying Jacky's family. #JusticeForJacky"
-      },
       "target": "纽约市政府／NYPD"
     },
     {
@@ -336,10 +304,6 @@
       "category_ids": [
         "government"
       ],
-      "share_templates": {
-        "zh": "我支持 Daniel Dae Kim 的追问：市长的安全承诺何时兑现？请公开保护亚裔及所有纽约人的措施、预算和进度。 #JusticeForJacky",
-        "en": "I share Daniel Dae Kim's demand for action. Mayor, show how your safety promises will protect Asian Americans and all New Yorkers, with concrete measures, funding and progress updates. #JusticeForJacky"
-      },
       "target": "纽约市长"
     },
     {
@@ -363,10 +327,6 @@
       "category_ids": [
         "government"
       ],
-      "share_templates": {
-        "zh": "我支持追问市长回应梁案为何迟缓。请公开回应时间线，把受害者与家属的需要放在优先位置，并说明下一步行动。 #JusticeForJacky",
-        "en": "I support asking why the mayor's response took so long. Please explain the response timeline, prioritize the victim's family and tell New Yorkers what happens next. #JusticeForJacky"
-      },
       "target": "纽约市长 · 市政府"
     },
     {
@@ -389,10 +349,6 @@
       "category_ids": [
         "justice"
       ],
-      "share_templates": {
-        "zh": "我认同严重暴力必须受到相称惩罚。请州议会检讨少年司法，让责任与伤害相称，把保护受害者落实为政策。 #JusticeForJacky",
-        "en": "I believe grave violence must carry consequences proportionate to the harm. State lawmakers should review juvenile justice policy and make protecting victims a concrete priority. #JusticeForJacky"
-      },
       "target": "左派政策制定者／涉案施暴者"
     },
     {
@@ -412,10 +368,6 @@
       "category_ids": [
         "family"
       ],
-      "share_templates": {
-        "zh": "我支持 Jeffries 协助家属赴美的行动，以及要求调查潜在仇恨动机的呼吁。请持续跟进签证与家属援助，让调查以证据为依据。 #JusticeForJacky",
-        "en": "I welcome Jeffries' commitment to help the family with visas and seek an investigation into possible bias. Please follow through on family assistance and let the evidence guide the investigation. #JusticeForJacky"
-      },
       "target": "家属援助／警方与检方"
     },
     {
@@ -438,10 +390,6 @@
       "category_ids": [
         "awareness"
       ],
-      "share_templates": {
-        "zh": "我支持跨桥游行的追责诉求。游行结束后，也请持续公开案件进展、保护乘客，让这场集体行动推动真正的改变。 #JusticeForJacky",
-        "en": "I stand with the marchers demanding justice. After the march, keep the public informed about the cases and turn this collective call into lasting protection for subway riders. #JusticeForJacky"
-      },
       "target": "公众与声援者"
     },
     {
@@ -464,10 +412,6 @@
       "category_ids": [
         "family"
       ],
-      "share_templates": {
-        "zh": "我感谢 TAAF 为家属对接公益律师，也希望援助持续到位。请继续说明法律援助与地铁安全合作的进展，让声援变成实际帮助。 #JusticeForJacky",
-        "en": "I appreciate TAAF connecting the family with pro bono counsel. Please sustain that support and share progress on legal assistance and transit safety partnerships so solidarity delivers practical help. #JusticeForJacky"
-      },
       "target": "家属援助"
     },
     {
@@ -487,10 +431,6 @@
       "category_ids": [
         "family"
       ],
-      "share_templates": {
-        "zh": "我愿意把声援变成家属能用上的帮助。请支持原帖分享的家属 GoFundMe，或继续分享募款，让他们不必独自承担失去至亲后的负担。 #JusticeForJacky",
-        "en": "I want solidarity to help Jacky's family in practical ways. Please support or share the family GoFundMe linked in this post so they do not have to face the financial burden of this loss alone. #JusticeForJacky"
-      },
       "target": "家属援助"
     },
     {
@@ -510,10 +450,6 @@
       "category_ids": [
         "justice"
       ],
-      "share_templates": {
-        "zh": "我支持对严重致命暴力适用成人追诉的诉求。请州议会审议现行年龄门槛，并依法追究本案责任，让责任与伤害相称。 #JusticeForJacky",
-        "en": "I support adult prosecution for grave, fatal violence. Lawmakers should review age thresholds, and everyone responsible for Jacky's death should face lawful, proportionate accountability. #JusticeForJacky"
-      },
       "target": "检方／法院"
     },
     {
@@ -533,10 +469,6 @@
       "category_ids": [
         "justice"
       ],
-      "share_templates": {
-        "zh": "请市长明确回答：是否支持赋予法官决定严重暴力案件是否按成人程序审理的裁量权？请把全面追责的承诺变成具体改革提案。 #JusticeForJacky",
-        "en": "Mayor: will you support giving judges discretion to decide whether grave violence cases should be tried in adult court? Turn promises of accountability into a concrete reform proposal. #JusticeForJacky"
-      },
       "target": "纽约市长（修法立场）"
     },
     {
@@ -557,10 +489,6 @@
       "category_ids": [
         "government"
       ],
-      "share_templates": {
-        "zh": "我支持 Fleming 对选择性关注的质疑：移民遭遇致命暴力，同样值得官员及时回应。请用一致标准关心受害者，并交代具体保护行动。 #JusticeForJacky",
-        "en": "I share Fleming's concern about selective attention. Immigrants facing deadly violence deserve a prompt response too; officials should apply consistent standards of concern and explain concrete action. #JusticeForJacky"
-      },
       "target": "纽约民选官员"
     },
     {
@@ -581,10 +509,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "ABC《World News Tonight》，请回应“死讯后才报道”的批评，解释全国晚间新闻的选题标准，并持续跟进调查与庭审。#JusticeForJacky",
-        "en": "ABC World News Tonight: respond to the criticism that coverage came only after Jacky's death. Explain national evening news priorities and keep following the case. #JusticeForJacky"
-      },
       "target": "ABC《World News Tonight》"
     },
     {
@@ -604,10 +528,6 @@
       "category_ids": [
         "government"
       ],
-      "share_templates": {
-        "zh": "我支持现场对市长的问责。请回应庄文怡与社区的要求，公布地铁安全措施、负责人、预算与进度，让承诺有结果。 #JusticeForJacky",
-        "en": "I support the community's call to hold the mayor accountable. Please answer Susan Zhuang's demand with a subway safety plan, named officials, funding and progress updates. #JusticeForJacky"
-      },
       "target": "纽约市长"
     },
     {
@@ -627,10 +547,6 @@
       "category_ids": [
         "justice"
       ],
-      "share_templates": {
-        "zh": "我支持批评这段采访中替暴力开脱、反责受害者的说法。家长应正视伤害、配合调查，并承担教育与监督责任。 #JusticeForJacky",
-        "en": "I reject the excuses and victim-blaming in this interview. Parents should face the harm at issue, cooperate with the investigation and take responsibility for guiding and supervising their children. #JusticeForJacky"
-      },
       "target": "涉案者家长"
     },
     {
@@ -649,10 +565,6 @@
       "category_ids": [
         "awareness"
       ],
-      "share_templates": {
-        "zh": "我愿意转发这场声援，让更多人看见 Jacky 的故事。请持续关注家属和调查进展，把公共安全留在公众视野里。 #JusticeForJacky",
-        "en": "I am sharing this rally so more people see Jacky's story and the community standing with his family. Please keep following the investigation and the call for public safety. #JusticeForJacky"
-      },
       "target": "公众与声援者"
     },
     {
@@ -671,10 +583,6 @@
       "category_ids": [
         "awareness"
       ],
-      "share_templates": {
-        "zh": "我和这些声援者一起哀悼 Jacky，惦念他的母亲、孩子与家人。每个人都应平安下班回家，请继续支持家属。 #JusticeForJacky",
-        "en": "I join those mourning Jacky and thinking of his mother, son and family. Everyone deserves to get home safely after work; please keep supporting those he left behind. #JusticeForJacky"
-      },
       "target": "家属与公众"
     },
     {
@@ -695,10 +603,6 @@
         "safety",
         "thanks"
       ],
-      "share_templates": {
-        "zh": "请市府回应依法公开相关监控的要求，说明逃票执法与夜间巡防措施，保障夜班劳动者安全回家。#JusticeForJacky",
-        "en": "City officials: respond to calls to release relevant surveillance footage, explain fare enforcement and nighttime patrol plans, and protect workers traveling home after late shifts. #JusticeForJacky"
-      },
       "target": "纽约市政府／NYPD"
     },
     {
@@ -717,10 +621,6 @@
       "category_ids": [
         "safety"
       ],
-      "share_templates": {
-        "zh": "支持 TAAF 要求完整调查、即时语言服务和地铁安全投入。重伤通知与求助不应受语言阻碍，请把及时翻译落实到家属沟通。#JusticeForJacky",
-        "en": "Support TAAF's call for a full investigation, immediate language services and subway safety investment. Families need timely, understandable notification and help after a serious injury. #JusticeForJacky"
-      },
       "target": "纽约市政府／警方／交通部门"
     },
     {
@@ -739,10 +639,6 @@
       "category_ids": [
         "safety"
       ],
-      "share_templates": {
-        "zh": "感谢 Julie Menin 到场声援。请把增加警力与暴力预防投入落实为公开预算、部署地点和时间表，让支持变成安全保障。#JusticeForJacky",
-        "en": "Thank you, Julie Menin, for showing up. Turn support for police resources and violence prevention into public budgets, deployment locations and timelines that residents can track. #JusticeForJacky"
-      },
       "target": "纽约市议会／市政府／NYPD"
     },
     {
@@ -769,10 +665,6 @@
           "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s"
         }
       ],
-      "share_templates": {
-        "zh": "感谢 Mark Treyger 声援亚裔社区，也记得社群之间曾有的支持。愿犹太与亚裔社群持续互相保护，共同争取安全回家的权利。#JusticeForJacky",
-        "en": "Thank you, Mark Treyger, for standing with Asian New Yorkers and recognizing mutual support. Jewish and Asian communities can keep protecting one another and working for everyone's safety. #JusticeForJacky"
-      },
       "target": "亚裔与犹太社群"
     },
     {
@@ -792,10 +684,6 @@
       "category_ids": [
         "thanks"
       ],
-      "share_templates": {
-        "zh": "感谢 Lynn Schulman 与声援者站在一起。让集会后的支持延续为梁案的责任追究，以及亚裔邻里和所有纽约人的共同安全。#JusticeForJacky",
-        "en": "Thank you, Lynn Schulman, for standing with supporters. Let the turnout become sustained accountability for Jacky and lasting safety for Asian neighborhoods and all New Yorkers. #JusticeForJacky"
-      },
       "target": "市议会与社区声援者"
     },
     {
@@ -814,10 +702,6 @@
       "category_ids": [
         "thanks"
       ],
-      "share_templates": {
-        "zh": "感谢 Grace Meng 同时悼念梁杰才与 Javits Frimpong。支持防仇恨与暴力干预投入，让不同族裔的纽约人都能安全回家。#JusticeForJacky",
-        "en": "Thank you, Grace Meng, for mourning Jacky Liang and Javits Frimpong. Support hate prevention and violence intervention funding so New Yorkers of every background can get home safely. #JusticeForJacky"
-      },
       "target": "联邦议员与公共安全投入"
     },
     {
@@ -838,10 +722,6 @@
       "posted_date": "2026-12-04",
       "metrics_checked": "2026-12-05 20:08 PT",
       "identity_url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/",
-      "share_templates": {
-        "zh": "感谢 Jenifer Rajkumar 为梁杰才和夜班劳动者发声。支持全天候地铁安全、及时求助和暴力预防，请把 Safe Subways Act 与家属援助落实为行动。#JusticeForJacky",
-        "en": "Thank you, Jenifer Rajkumar, for standing with Jacky and late-shift workers. Turn the Safe Subways Act, emergency help, violence prevention and family support into action. Safe rides home for all. #JusticeForJacky"
-      },
       "target": "纽约州议会／地铁安全相关部门"
     },
     {
@@ -862,10 +742,6 @@
       "posted_date": "2026-12-05",
       "metrics_checked": "2026-12-05 20:08 PT",
       "identity_url": "https://www.passengersunited.org/",
-      "share_templates": {
-        "zh": "感谢 Passengers United 在梁案后以中英文邀请大家讨论地铁安全。请关注并参与线上论坛，让乘客、交通员工和应急人员共同推动安全改进。#JusticeForJacky",
-        "en": "Thank you, Passengers United, for bringing riders, transit workers and responders together after Jacky’s death. Join the online forum and help turn this discussion into safer subways for everyone. #JusticeForJacky"
-      },
       "target": "地铁安全相关部门（公众论坛）"
     },
     {
@@ -890,10 +766,6 @@
           "url": "https://x.com/ScooterCasterNY/status/2129303512559632753"
         }
       ],
-      "share_templates": {
-        "zh": "让更多人看见这场为 Jacky 发声的游行。感谢记录和传播现场的人；请继续关注家属、案件进展与地铁安全，让游行后的问责持续下去。#JusticeForJacky",
-        "en": "Help more people see this march for Jacky. Thank you to those documenting and sharing it. Keep following the family, the cases and subway safety. The march is over. The work is not. #JusticeForJacky"
-      },
       "target": "公众与现场记录者"
     },
     {
@@ -913,10 +785,6 @@
       ],
       "metrics_checked": "2026-12-05 20:38 PT",
       "posted_date": "2026-12-05",
-      "share_templates": {
-        "zh": "感谢 George 看见并支持这场为 Jacky 发声的和平游行。欢迎更多人持续关注家属、司法进展和所有人的通勤安全，让这份支持延续下去。#JusticeForJacky",
-        "en": "Thank you, George, for recognizing this peaceful march for Jacky. Please keep standing with the family and following the cases. Safe rides home for all should unite us beyond this march. #JusticeForJacky"
-      },
       "views_snapshot": 578589,
       "target": "公众与跨社群支持者"
     },
@@ -938,10 +806,6 @@
         "government",
         "justice"
       ],
-      "share_templates": {
-        "zh": "请纽约市与州政府交代：此前面对涉案少年的风险，做过哪些干预？哪些环节失效？公布调查、责任部门和整改期限，让家属与公众看到改变。#JusticeForJacky",
-        "en": "NYC and state officials: what interventions followed the reported arrests, what failed, and what will change? Give Jacky's family answers, identify responsible agencies, and publish a plan with deadlines. #JusticeForJacky"
-      },
       "additional_sources": [
         {
           "label": "核对涉案者年龄与司法程序",
@@ -968,10 +832,6 @@
       "category_ids": [
         "media"
       ],
-      "share_templates": {
-        "zh": "媒体的编辑取舍需要一致标准。请 ABC 回应梁案措辞争议，也请美国媒体解释族裔披露与新闻价值判断，给予受害者及后续追责应有的关注。#JusticeForJacky",
-        "en": "Editorial choices need consistent standards. ABC should address the wording of its Jacky Liang coverage. Newsrooms should explain their decisions on race and newsworthiness, and keep reporting on the victim and accountability. #JusticeForJacky"
-      },
       "additional_sources": [
         {
           "label": "硅谷101：陈茜介绍",
@@ -1002,10 +862,6 @@
       "category_ids": [
         "justice"
       ],
-      "share_templates": {
-        "zh": "支持完整调查梁案是否存在反亚裔仇恨动机。请州议会公开审议 A10124，说明仇恨犯罪与 youthful offender 特殊处置的适用规则，并公布进展。#JusticeForJacky",
-        "en": "Investigate whether anti-Asian bias motivated the attack on Jacky Liang. NY lawmakers: publicly review A10124 on hate crimes and youthful-offender eligibility, explain the rules, and report progress. #JusticeForJacky"
-      },
       "additional_sources": [
         {
           "label": "A10124：法案原文与进展",
@@ -1037,10 +893,6 @@
         "thanks",
         "government"
       ],
-      "share_templates": {
-        "zh": "感谢跨社群为 Jacky 发声。请把这份声援变成共同要求：追究施暴者责任、认真预防青少年暴力，并让民选官员交代公共资源如何保护居民。#JusticeForJacky",
-        "en": "Thank you for speaking up for Jacky across community lines. Let this solidarity become shared demands: accountability for violence, serious youth-violence prevention, and answers on how public resources protect residents. #JusticeForJacky"
-      },
       "additional_sources": [],
       "views_snapshot": 22818,
       "target": "黑人议员党团 · 社区问责"
@@ -1064,10 +916,6 @@
         "safety",
         "thanks"
       ],
-      "share_templates": {
-        "zh": "感谢 Chris McCreight 与纽约市民一起为 Jacky 游行。亚裔在纽约安全生活是基本要求；请让现场声援延续为持续监督与行动。Safe rides home for all. #JusticeForJacky",
-        "en": "Thank you, Chris McCreight, for marching for Jacky. Asian Americans deserve to feel safe in NYC. Keep this solidarity going through sustained attention and action. Safe rides home for all. #JusticeForJacky"
-      },
       "additional_sources": [
         {
           "label": "PIX11：游行现场及候任议员身份",
