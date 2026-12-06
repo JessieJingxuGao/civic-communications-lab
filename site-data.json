@@ -1,0 +1,1304 @@
+{
+  "schema_version": "1.0",
+  "meta": {
+    "title": "The march is over. The work is not.",
+    "title_zh": "游行结束了，问责还没有",
+    "subtitle_zh": "为 Jacky 追问责任｜请转发支持，也请向跨社群支持者表达感谢。",
+    "language": "zh-Hans",
+    "as_of_date": "2026-12-05",
+    "metrics_checked": "2026-12-05 19:14 PT",
+    "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
+    "post_count": 28,
+    "timeline_event_count": 24,
+    "milestone_count": 9,
+    "layout": {
+      "single_page": true,
+      "shared_header": true,
+      "navigation_mode": "tabs",
+      "tab_count": 6
+    }
+  },
+  "navigation": [
+    {
+      "id": "accountability",
+      "label": "政府与司法",
+      "module": "posts",
+      "category_ids": [
+        "government",
+        "justice"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "声援与安全",
+      "module": "posts",
+      "category_ids": [
+        "awareness",
+        "family",
+        "safety"
+      ]
+    },
+    {
+      "id": "media",
+      "label": "媒体责任",
+      "module": "posts",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "id": "timeline",
+      "label": "时间线",
+      "module": "timeline"
+    },
+    {
+      "id": "thanks",
+      "label": "感谢支持",
+      "module": "thanks"
+    },
+    {
+      "id": "milestones",
+      "label": "附录清单",
+      "module": "milestones"
+    }
+  ],
+  "post_categories": [
+    {
+      "id": "government",
+      "label": "政府问责",
+      "post_ids": [
+        "2129003446439211404",
+        "2128826932359782863",
+        "2129129611997155797",
+        "2129277954030973087"
+      ]
+    },
+    {
+      "id": "justice",
+      "label": "调查与司法",
+      "post_ids": [
+        "2129353905259913518",
+        "2129041772709810541",
+        "2129205649670295770",
+        "2129000158985658532",
+        "2128871263351296134"
+      ]
+    },
+    {
+      "id": "awareness",
+      "label": "扩大声量",
+      "post_ids": [
+        "2129292089414611103",
+        "2129088964481196152",
+        "2129297460233408865"
+      ]
+    },
+    {
+      "id": "family",
+      "label": "家属支持",
+      "post_ids": [
+        "2129014631012114730",
+        "2128958397215076633",
+        "2129054632655945997"
+      ]
+    },
+    {
+      "id": "safety",
+      "label": "通勤与语言安全",
+      "post_ids": [
+        "2128961118282346500",
+        "2128278157702901782",
+        "2128199753993478343",
+        "2129332359329649136"
+      ]
+    },
+    {
+      "id": "media",
+      "label": "媒体责任",
+      "post_ids": [
+        "2129219784432623783",
+        "2129231981661602054",
+        "2129338782310654169",
+        "2129257264410153339",
+        "2129349926530499016",
+        "2129026331862008143"
+      ]
+    },
+    {
+      "id": "thanks",
+      "label": "感谢支持",
+      "post_ids": [
+        "2129290058700406826",
+        "2129346635608052094",
+        "2129326704438980941"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "category": "CNN｜披露标准",
+      "name": "Bill Ackman",
+      "role": "投资人",
+      "ask": "质疑 CNN 披露涉案者族裔的标准是否一致。",
+      "views": "180 万",
+      "handle": "BillAckman",
+      "id": "2129219784432623783",
+      "new": false,
+      "title": "CNN：请解释族裔披露标准",
+      "detail": "对比 CNN 的社媒呈现，追问为何随受害者与施害者的肤色改变族裔披露方式；要求 CNN 解释何时写、何时不写。",
+      "x_views_display": "1.8M",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/BillAckman/status/2129219784432623783",
+      "profile": "https://x.com/BillAckman",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "category": "ABC｜报道措辞",
+      "name": "Xiaoyin Qu",
+      "role": "华人创业者",
+      "ask": "要求 ABC 删帖并道歉，提议联合撤广告。",
+      "views": "98.2 万",
+      "handle": "quxiaoyin",
+      "id": "2129349926530499016",
+      "new": false,
+      "title": "ABC：删帖道歉，否则撤广告",
+      "detail": "反对 ABC 帖文用“succumbed to injuries”呈现被殴致死；要求 24 小时内删帖道歉，否则联合华人企业家撤广告。",
+      "x_views_display": "982K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/quxiaoyin/status/2129349926530499016",
+      "profile": "https://x.com/quxiaoyin",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "category": "NYT｜族裔信息遗漏",
+      "name": "Andy Ngo",
+      "role": "记者、作者（保守派）",
+      "ask": "质问《纽约时报》为何在本案帖子中不提族裔。",
+      "views": "7.6 万",
+      "handle": "MrAndyNgo",
+      "id": "2129338782310654169",
+      "new": true,
+      "identity_url": "https://www.andy-ngo.com/about-andy-ngo/",
+      "title": "NYT：为何不提涉案者族裔",
+      "detail": "点名《纽约时报》的梁案帖，质问受害人与涉案者族裔信息为何被省略；要求编辑解释取舍。",
+      "x_views_display": "75.8K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/MrAndyNgo/status/2129338782310654169",
+      "profile": "https://x.com/MrAndyNgo",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "category": "NYT｜同类案件双重标准",
+      "name": "Cabot Phillips",
+      "role": "Daily Wire 主持人",
+      "ask": "对比两起地铁案件，批评族裔披露标准不一。",
+      "views": "46.9 万",
+      "handle": "cabot_phillips",
+      "id": "2129231981661602054",
+      "new": true,
+      "identity_url": "https://www.dailywire.com/author/cabot-phillips",
+      "title": "NYT：同类案件，同一标准",
+      "detail": "并列《纽约时报》两起地铁死亡案帖子：白人施害时写明种族，梁案却不写；用截图对照追问是否采用双重标准。",
+      "x_views_display": "469.3K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/cabot_phillips/status/2129231981661602054",
+      "profile": "https://x.com/cabot_phillips",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "name": "Bill Ackman",
+      "role": "投资人",
+      "handle": "BillAckman",
+      "id": "2129257264410153339",
+      "views": "38.6 万",
+      "title": "NYT：回应选择性披露质疑",
+      "detail": "追问亚裔受害、黑人涉案时为何不写族裔，而相反组合却写明；要求《纽约时报》采用一致的编辑规则。",
+      "x_views_display": "386.3K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/BillAckman/status/2129257264410153339",
+      "profile": "https://x.com/BillAckman",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "name": "Song Yadong",
+      "role": "宋亚东 · UFC 格斗选手",
+      "handle": "SongYadongLFG",
+      "id": "2129353905259913518",
+      "views": "22.1 万",
+      "title": "完整调查，包括仇恨动机",
+      "detail": "以职业拳手视角谴责对无力自卫者继续踢踩；支持家属要求完整调查，包括是否涉及仇恨犯罪，并记住受害者的名字。",
+      "x_views_display": "221.3K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/SongYadongLFG/status/2129353905259913518",
+      "profile": "https://x.com/SongYadongLFG",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ]
+    },
+    {
+      "category": "市政府｜治安与服务",
+      "name": "Susan Zhuang",
+      "role": "纽约市议员",
+      "ask": "要求增加警力，改善地铁与语言服务。",
+      "views": "5.5 万",
+      "handle": "CMSusanZhuang",
+      "id": "2128961118282346500",
+      "new": false,
+      "title": "治安保护与家属沟通都失职",
+      "detail": "指责市府未保护受害者、未及时提供家属能理解的沟通；要求更多警员、更安全的地铁和有效语言服务。",
+      "x_views_display": "54.7K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/CMSusanZhuang/status/2128961118282346500",
+      "profile": "https://x.com/CMSusanZhuang",
+      "category_id": "safety",
+      "category_ids": [
+        "safety"
+      ]
+    },
+    {
+      "category": "市长｜兑现安全承诺",
+      "name": "Daniel Dae Kim",
+      "role": "韩裔演员",
+      "ask": "要求市长兑现保护亚裔社区的承诺。",
+      "views": "300 万",
+      "handle": "danieldaekim",
+      "id": "2129129611997155797",
+      "new": false,
+      "title": "兑现保护亚裔社区的承诺",
+      "detail": "追问市长会否又成为忽视亚裔、只做表面功夫的政客；把梁下班遇害的故事，与亚裔长期不安全感及市长承诺相连。",
+      "x_views_display": "3M",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/danieldaekim/status/2129129611997155797",
+      "profile": "https://x.com/danieldaekim",
+      "category_id": "government",
+      "category_ids": [
+        "government"
+      ]
+    },
+    {
+      "category": "市长｜回应迟缓",
+      "name": "Michael Rapaport",
+      "role": "演员、播客主持人",
+      "ask": "批评一周后才发声，并质疑是否更顾及涉案者。",
+      "views": "4.6 万",
+      "handle": "MichaelRapaport",
+      "id": "2128826932359782863",
+      "new": true,
+      "identity_url": "https://www.michaelrapaportcomedy.com/welcome",
+      "title": "案发一周才发声，谁是优先",
+      "detail": "引用市长 12/2 声明，批评回应迟缓，并反问是否先顾及涉案者；追问政府回应速度与关怀优先次序。",
+      "x_views_display": "46.4K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/MichaelRapaport/status/2128826932359782863",
+      "profile": "https://x.com/MichaelRapaport",
+      "category_id": "government",
+      "category_ids": [
+        "government"
+      ]
+    },
+    {
+      "category": "左派政策｜党派批评",
+      "name": "William Timmons",
+      "role": "共和党联邦众议员",
+      "ask": "将案件归责于左派犯罪政策，主张严惩。",
+      "views": "2.1 万",
+      "handle": "RepTimmons",
+      "id": "2129000158985658532",
+      "new": false,
+      "title": "严重暴力不能以轻罚收场",
+      "detail": "以勤劳移民、父亲遇害为例，批评左派宽纵犯罪及处罚失衡，要求施暴者付出更重代价；是明确的共和党政策批评。",
+      "x_views_display": "21.1K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/RepTimmons/status/2129000158985658532",
+      "profile": "https://x.com/RepTimmons",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ]
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "role": "众院民主党领袖",
+      "handle": "RepJeffries",
+      "id": "2129014631012114730",
+      "views": "67.0 万",
+      "title": "推进签证，也追查仇恨动机",
+      "detail": "称办公室正协助家属办理来美签证，并要求按潜在仇恨犯罪调查；可据此追踪联邦议员承诺与家属实际获得的帮助。",
+      "x_views_display": "669.9K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/RepJeffries/status/2129014631012114730",
+      "profile": "https://x.com/RepJeffries",
+      "category_id": "family",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "category": "施暴者｜集会促严惩",
+      "name": "Yiatin Chu",
+      "role": "华裔社区倡议者",
+      "ask": "记录跨桥游行，以 #LockThemUp 要求严惩。",
+      "views": "240 万",
+      "handle": "ycinnewyork",
+      "id": "2129297460233408865",
+      "new": false,
+      "title": "让集体行动持续有声量",
+      "detail": "记录跨越布鲁克林大桥的游行，以“关押他们”“没有正义就没有和平”的现场口号表达追责诉求。",
+      "x_views_display": "2.4M",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/ycinnewyork/status/2129297460233408865",
+      "profile": "https://x.com/ycinnewyork",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness"
+      ]
+    },
+    {
+      "category": "家属｜法律援助",
+      "name": "TAAF",
+      "role": "亚裔公益组织",
+      "ask": "为家属对接免费法律援助，推动地铁安全。",
+      "views": "14.2 万",
+      "handle": "taaforg",
+      "id": "2128958397215076633",
+      "new": false,
+      "title": "让法律与生活援助持续到位",
+      "detail": "已通过 Jennifer Wu 为家属对接公益律师；希望与州长、市长及 MTA 改善交通安全，并持续为家属提供组织资源。",
+      "x_views_display": "141.5K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/taaforg/status/2128958397215076633",
+      "profile": "https://x.com/taaforg",
+      "category_id": "family",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "name": "Lee Kuan Yimby",
+      "role": "评论者，非李光耀官方",
+      "handle": "LeeKuanYimby",
+      "id": "2129054632655945997",
+      "views": "92.1 万",
+      "title": "把声援转成家属的实际支持",
+      "detail": "通报梁去世、分享家属 GoFundMe，并提醒公众他留下妻子与十一岁儿子；号召捐款支持家属。",
+      "x_views_display": "921K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": false,
+      "url": "https://x.com/LeeKuanYimby/status/2129054632655945997",
+      "profile": "https://x.com/LeeKuanYimby",
+      "category_id": "family",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "name": "Tiffany Fong",
+      "role": "内容创作者、访谈者",
+      "handle": "TiffanyFong",
+      "id": "2129041772709810541",
+      "title": "Try them as adults",
+      "detail": "转发本案袭击视频，直接呼吁“Try them as adults”：涉案未成年人应按成人程序审判。",
+      "views": "10.0 万",
+      "x_views_display": "100.4K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": true,
+      "url": "https://x.com/TiffanyFong/status/2129041772709810541",
+      "profile": "https://x.com/TiffanyFong",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ]
+    },
+    {
+      "name": "Sam E. Antar",
+      "role": "法证会计师、评论者",
+      "handle": "SamAntar",
+      "id": "2129205649670295770",
+      "title": "把成人追诉诉求落到修法",
+      "detail": "质问市长是否支持家属律师提出的法律改革，让法官可对这类严重案件选择成人追诉；将“全面追责”变成明确政策问题。",
+      "views": "5,130",
+      "x_views_display": "5,130",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": true,
+      "url": "https://x.com/SamAntar/status/2129205649670295770",
+      "profile": "https://x.com/SamAntar",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ]
+    },
+    {
+      "name": "NY Post Opinion",
+      "role": "Kirsten Fleming 评论专栏",
+      "handle": "NYPostOpinion",
+      "id": "2129003446439211404",
+      "title": "政客为何选择性关注移民",
+      "detail": "Fleming 对照官员迅速回应 ICE 争议、迟缓回应梁案，批评关切移民的双重标准，并追问家庭教育与少年司法责任。",
+      "identity_url": "https://nypost.com/2026/12/04/opinion/left-politicians-dont-care-about-the-immigrant-beaten-to-death-by-teenagers/",
+      "views": "1.5 万",
+      "x_views_display": "14.9K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": true,
+      "url": "https://x.com/NYPostOpinion/status/2129003446439211404",
+      "profile": "https://x.com/NYPostOpinion",
+      "category_id": "government",
+      "category_ids": [
+        "government"
+      ]
+    },
+    {
+      "name": "Nicholas Spinnato",
+      "role": "NewsBusters 分析员 · 保守派",
+      "handle": "nspin310",
+      "id": "2129026331862008143",
+      "title": "ABC 全国晚间新闻：为何迟来",
+      "detail": "称 ABC《World News Tonight》直到死讯当天才报道，附节目片段；批评对象是全国晚间新闻的跟进速度。",
+      "identity_url": "https://www.newsbusters.org/blogs/nb/nicholas-spinnato/2026/12/04/abc-only-evening-newscast-finally-cover-deadly-nyc-subway",
+      "views": "1.9 万",
+      "x_views_display": "19.1K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": true,
+      "url": "https://x.com/nspin310/status/2129026331862008143",
+      "profile": "https://x.com/nspin310",
+      "category_id": "media",
+      "category_ids": [
+        "media"
+      ]
+    },
+    {
+      "name": "Elizabeth Kim",
+      "role": "Gothamist / WNYC 政治记者",
+      "handle": "lizkimtweets",
+      "id": "2129277954030973087",
+      "title": "现场问责：市长负最终责任",
+      "detail": "记者记录庄文怡向市长喊话“The buck stops with you”，以及群众的“We are Jacky”呼声；可直接转发现场发言。",
+      "views": "12.2 万",
+      "x_views_display": "122.5K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": true,
+      "url": "https://x.com/lizkimtweets/status/2129277954030973087",
+      "profile": "https://x.com/lizkimtweets",
+      "category_id": "government",
+      "category_ids": [
+        "government"
+      ]
+    },
+    {
+      "name": "Matt Van Swol",
+      "role": "政治评论者",
+      "handle": "mattvanswol",
+      "id": "2128871263351296134",
+      "title": "家长应正视暴力，而非开脱",
+      "detail": "附涉案少女母亲采访，批评她以“脚碰到”“自卫”解释袭击、反责受害者；把问题指向家长的教养与责任。",
+      "views": "390 万",
+      "x_views_display": "3.9M",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "new_this_revision": true,
+      "url": "https://x.com/mattvanswol/status/2128871263351296134",
+      "profile": "https://x.com/mattvanswol",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ]
+    },
+    {
+      "id": "2129292089414611103",
+      "handle": "shannonrwatts",
+      "name": "Shannon Watts",
+      "role": "Moms Demand Action 创办人",
+      "title": "让更多人看见这场声援",
+      "detail": "分享 Cadman Plaza 大规模集会视频，介绍受害者与仇恨犯罪调查争议；让更多人看见案件及社区声援。",
+      "views": "180 万",
+      "url": "https://x.com/shannonrwatts/status/2129292089414611103",
+      "profile": "https://x.com/shannonrwatts",
+      "x_views_display": "1.8M",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness"
+      ]
+    },
+    {
+      "id": "2129088964481196152",
+      "handle": "AndrewYang",
+      "name": "Andrew Yang",
+      "role": "杨安泽 · 前总统参选人",
+      "title": "只想表达哀悼，也值得转发",
+      "detail": "向梁的母亲、十一岁儿子及家属致哀，强调这样的悲剧不应发生在美国任何地方。",
+      "views": "6.1 万",
+      "url": "https://x.com/AndrewYang/status/2129088964481196152",
+      "profile": "https://x.com/AndrewYang",
+      "x_views_display": "60.7K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness"
+      ]
+    },
+    {
+      "id": "2128278157702901782",
+      "handle": "sarithaforny",
+      "name": "Saritha Komatireddy",
+      "role": "前联邦检察官 · 共和党政治人物",
+      "title": "公布监控，解释执法缺口",
+      "detail": "称见过梁的表亲，要求市府公开监控、讨论逃票执法与夜班通勤风险；质问政策为何让守法劳动者承担代价。",
+      "views": "18.4 万",
+      "identity_url": "https://sarithafornewyork.com/free-ex-qa-saritha-komatireddy/",
+      "url": "https://x.com/sarithaforny/status/2128278157702901782",
+      "profile": "https://x.com/sarithaforny",
+      "x_views_display": "184.4K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "safety",
+      "category_ids": [
+        "safety",
+        "thanks"
+      ]
+    },
+    {
+      "id": "2128199753993478343",
+      "handle": "taaforg",
+      "name": "TAAF",
+      "role": "亚裔美国人基金会 · 12/2 声明",
+      "title": "及时翻译应是基本服务",
+      "detail": "要求完整调查、即时语言服务和地铁安全投入。语言能力不应决定家属能否及时获知重伤通知与获得援助。",
+      "views": "1.3 万",
+      "url": "https://x.com/taaforg/status/2128199753993478343",
+      "profile": "https://x.com/taaforg",
+      "x_views_display": "12.6K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "safety",
+      "category_ids": [
+        "safety"
+      ]
+    },
+    {
+      "id": "2129332359329649136",
+      "handle": "SpeakerMenin",
+      "name": "Julie Menin",
+      "role": "纽约市议会议长",
+      "title": "警力与预防，都要有投入",
+      "detail": "发帖确认参加集会，主张增加 NYPD 资源及暴力预防项目；可继续追问具体预算、配置地点与实施时间。",
+      "views": "1.4 万",
+      "url": "https://x.com/SpeakerMenin/status/2129332359329649136",
+      "profile": "https://x.com/SpeakerMenin",
+      "x_views_display": "13.8K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "safety",
+      "category_ids": [
+        "safety"
+      ]
+    },
+    {
+      "id": "2129290058700406826",
+      "handle": "MarkTreyger718",
+      "name": "Mark Treyger",
+      "role": "JCRC New York CEO · 犹太社区组织负责人",
+      "title": "伤害一人，关乎所有人",
+      "detail": "公开声援亚裔社区；现场感谢华裔曾支持犹太社区，呼吁互相保护。可连接犹太社群与亚裔的共同安全诉求。",
+      "views": "5.7 万",
+      "identity_url": "https://www.jcrcny.org/about-us/staff/",
+      "url": "https://x.com/MarkTreyger718/status/2129290058700406826",
+      "profile": "https://x.com/MarkTreyger718",
+      "x_views_display": "56.6K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ],
+      "additional_sources": [
+        {
+          "label": "FOX5 现场发言",
+          "source_key": "treyger_video",
+          "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s"
+        }
+      ]
+    },
+    {
+      "id": "2129346635608052094",
+      "handle": "Lynn4NYC",
+      "name": "Lynn Schulman",
+      "role": "纽约市议员 · 犹太议员团成员",
+      "title": "把集会人数变成持续问责",
+      "detail": "感谢声援者，要求把当天的人数力量转化为梁案的正义、责任追究与亚裔邻里的安全。",
+      "views": "685",
+      "identity_url": "https://council.nyc.gov/caucuses/jewish-caucus/",
+      "url": "https://x.com/Lynn4NYC/status/2129346635608052094",
+      "profile": "https://x.com/Lynn4NYC",
+      "x_views_display": "685",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ]
+    },
+    {
+      "id": "2129326704438980941",
+      "handle": "RepGraceMeng",
+      "name": "Grace Meng",
+      "role": "孟昭文 · 联邦众议员",
+      "title": "不同族裔受害者，同等保护",
+      "detail": "同时悼念梁与 Javits Frimpong，主张防仇恨、公共安全和暴力干预经费；强调所有纽约人都有安全回家的权利。",
+      "views": "2.3 万",
+      "url": "https://x.com/RepGraceMeng/status/2129326704438980941",
+      "profile": "https://x.com/RepGraceMeng",
+      "x_views_display": "23.3K",
+      "metrics_checked": "2026-12-05 19:14 PT",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ]
+    }
+  ],
+  "headline_demands": [
+    {
+      "title": "The buck stops with you",
+      "detail": "市府 · 州府 · 警方 · 检方",
+      "post_id": "2129277954030973087",
+      "source_url": "https://x.com/lizkimtweets/status/2129277954030973087"
+    },
+    {
+      "title": "Try them as adults",
+      "detail": "要求按成人程序审判",
+      "post_id": "2129041772709810541",
+      "source_url": "https://x.com/TiffanyFong/status/2129041772709810541"
+    },
+    {
+      "title": "Safe rides home for all",
+      "detail": "每位乘客都应安全回家",
+      "wording_kind": "editorial_summary",
+      "post_id": "2129332359329649136",
+      "source_url": "https://x.com/SpeakerMenin/status/2129332359329649136"
+    }
+  ],
+  "timeline": {
+    "title": "案发经过与事后问责缺口",
+    "as_of_date": "2026-12-05",
+    "context": "42 岁厨师。家属称他平日工作逾 11 小时，供养 75 岁母亲与 11 岁儿子。",
+    "groups": [
+      {
+        "id": "victim",
+        "title": "受害者与家属",
+        "events": [
+          {
+            "id": "victim-01",
+            "heading": "11/25 夜 · 下班途中遇袭",
+            "date_label": "11/25 夜",
+            "title": "下班途中遇袭",
+            "detail": "感恩节前夕结束长班，搭 D 线回家。被挑衅后自卫，离开车厢仍被追到站台殴打、踢踩头部。",
+            "source_key": "video",
+            "source_url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/"
+          },
+          {
+            "id": "victim-02",
+            "heading": "11/25-26 · 抢救与家属通知",
+            "date_label": "11/25-26",
+            "title": "抢救与家属通知",
+            "detail": "接受脑部手术，依赖生命支持。据 TAAF 澄清：警方当晚通知缺翻译，家属次日才知情。",
+            "source_key": "taaf",
+            "source_url": "https://x.com/taaforg/status/2128240099296940284"
+          },
+          {
+            "id": "victim-03",
+            "heading": "12/4 · 去世，家属决定捐器官",
+            "date_label": "12/4",
+            "title": "去世，家属决定捐器官",
+            "detail": "抢救 9 天后离世。家属决定捐献器官，让他继续帮助他人。",
+            "source_key": "cbsdeath",
+            "source_url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+          }
+        ]
+      },
+      {
+        "id": "justice",
+        "title": "涉案者与司法",
+        "events": [
+          {
+            "id": "justice-01",
+            "heading": "11/27-12/2 · 三人先后被捕",
+            "date_label": "11/27-12/2",
+            "title": "三人先后被捕",
+            "detail": "11/27：12 岁男孩；12/1：17 岁男孩；12/2：15 岁女孩。",
+            "source_key": "arrests",
+            "source_url": "https://abc7ny.com/post/nypd-seeks-suspect-train-attack-fort-hamilton-parkway/20095900/"
+          },
+          {
+            "id": "justice-02",
+            "heading": "12/4 · 起诉与指控调整",
+            "date_label": "12/4",
+            "title": "起诉与指控调整",
+            "detail": "17 岁男被告获谋杀未遂起诉，检方拟升级谋杀；两名较小涉案者走家事法庭，女孩谋杀未遂指控撤销。",
+            "source_key": "abc",
+            "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+          },
+          {
+            "id": "justice-03",
+            "heading": "12/5 · 他杀认定与仇恨动机调查",
+            "date_label": "12/5",
+            "title": "他杀认定与仇恨动机调查",
+            "detail": "法医认定他杀；检方称偏见证据不足，未排除仇恨犯罪。",
+            "source_key": "rally",
+            "source_url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/"
+          },
+          {
+            "id": "justice-04",
+            "heading": "12/14 · 预定再次出庭",
+            "date_label": "12/14",
+            "title": "预定再次出庭",
+            "detail": "17 岁男被告在 Brooklyn Supreme Court YP1 再次出庭。",
+            "source_key": "da",
+            "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+          }
+        ]
+      },
+      {
+        "id": "media",
+        "title": "媒体报道与争议",
+        "events": [
+          {
+            "id": "media-01",
+            "heading": "11/26 · 地方媒体报道重伤",
+            "date_label": "11/26",
+            "title": "地方媒体报道重伤",
+            "detail": "Daily News 报道袭击及警方通缉。",
+            "source_key": "early",
+            "source_url": "https://www.nydailynews.com/2026/11/26/man-beaten-into-critical-condition-on-brooklyn-subway-train-by-two-young-men/"
+          },
+          {
+            "id": "media-02",
+            "heading": "11/30 · ABC7 独家采访家属",
+            "date_label": "11/30",
+            "title": "ABC7 独家采访家属",
+            "detail": "CeFaan Kim 披露伤情，并采访表亲讲述其看过的监控内容。",
+            "source_key": "cousin",
+            "source_url": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/"
+          },
+          {
+            "id": "media-03",
+            "heading": "12/3 · 媒体披露袭击视频",
+            "date_label": "12/3",
+            "title": "媒体披露袭击视频",
+            "detail": "NYPost、ABC7 报道视频中的追打经过。",
+            "source_key": "video",
+            "source_url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/"
+          },
+          {
+            "id": "media-04",
+            "heading": "12/4 · 主流媒体报道死讯",
+            "date_label": "12/4",
+            "title": "主流媒体报道死讯",
+            "detail": "CNN、ABC 报道死亡，NYT 发布死讯帖。",
+            "source_key": "cnn4",
+            "source_url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack"
+          },
+          {
+            "id": "media-05",
+            "heading": "12/5 · 报道措辞与披露标准争议",
+            "date_label": "12/5",
+            "title": "报道措辞与披露标准争议",
+            "detail": "Ackman 等质问 CNN、NYT 的族裔披露；Qu 要求 ABC 删帖道歉，否则组织撤广告。",
+            "source_key": "qu",
+            "source_url": "https://x.com/quxiaoyin/status/2129349926530499016"
+          }
+        ]
+      },
+      {
+        "id": "official",
+        "title": "市政与民选官员",
+        "events": [
+          {
+            "id": "official-01",
+            "heading": "12/2 · 市长在案发 7 天后回应",
+            "date_label": "12/2",
+            "title": "市长在案发 7 天后回应",
+            "detail": "谴责袭击，同时强调“犯罪下降”；引发回应迟缓、淡化事件的批评。",
+            "source_key": "mayor2",
+            "source_url": "https://x.com/NYCMayor/status/2128244404267995444"
+          },
+          {
+            "id": "official-02",
+            "heading": "12/4 · Jeffries 协助家属赴美",
+            "date_label": "12/4",
+            "title": "Jeffries 协助家属赴美",
+            "detail": "办公室协助办理签证，要求按潜在仇恨犯罪调查。",
+            "source_key": "jeffries",
+            "source_url": "https://x.com/RepJeffries/status/2129014631012114730"
+          },
+          {
+            "id": "official-03",
+            "heading": "12/4 晚 · 市长探望家属",
+            "date_label": "12/4 晚",
+            "title": "市长探望家属",
+            "detail": "表达哀悼，再次要求全面追究责任。",
+            "source_key": "mayor4",
+            "source_url": "https://x.com/NYCMayor/status/2129078068656456059"
+          },
+          {
+            "id": "official-04",
+            "heading": "12/5 · 六名民选官员参加集会",
+            "date_label": "12/5",
+            "title": "六名民选官员参加集会",
+            "detail": "庄文怡、孟昭文、刘醇逸及议长、主计长、市公益维护人到场；市长未到。",
+            "source_key": "world",
+            "source_url": "https://www.worldjournal.com/wj/story/121470/9922750"
+          }
+        ]
+      },
+      {
+        "id": "organizations",
+        "title": "权益组织声明与公开信",
+        "events": [
+          {
+            "id": "organizations-01",
+            "heading": "12/2、4 · TAAF 声明",
+            "date_label": "12/2、4",
+            "title": "TAAF 声明",
+            "detail": "亚裔美国人基金会要求调查、改善翻译；通过 Jennifer Wu 为家属对接公益法律援助。",
+            "source_key": "taaf_support",
+            "source_url": "https://x.com/taaforg/status/2128958397215076633",
+            "additional_sources": [
+              {
+                "label": "TAAF 12/2 原文",
+                "url": "https://x.com/taaforg/status/2128199753993478343"
+              }
+            ]
+          },
+          {
+            "id": "organizations-02",
+            "heading": "12/4 · AALDEF 发表声援声明",
+            "date_label": "12/4",
+            "title": "AALDEF 发表声援声明",
+            "detail": "亚美法律保护与教育基金声援家属，指出此案再度引发亚裔安全焦虑。",
+            "source_key": "aaldef",
+            "source_url": "https://www.aaldef.org/press-release/aaldef-statement-on-the-nyc-subway-attack-on-jacky-jie-cai-liang/"
+          },
+          {
+            "id": "organizations-03",
+            "heading": "12/4 · UCA 号召全国共同行动",
+            "date_label": "12/4",
+            "title": "UCA 号召全国共同行动",
+            "detail": "美国华人联盟发布海报，号召翌日全国一分钟默哀及纽约声援游行。",
+            "source_key": "uca",
+            "source_url": "https://x.com/ucasocial/status/2129036593025400891"
+          },
+          {
+            "id": "organizations-04",
+            "heading": "12/5 · 乘客权益组织公开信",
+            "date_label": "12/5",
+            "title": "乘客权益组织公开信",
+            "detail": "Passengers United 要求加强巡逻，将拥堵费收入用于地铁安全。",
+            "source_key": "letter",
+            "source_url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
+          }
+        ]
+      },
+      {
+        "id": "support",
+        "title": "筹款与社区行动",
+        "events": [
+          {
+            "id": "support-01",
+            "heading": "12/1 · 家属 GoFundMe 筹款启动",
+            "date_label": "12/1",
+            "title": "家属 GoFundMe 筹款启动",
+            "detail": "表亲 Jiming Wu 发起募捐，帮助梁及直系亲属承担经济负担。",
+            "source_key": "family",
+            "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
+          },
+          {
+            "id": "support-02",
+            "heading": "12/4 · 募款超过 97.5 万美元",
+            "date_label": "12/4",
+            "title": "募款超过 97.5 万美元",
+            "detail": "据 Documented 当日报道，已有超过 1.5 万人捐助家属。",
+            "source_key": "documented",
+            "source_url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/"
+          },
+          {
+            "id": "support-03",
+            "heading": "12/5 · 跨桥游行要求正义",
+            "date_label": "12/5",
+            "title": "跨桥游行要求正义",
+            "detail": "社区从 Cadman Plaza 集合，跨越布鲁克林大桥，要求追责与出行安全。",
+            "source_key": "march",
+            "source_url": "https://x.com/ycinnewyork/status/2129297460233408865"
+          },
+          {
+            "id": "support-04",
+            "heading": "12/5 · 家属集会声明呼吁团结",
+            "date_label": "12/5",
+            "title": "家属集会声明呼吁团结",
+            "detail": "表亲 Jimmy Wu 呼吁正义而非复仇，希望每个普通人都能安全回家。",
+            "source_key": "rally",
+            "source_url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/"
+          }
+        ]
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "id": "01",
+      "title": "司法问责",
+      "owner": "DA / 市法律局",
+      "ask": "分别跟进三案指控、法院与庭期；说明仇恨动机调查的证据及理由。",
+      "proof": "17 岁被告 12/14 庭审进展；是否取得谋杀起诉；依法可公开的各案更新。",
+      "source_key": "da",
+      "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+    },
+    {
+      "id": "02",
+      "title": "少年司法",
+      "owner": "纽约州议会",
+      "ask": "就严重致命暴力的年龄门槛、责任、社会保护与更生机制公开审议。",
+      "proof": "举行听证；公布改革提案，或说明保留现行制度的理由。",
+      "source_key": "age",
+      "source_url": "https://www.nysenate.gov/legislation/laws/PEN/30.00"
+    },
+    {
+      "id": "03",
+      "title": "官员行动",
+      "owner": "市长 / 州长 / 市议会",
+      "ask": "与家属及社区正式会面，交付有负责人、预算及时间表的安全计划。",
+      "proof": "公开行动清单；标明每项负责部门、拨款和下一次更新时间。",
+      "source_key": "world",
+      "source_url": "https://www.worldjournal.com/wj/story/121470/9922750"
+    },
+    {
+      "id": "04",
+      "title": "联邦支持",
+      "owner": "国会议员 / 民权部门",
+      "ask": "继续协助家属签证与受害者支持；有相关证据时请求联邦民权审查。",
+      "proof": "家属办理进展；是否收到审查请求及部门回应。",
+      "source_key": "ap",
+      "source_url": "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81",
+      "additional_sources": [
+        {
+          "label": "国会议员协助家属",
+          "source_key": "ap",
+          "url": "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81"
+        },
+        {
+          "label": "联邦民权法律与政策",
+          "source_key": "federal",
+          "url": "https://www.justice.gov/hatecrimes/laws-and-policies"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "媒体责任",
+      "owner": "CNN / ABC / NYT 等",
+      "ask": "更正可核验错误，解释编辑标准，回应措辞争议，并持续跟进。",
+      "proof": "更正、编辑答复、后续深度报道分别记录，不能互相替代。",
+      "source_key": "cnn_follow",
+      "source_url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
+    },
+    {
+      "id": "06",
+      "title": "地铁安全",
+      "owner": "MTA / NYPD",
+      "ask": "夜间巡防、求助响应；逐项关闭审计尚未完成的 6 项整改。",
+      "proof": "公布责任人、预算、截止日；追踪摄像头维修积压与求助响应。",
+      "source_key": "audit",
+      "source_url": "https://www.osc.ny.gov/state-agencies/audits/2026/11/24/selected-aspects-safety-and-security-subway-facilities-follow"
+    },
+    {
+      "id": "07",
+      "title": "语言权益",
+      "owner": "NYPD / 医院",
+      "ask": "复核重伤通知流程、译员调用与家属确认收悉，落实全天候语言服务。",
+      "proof": "去识别化通知时间线；失效原因、补训及响应标准。",
+      "source_key": "language",
+      "source_url": "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page"
+    },
+    {
+      "id": "08",
+      "title": "受害者保障",
+      "owner": "OVS / 法律与服务组织",
+      "ask": "持续对接律师、心理支持、丧葬与扶养损失申请，以及跨国探亲协助。",
+      "proof": "实际交付服务及申请进度；OVS 审核个案资格与金额。",
+      "source_key": "ovs",
+      "source_url": "https://ovs.ny.gov/victim-compensation"
+    },
+    {
+      "id": "09",
+      "title": "持续组织",
+      "owner": "社区 / 乘客 / 劳工组织",
+      "ask": "建立跨社区沟通与公开监督；把一次集会延续成定期协作。",
+      "proof": "建议 30 / 60 / 90 天进展报告、下一次社区会议及负责人。",
+      "source_key": "letter",
+      "source_url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
+    }
+  ],
+  "milestones_context": {
+    "title": "附录｜问责清单与后续里程碑",
+    "subtitle": "已公开诉求与可进一步推动的行动",
+    "public_demands": "完整调查、追责、地铁安全、严重少年暴力检讨、语言服务及家属支持。",
+    "boundary_note": "下表把已有诉求转成验收建议；具体时限与指标不代表家属共同立场或官方承诺。",
+    "audit": {
+      "title": "MTA 已有一张可监督的清单",
+      "detail": "11/24 审计跟进：16 项建议中 10 项落实、4 项部分落实、2 项未落实。重点追问摄像头保养、复杂维修升级、故障通知与日志、明确维修时限。",
+      "source_key": "audit_pdf",
+      "source_url": "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-25f29.pdf",
+      "article_url": "https://www.osc.ny.gov/state-agencies/audits/2026/11/24/selected-aspects-safety-and-security-subway-facilities-follow"
+    }
+  },
+  "thanks": {
+    "title": "请向跨社群支持者表达感谢",
+    "subtitle": "他们已经公开声援｜犹太社群、印度裔个人、民权组织、乘客与移民社区",
+    "intro": "感谢他们为 Jacky、家属与社区安全公开发声",
+    "reader_action": "点开原帖点赞或留言致谢，关注后续行动；也欢迎转发，让跨社群声援被更多人看见。",
+    "supporters": [
+      {
+        "id": "MarkTreyger718",
+        "post_id": "2129290058700406826",
+        "name": "Mark Treyger",
+        "role": "JCRC New York CEO · 犹太社区组织负责人",
+        "summary": "声援亚裔，并在现场感谢华裔过去支持犹太社区；主张伤害一人就是伤害所有人。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/MarkTreyger718/status/2129290058700406826",
+        "profile_url": "https://x.com/MarkTreyger718",
+        "identity_url": "https://www.jcrcny.org/about-us/staff/",
+        "additional_sources": [
+          {
+            "label": "FOX5 现场发言",
+            "source_key": "treyger_video",
+            "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s"
+          }
+        ]
+      },
+      {
+        "id": "Lynn4NYC",
+        "post_id": "2129346635608052094",
+        "name": "Lynn Schulman",
+        "role": "纽约市议员 · 犹太议员团成员",
+        "summary": "要求把集会人数转化为司法问责及邻里安全。以上为本人公开发言。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/Lynn4NYC/status/2129346635608052094",
+        "profile_url": "https://x.com/Lynn4NYC",
+        "identity_url": "https://council.nyc.gov/caucuses/jewish-caucus/"
+      },
+      {
+        "id": "sarithaforny",
+        "post_id": "2128278157702901782",
+        "name": "Saritha Komatireddy",
+        "role": "前联邦检察官 · 共和党政治人物",
+        "summary": "要求市府公布监控、解释执法缺口；把梁案连接到所有劳动者的通勤安全。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/sarithaforny/status/2128278157702901782",
+        "profile_url": "https://x.com/sarithaforny",
+        "identity_url": "https://sarithafornewyork.com/free-ex-qa-saritha-komatireddy/"
+      },
+      {
+        "id": "RepGraceMeng",
+        "post_id": "2129326704438980941",
+        "name": "Grace Meng",
+        "role": "孟昭文 · 联邦众议员",
+        "summary": "同时悼念梁与 Javits Frimpong；主张防仇恨和暴力干预投入，保障所有人安全回家。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/RepGraceMeng/status/2129326704438980941",
+        "profile_url": "https://x.com/RepGraceMeng"
+      },
+      {
+        "id": "jenifer-rajkumar",
+        "name": "Jenifer Rajkumar",
+        "role": "印度裔纽约州众议员",
+        "summary": "主张全天候地铁安全、有效求助点与监控、青少年预防；推动 Safe Subways Act。",
+        "source_kind": "office_statement_report",
+        "source_label": "12/5 办公室声明报道",
+        "statement_date": "2026-12-05",
+        "source_key": "raj",
+        "source_url": "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/",
+        "identity_url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/story/107498"
+      },
+      {
+        "id": "nc-asian-alliance",
+        "name": "北卡亚裔联盟",
+        "role": "亚裔社区组织",
+        "summary": "将梁案与乌克兰移民 Iryna Zarutska 的通勤遇害并列，要求跨党派执法、公交通勤安全及政府行动时间表。",
+        "source_kind": "organization_statement_republished",
+        "source_label": "组织 12/5 声明",
+        "statement_date": "2026-12-05",
+        "source_key": "nc",
+        "source_url": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776"
+      },
+      {
+        "id": "passengers-united",
+        "name": "Passengers United",
+        "role": "乘客权益组织",
+        "summary": "要求加强站内巡查、医疗转介，并将拥堵费收入用于安全；把议题扩展到每位乘客。",
+        "source_kind": "open_letter_report",
+        "source_label": "12/5 公开信报道",
+        "statement_date": "2026-12-05",
+        "source_key": "letter",
+        "source_url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
+      },
+      {
+        "id": "kirsten-john-foy",
+        "name": "Kirsten John Foy",
+        "role": "The Arc of Justice 创办人",
+        "summary": "现场要求市长投入亚裔受害者创伤支持及青少年暴力预防；可连接民权与社区服务组织。",
+        "source_kind": "recorded_remarks",
+        "source_label": "FOX5 现场发言",
+        "statement_date": "2026-12-05",
+        "source_key": "foy",
+        "source_url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s"
+      }
+    ],
+    "groups": [
+      {
+        "id": "jewish-solidarity",
+        "title": "犹太社群：互相声援已有行动",
+        "supporter_ids": [
+          "MarkTreyger718",
+          "Lynn4NYC"
+        ]
+      },
+      {
+        "id": "indian-solidarity",
+        "title": "印度裔：公开事实，保护夜班通勤",
+        "supporter_ids": [
+          "sarithaforny",
+          "jenifer-rajkumar"
+        ]
+      },
+      {
+        "id": "equal-protection",
+        "title": "跨族裔受害者：同样值得被保护",
+        "supporter_ids": [
+          "RepGraceMeng",
+          "nc-asian-alliance"
+        ]
+      },
+      {
+        "id": "riders-civil-rights",
+        "title": "安全通勤：乘客与民权团体",
+        "supporter_ids": [
+          "passengers-united",
+          "kirsten-john-foy"
+        ]
+      }
+    ],
+    "proposed_shared_demands": [
+      {
+        "id": "1",
+        "text": "每位乘客都应安全回家：夜班餐饮、护理、交通与服务业劳动者也要被保护。"
+      },
+      {
+        "id": "2",
+        "text": "对每位受害者同等重视：白人、亚裔、黑人与其他族裔的安全都值得声援。"
+      },
+      {
+        "id": "3",
+        "text": "追究具体施暴者与失职部门：保全证据、依法追责、说明调查与整改结果。"
+      },
+      {
+        "id": "4",
+        "text": "共同监督执行：法律及心理援助持续到位，30 / 60 / 90 天回看承诺。"
+      }
+    ],
+    "boundary_note": "上方列出已公开声援者；这 4 项为进一步协作建议，尚非各方联合承诺。"
+  },
+  "context_notes": {
+    "jurisdiction": "市长 / NYPD：巡防、响应和翻译。\n州长 / MTA：设施、运营与安全投入。\n州议会：未成年人严重暴力的法律改革。",
+    "official_actions": {
+      "detail": "12/4 市长探望家属；12/5 庄文怡、孟昭文、刘醇逸、Julie Menin、Mark Levine、Jumaane Williams 出席集会。下一步看行动承诺。",
+      "source_key": "world",
+      "source_url": "https://www.worldjournal.com/wj/story/121470/9922750"
+    },
+    "media": {
+      "title": "要求媒体说清事实",
+      "subtitle": "按问题选帖：编辑标准、社媒措辞、报道时机，以及可以核对的事实错误。",
+      "procedure_correction": {
+        "detail": "CNN 12/5 一版授权稿称三案都在家庭法院；检方已公布 17 岁被告在 Brooklyn Supreme Court 的 YP1 庭期。",
+        "ask": "具体要求：区分三案程序，修订文本，并注明更正时间及依据。",
+        "sources": [
+          {
+            "label": "CNN 授权稿",
+            "url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
+          },
+          {
+            "label": "检方原文",
+            "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+          }
+        ]
+      },
+      "evaluation": "事实错误 → 看更正文本与依据。编辑取舍 → 看统一标准和本案解释。措辞争议 → 看 ABC 对删帖、道歉要求的回应。持续关注 → 看庭审、整改与受害者服务的后续报道。",
+      "coverage_note": "CNN、ABC、NYT 已报道本案；此处追问具体呈现与责任。"
+    }
+  },
+  "sources": {
+    "family": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+    "abc": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+    "video": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
+    "da": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+    "interview": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+    "taaf": "https://x.com/taaforg/status/2128240099296940284",
+    "mayor2": "https://x.com/NYCMayor/status/2128244404267995444",
+    "mayor4": "https://x.com/NYCMayor/status/2129078068656456059",
+    "nyt": "https://x.com/nytimes/status/2129048169946235225",
+    "documented": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/",
+    "arrests": "https://abc7ny.com/post/nypd-seeks-suspect-train-attack-fort-hamilton-parkway/20095900/",
+    "abc2": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+    "cnn4": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
+    "susan": "https://x.com/CMSusanZhuang/status/2128961118282346500",
+    "march": "https://x.com/ycinnewyork/status/2129297460233408865",
+    "ackman": "https://x.com/BillAckman/status/2129219784432623783",
+    "qu": "https://x.com/quxiaoyin/status/2129349926530499016",
+    "jeffries": "https://x.com/RepJeffries/status/2129014631012114730",
+    "world": "https://www.worldjournal.com/wj/story/121470/9922750",
+    "ap": "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81",
+    "cnn_follow": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
+    "audit": "https://www.osc.ny.gov/state-agencies/audits/2026/11/24/selected-aspects-safety-and-security-subway-facilities-follow",
+    "audit_pdf": "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-25f29.pdf",
+    "language": "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+    "nypd_guide": "https://www.nyc.gov/assets/nypd/downloads/pdf/public_information/public-pguide2.pdf",
+    "ovs": "https://ovs.ny.gov/victim-compensation",
+    "federal": "https://www.justice.gov/hatecrimes/laws-and-policies",
+    "age": "https://www.nysenate.gov/legislation/laws/PEN/30.00",
+    "familycourt": "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+    "raj": "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/",
+    "raj_bio": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/story/107498",
+    "nc": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776",
+    "foy": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s",
+    "treyger_video": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s",
+    "esther": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=836s",
+    "letter": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html",
+    "early": "https://www.nydailynews.com/2026/11/26/man-beaten-into-critical-condition-on-brooklyn-subway-train-by-two-young-men/",
+    "cousin": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
+    "cbsdeath": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+    "rally": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+    "taaf_support": "https://x.com/taaforg/status/2128958397215076633",
+    "aaldef": "https://www.aaldef.org/press-release/aaldef-statement-on-the-nyc-subway-attack-on-jacky-jie-cai-liang/",
+    "uca": "https://x.com/ucasocial/status/2129036593025400891"
+  }
+}
