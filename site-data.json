@@ -15,7 +15,7 @@
       "single_page": false,
       "shared_header": true,
       "navigation_mode": "pages",
-      "page_count": 5
+      "page_count": 6
     },
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-05 20:38 PT",
@@ -29,6 +29,11 @@
       "href": "index.html"
     },
     {
+      "id": "monitor",
+      "label": "表态与行动",
+      "href": "monitor.html"
+    },
+    {
       "id": "thanks",
       "label": "感谢跨社群支持",
       "href": "thanks.html"
@@ -40,7 +45,7 @@
     },
     {
       "id": "literacy",
-      "label": "你的权利，谁的责任",
+      "label": "权利与政府责任",
       "href": "literacy.html"
     },
     {

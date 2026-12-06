@@ -11,9 +11,10 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 37 selected X posts, with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
-- Five independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 8-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page.
+- A new `monitor.html` page tracks media and elected-official statements, with publisher/type filters, publication-time and view-count sorting, X previews and linked replies. A local Codex scheduled task checks every three hours while the computer and app are running; `monitoring.json` records actual checks and partial failures. See `MONITORING.md`.
+- Six independent pages: one continuous post feed with optional demand pills on `index.html`, live-check records on `monitor.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 8-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page.
 - A date-ordered timeline with 24 events and category labels, preserved research sources and a six-page PDF archive, and seven government follow-up milestones.
-- All five pages use the same compact header with the family-sourced hospital photograph and GoFundMe link. The sharing introduction and three demands appear below the navigation, inside the first tab; the header does not repeat tab-entry buttons. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 8-entry responsibility guide use concise reader-facing copy.
+- All six pages use the same compact header with the family-sourced hospital photograph and GoFundMe link. The sharing introduction and three demands appear below the navigation, inside the first tab; the header does not repeat tab-entry buttons. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 8-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
 - On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. No verified case-specific X post is claimed for Foy and NC Asian American Coalition. Their summaries remain on the thanks page without outbound links; the FOX5 footage is on the media page.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
@@ -34,7 +35,9 @@ Open `http://localhost:4173`. The sharing page shows all 37 unique posts by defa
 
 | File | Purpose |
 | --- | --- |
-| `index.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html` | Five static page shells with shared visual design and navigation |
+| `index.html`, `monitor.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html` | Six static page shells with shared visual design and navigation |
+| `monitoring.json` | Statements, source watchlist and actual check history |
+| `scripts/validate_monitor.py` | Pre-publication validation for scheduled updates |
 | `site-data.json` | Posts, sources, timeline, supporters, literacy guide and milestones |
 | `app.js` | Page rendering, post sorting, lazy X widgets and legacy redirects |
 | `styles.css` | Responsive desktop and mobile layout |
@@ -44,7 +47,7 @@ Open `http://localhost:4173`. The sharing page shows all 37 unique posts by defa
 
 Keep claim attribution, source URLs, and verification dates with updates. Do not label historical counts as current. Photographs and linked posts remain subject to their original owners' rights.
 
-When publishing content or UI changes, update the `v=` release token on the stylesheet and app script in all five HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface.
+When publishing content or UI changes, update the `v=` release token on the stylesheet and app script in all six HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface.
 
 ## Analytics
 
@@ -57,7 +60,7 @@ The integration is ready to record:
 | Event | Meaning | Parameters |
 | --- | --- | --- |
 | `page_view` | One page load | Page title and clean site URL |
-| `nav_click` | Navigation between the five pages | `page_id`, `destination` |
+| `nav_click` | Navigation between the six pages | `page_id`, `destination` |
 | `section_click` | Jumps to a responsible institution | `page_id`, `item_id` |
 | `filter_click` | Filters the sharing feed by demand | `page_id`, `filter_id`, `visible_count`, `total_count` |
 | `sort_change` | Changes between editorial recommendation and recorded views | `page_id`, `sort_mode`, `filter_id` |
@@ -90,3 +93,5 @@ News articles, reporting videos and the CNN correction context are collected on 
 The rights and public responsibility tab is limited to public institutions and elected officials. Private counsel, advocacy organizations and media are excluded from that tab; their separate post/supporter coverage remains elsewhere. Its appendix contains seven government actions, with NYPD language services and OVS compensation tracked under their own responsibilities.
 
 The sharing page keeps `#posts` at the filters and post feed, below its introduction. Demand-filter deep links skip the introduction and account for the sticky navigation once.
+
+Monitoring data is fetched separately with cache bypass; routine data refreshes do not require changing the global UI release token. The monitoring page keeps external links limited to X posts and GoFundMe. Original reporting links remain in the media tab. Mainstream media remains the last navigation item.

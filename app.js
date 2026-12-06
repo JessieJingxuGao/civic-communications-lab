@@ -56,6 +56,58 @@
   const sources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="source-row">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
   const extraSources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
 
+  function monitorPage(monitor) {
+    const kinds={all:'全部',official:'民选官员 / 议员',agency:'政府机构',media:'媒体 / 记者'};
+    const actions={support:'声援与慰问',criticism:'批评与追责',commitment:'主张与承诺',action:'已采取行动',report:'报道与评论'};
+    const dates=new Intl.DateTimeFormat('zh-CN',{timeZone:'America/New_York',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    const stamp=value=>value?dates.format(new Date(value)):'尚未完成';
+    const time=value=>`<time datetime="${esc(value)}">${esc(stamp(value))}</time>`;
+    const counts=new Intl.NumberFormat('zh-CN');
+    const records=new Map(monitor.entries.map(entry=>[entry.id,entry]));
+    const checked=monitor.sources.filter(s=>s.status==='checked').length;
+    const late=!monitor.meta.last_checked_at||Date.now()-Date.parse(monitor.meta.last_checked_at)>(monitor.meta.interval_hours+.5)*3600000;
+    const status=monitor.meta.status==='error'?'本轮核查未完成':late?'更新延迟':monitor.meta.status==='partial'?'部分来源已核查':'本轮核查完成';
+    const filters=Object.entries(kinds).map(([id,label])=>`<button type="button" class="post-filter" data-monitor-filter="${id}" aria-pressed="${id==='all'}" aria-controls="monitor-list">${label}</button>`).join('');
+    const card=e=>`<article class="post-card monitor-card" id="statement-${esc(e.id)}" data-statement-id="${esc(e.id)}">
+      <div class="monitor-card-top"><span class="post-category action-${esc(e.action_type)}">${esc(actions[e.action_type])}</span><span class="statement-date">${time(e.published_at)}</span></div>
+      <div class="statement-author"><strong>${esc(e.name)}</strong><span>${esc(e.role)}</span></div>
+      <h3 class="ask">${esc(e.title)}</h3><p class="post-detail">${esc(e.summary)}</p>
+      ${e.target?`<p class="post-target"><span>涉及</span>${esc(e.target)}</p>`:''}
+      ${e.follow_up?`<div class="statement-followup"><strong>接下来关注</strong><p>${esc(e.follow_up)}</p></div>`:''}
+      ${(e.related_post_ids||[]).length?`<div class="statement-related"><span>关联表态</span>${e.related_post_ids.map(id=>{const p=records.get(id);return p?sourceLink(p.url,p.name+' 原帖 ↗',id):'';}).join('')}</div>`:''}
+      <div class="post-meta"><span class="views" title="浏览量核查：${esc(stamp(e.metrics_checked_at))}（纽约时间）">${e.views===null?'浏览量未取得':counts.format(e.views)+' 次浏览'}</span><div class="card-actions"><a href="${esc(e.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${esc(e.id)}">查看原帖 ↗</a></div></div>
+      <div class="card-expanders"><details class="post-preview" data-post-id="${esc(e.id)}" data-state="idle"><summary>预览原帖<span>X</span></summary><div class="preview-body"><p class="preview-status" role="status" aria-live="polite"></p><div class="x-embed"></div><button type="button" class="retry-preview" data-retry-preview hidden>重新载入预览</button></div></details></div>
+    </article>`;
+    const newest=[...monitor.entries].sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));
+    document.getElementById('page-content').innerHTML=intro(monitor.meta.title,monitor.meta.subtitle)+`
+      <div class="monitor-status${late||monitor.meta.status==='error'?' is-delayed':''}"><div><strong>${monitor.meta.schedule_active?'每 '+monitor.meta.interval_hours+' 小时检查':'定时检查待启用'}</strong><span>${status}</span></div><p>最近核查 ${time(monitor.meta.last_checked_at)} · 纽约时间</p></div>
+      <div class="post-filters" role="group" aria-label="按发布者筛选动态">${filters}</div>
+      <div class="post-tools monitor-tools"><p class="post-count" id="monitor-count" role="status" aria-live="polite"></p><div class="monitor-selects"><label class="post-sort" for="monitor-type">表态<select id="monitor-type"><option value="all">全部类型</option>${Object.entries(actions).map(([id,label])=>`<option value="${id}">${label}</option>`).join('')}</select></label><label class="post-sort" for="monitor-sort">排序<select id="monitor-sort"><option value="newest">最新发布</option><option value="views">浏览量优先</option></select></label></div></div>
+      <div class="card-grid" id="monitor-list">${newest.map(card).join('')}</div><p class="monitor-empty" id="monitor-empty" hidden>本次收录中暂无此类表态。</p>
+      <details class="context-details monitor-scope"><summary>监测范围与最近核查</summary><div><p>${esc(monitor.meta.check_note)}</p><p>时间均为纽约时间；浏览量为核查时快照。检索未发现，不等于当事人没有发声。</p><p>本轮已核查 ${checked} / ${monitor.sources.length} 组来源。</p><ul>${monitor.sources.map(s=>`<li><strong>${esc(s.name)}</strong><span>${s.status==='checked'?'已核查 '+stamp(s.last_checked_at):s.status==='unavailable'?'暂未能核查':s.last_checked_at?'已初查 · 待补查':'待核查'}</span>${s.note?`<small>${esc(s.note)}</small>`:''}</li>`).join('')}</ul></div></details>`;
+    let kind='all';
+    const cards=new Map([...document.querySelectorAll('[data-statement-id]')].map(el=>[el.dataset.statementId,el]));
+    const list=document.getElementById('monitor-list');
+    const refresh=()=>{
+      const action=document.getElementById('monitor-type').value,sort=document.getElementById('monitor-sort').value;
+      const sorted=sort==='views'?[...newest].sort((a,b)=>(b.views??-1)-(a.views??-1)):newest;
+      let visible=0;
+      sorted.forEach((entry,index)=>{
+        const el=cards.get(entry.id),before=list.children[index]||null;
+        el.hidden=(kind!=='all'&&entry.kind!==kind)||(action!=='all'&&entry.action_type!==action);
+        if(!el.hidden)visible++;
+        if(el!==before){if(list.moveBefore)list.moveBefore(el,before);else list.insertBefore(el,before);}
+      });
+      document.querySelectorAll('[data-monitor-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.monitorFilter===kind)));
+      document.getElementById('monitor-count').textContent=`${visible} 条动态 · ${sort==='views'?'浏览量优先':'最新发布在前'}`;
+      document.getElementById('monitor-empty').hidden=visible>0;
+    };
+    document.querySelectorAll('[data-monitor-filter]').forEach(button=>button.addEventListener('click',()=>{kind=button.dataset.monitorFilter;refresh();track('filter_click',{filter_id:'monitor-'+kind});}));
+    document.getElementById('monitor-type').addEventListener('change',event=>{refresh();track('filter_click',{filter_id:'monitor-type-'+event.target.value});});
+    document.getElementById('monitor-sort').addEventListener('change',event=>{refresh();track('sort_change',{sort_mode:event.target.value});});
+    refresh();
+  }
+
   let widgetPromise;
   function getWidgets() {
     if (window.twttr?.widgets?.createTweet) return Promise.resolve(window.twttr.widgets);
@@ -244,10 +296,11 @@
     });
   }
 
-  fetch('site-data.json'+(contentVersion?'?v='+encodeURIComponent(contentVersion):''))
+  fetch(page==='monitor'?'monitoring.json?check='+Math.floor(Date.now()/180000):'site-data.json'+(contentVersion?'?v='+encodeURIComponent(contentVersion):''),page==='monitor'?{cache:'no-store'}:{})
     .then(response=>{if(!response.ok)throw new Error('Content unavailable');return response.json();})
     .then(data=>{
-      render(data);document.getElementById('loading').hidden=true;
+      if(page==='monitor')monitorPage(data);else render(data);
+      document.getElementById('loading').hidden=true;
       followHash({scroll:true});
     }).catch(()=>{
       document.getElementById('loading').innerHTML='<div class="error-box">内容暂时无法载入，请刷新页面重试。</div>';
