@@ -34,19 +34,19 @@
       "href": "thanks.html"
     },
     {
-      "id": "media",
-      "label": "主流媒体报道",
-      "href": "media.html"
-    },
-    {
       "id": "timeline",
-      "label": "回顾案件时间线",
+      "label": "回顾时间线",
       "href": "timeline.html"
     },
     {
       "id": "literacy",
       "label": "你的权利，谁的责任",
       "href": "literacy.html"
+    },
+    {
+      "id": "media",
+      "label": "主流媒体报道",
+      "href": "media.html"
     }
   ],
   "post_categories": [
