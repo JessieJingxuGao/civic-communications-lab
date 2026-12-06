@@ -10,7 +10,7 @@
     "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
     "post_count": 37,
     "timeline_event_count": 24,
-    "milestone_count": 9,
+    "milestone_count": 7,
     "layout": {
       "single_page": false,
       "shared_header": true,
@@ -1270,15 +1270,6 @@
       ]
     },
     {
-      "id": "05",
-      "title": "媒体责任",
-      "owner": "CNN / ABC / NYT 等",
-      "ask": "更正可核验错误，解释编辑标准，回应措辞争议，并持续跟进。",
-      "proof": "更正、编辑答复、后续深度报道分别记录，不能互相替代。",
-      "source_key": "cnn_follow",
-      "source_url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
-    },
-    {
       "id": "06",
       "title": "地铁安全",
       "owner": "MTA / NYPD",
@@ -1290,7 +1281,7 @@
     {
       "id": "07",
       "title": "语言权益",
-      "owner": "NYPD / 医院",
+      "owner": "NYPD",
       "ask": "复核重伤通知流程、译员调用与家属确认收悉，落实全天候语言服务。",
       "proof": "去识别化通知时间线；失效原因、补训及响应标准。",
       "source_key": "language",
@@ -1299,20 +1290,11 @@
     {
       "id": "08",
       "title": "受害者保障",
-      "owner": "OVS / 法律与服务组织",
-      "ask": "持续对接律师、心理支持、丧葬与扶养损失申请，以及跨国探亲协助。",
-      "proof": "实际交付服务及申请进度；OVS 审核个案资格与金额。",
+      "owner": "纽约州受害者服务办公室（OVS）",
+      "ask": "说明丧葬、扶养损失等赔偿的申请条件，提供申请协助，并跟进家属个案进度。",
+      "proof": "申请受理与审核进度；依法说明资格、核准金额及支付安排。",
       "source_key": "ovs",
       "source_url": "https://ovs.ny.gov/victim-compensation"
-    },
-    {
-      "id": "09",
-      "title": "持续组织",
-      "owner": "社区 / 乘客 / 劳工组织",
-      "ask": "建立跨社区沟通与公开监督；把一次集会延续成定期协作。",
-      "proof": "建议 30 / 60 / 90 天进展报告、下一次社区会议及负责人。",
-      "source_key": "letter",
-      "source_url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
     }
   ],
   "milestones_context": {
@@ -1635,7 +1617,7 @@
   },
   "literacy": {
     "title": "你的权利，谁的责任",
-    "subtitle": "税款与其他公共资金由谁管理，地铁安全、语言服务和受害者援助由谁落实？了解政府的责任、你可以提出的要求，以及律师和社区组织能提供的帮助。",
+    "subtitle": "税款与其他公共资金由谁管理，地铁安全、语言服务和受害者援助由谁落实？看清公共机构和民选官员的职责，追问预算、执行进度与承诺兑现。",
     "verified_date": "2026-12-05",
     "groups": [
       {
@@ -1863,160 +1845,6 @@
               {
                 "label": "美国众议院：议员与联邦立法职责",
                 "url": "https://www.house.gov/the-house-explained"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "community-support",
-        "title": "家属援助与社区组织",
-        "items": [
-          {
-            "id": "taaf",
-            "name": "TAAF｜亚裔美国人基金会",
-            "people": "本案公益法律援助对接律师：Jennifer Wu。",
-            "role": "支持受害者、连接法律资源并推动安全；已为梁家属对接公益律师。",
-            "ask": "询问家属认可的援助渠道、语言协助与后续支持进展。",
-            "limit": "TAAF 能协调资源和倡议，不能指挥警方、决定起诉或拨付政府预算。",
-            "sources": [
-              {
-                "label": "官方安全工作介绍",
-                "url": "https://www.taaf.org/our-work/safety"
-              },
-              {
-                "label": "本案法律援助声明",
-                "url": "https://x.com/taaforg/status/2128958397215076633"
-              }
-            ]
-          },
-          {
-            "id": "jennifer-wu",
-            "name": "Jennifer Wu｜家属公益律师",
-            "people": "律所合伙人、TAAF 法律网络共同主席。",
-            "role": "代表家属维护权益、协助理解司法程序，并与相关机构沟通。",
-            "ask": "询问家属认可的支持方式，以及获授权公开的案件进展。",
-            "limit": "她代表家属利益，不能决定刑事罪名、判决或修改法律。",
-            "sources": [
-              {
-                "label": "TAAF 对本案律师身份的说明",
-                "url": "https://x.com/taaforg/status/2128958397215076633"
-              },
-              {
-                "label": "NYU 对其公益法律工作的介绍",
-                "url": "https://www.law.nyu.edu/news/Jennifer-wu-patent-litigation-anti-asian-violence"
-              },
-              {
-                "label": "本案采访与家属诉求",
-                "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
-              }
-            ]
-          },
-          {
-            "id": "jcrc-ny",
-            "name": "JCRC-NY｜纽约犹太社区关系委员会",
-            "people": "首席执行官 Mark Treyger 已公开声援本案。",
-            "role": "连接犹太社区与其他社群，推动共同安全议题上的合作。",
-            "ask": "邀请跨社群声援、共同转达安全诉求，并跟进政府承诺。",
-            "limit": "Treyger 此处以社区组织负责人发声，不能代政府执法，也不能代表所有犹太人。",
-            "sources": [
-              {
-                "label": "官方使命与职责",
-                "url": "https://www.jcrcny.org/about-us/"
-              },
-              {
-                "label": "官方人员名单",
-                "url": "https://www.jcrcny.org/about-us/staff/"
-              },
-              {
-                "label": "Treyger 声援原帖",
-                "url": "https://x.com/MarkTreyger718/status/2129290058700406826"
-              }
-            ]
-          },
-          {
-            "id": "passengers-united",
-            "name": "Passengers United｜乘客权益组织",
-            "people": "创会主席 Charlton D’souza。",
-            "role": "汇总乘客需求，向 MTA 与政府倡议交通安全、公平和可及性。",
-            "ask": "提供具体车站、时段和安全问题，请其汇总并跟进相关部门回应。",
-            "limit": "它是倡议组织，不运营地铁，也不能调派警力或承诺维修时间。",
-            "sources": [
-              {
-                "label": "组织官方介绍",
-                "url": "https://www.passengersunited.org/"
-              },
-              {
-                "label": "官方团队介绍",
-                "url": "https://www.passengersunited.org/meet-our-team.html"
-              },
-              {
-                "label": "本案后地铁安全论坛邀请",
-                "url": "https://x.com/PassengersUnite/status/2129387197996429609"
-              }
-            ]
-          },
-          {
-            "id": "arc-of-justice",
-            "name": "The Arc of Justice｜民权组织",
-            "people": "创办人 Kirsten John Foy 已在本案集会发言。",
-            "role": "组织反暴力与民权行动，呼吁投入创伤支持和青少年暴力预防。",
-            "ask": "邀请社区伙伴协作，推动创伤支持与暴力预防资金及实施计划。",
-            "limit": "它能组织倡议和监督，政府拨款与具体公共服务仍须由有权限的机构落实。",
-            "sources": [
-              {
-                "label": "组织官方介绍",
-                "url": "https://thearcofjustice.com/about-us/"
-              },
-              {
-                "label": "FOX5 集会发言录像",
-                "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s"
-              }
-            ]
-          },
-          {
-            "id": "nc-asian-coalition",
-            "name": "北卡亚裔联盟｜NCAAC",
-            "people": "本案声明由组织署名，未列个人发言代表。",
-            "role": "推动北卡亚裔公共政策参与，将梁案与 Iryna Zarutska 遇害连接为通勤安全诉求。",
-            "ask": "邀请跨地区声援，共同追问交通安全方案、执行时间表和政府回应。",
-            "limit": "它是社区倡议组织，不能代表纽约执法机关，也无权决定本案司法处理。",
-            "sources": [
-              {
-                "label": "组织官网",
-                "url": "https://www.ncaacoalition.org/"
-              },
-              {
-                "label": "12月5日组织署名声明",
-                "url": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "media-and-amplifiers",
-        "title": "媒体与传播者",
-        "items": [
-          {
-            "id": "media",
-            "name": "新闻报道、观点评论与个人转发",
-            "people": "CeFaan Kim：采访记者；NYPostOpinion：评论；Bill Ackman：个人评论与转发。",
-            "role": "记者采访核实，评论者表达判断，个人转发扩大传播。",
-            "ask": "向媒体要求来源与更正；请评论者和转发者附原文、区分事实与观点并同步更正。",
-            "limit": "报道和热度都不能代替司法认定，评论与转发也不等于新增证据或政府承诺。",
-            "sources": [
-              {
-                "label": "ABC7 记者采访检察官",
-                "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
-              },
-              {
-                "label": "NYPostOpinion 评论帖",
-                "url": "https://x.com/NYPostOpinion/status/2129003446439211404"
-              },
-              {
-                "label": "Bill Ackman 个人评论帖",
-                "url": "https://x.com/BillAckman/status/2129219784432623783"
               }
             ]
           }

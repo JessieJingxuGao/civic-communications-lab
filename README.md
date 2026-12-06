@@ -11,9 +11,9 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 37 selected X posts, with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
-- Five independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 15-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The nine follow-up milestones remain an appendix to the literacy page.
-- A date-ordered timeline with 24 events and category labels, preserved research sources and a six-page PDF archive, and nine follow-up milestones.
-- A shared header featuring the family-sourced hospital photograph; the homepage leads with three concrete demands. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 15-entry responsibility guide use concise reader-facing copy.
+- Five independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 8-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page.
+- A date-ordered timeline with 24 events and category labels, preserved research sources and a six-page PDF archive, and seven government follow-up milestones.
+- A shared header featuring the family-sourced hospital photograph; the homepage leads with three concrete demands. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 8-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
 - On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. No verified case-specific X post is claimed for Foy and NC Asian American Coalition. Their summaries remain on the thanks page without outbound links; the FOX5 footage is on the media page.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
@@ -86,3 +86,5 @@ Screenshot additions verified directly on X at **2026-12-05 20:38 PT**: John M. 
 ## Link placement
 
 News articles, reporting videos and the CNN correction context are collected on `media.html`. Other pages expose only X status URLs and GoFundMe as external links; profile links, government/organization website links and PDF download links are removed from the UI. Internal page navigation and section jumps remain. Original research URLs remain in `site-data.json` for traceability.
+
+The rights and public responsibility tab is limited to public institutions and elected officials. Private counsel, advocacy organizations and media are excluded from that tab; their separate post/supporter coverage remains elsewhere. Its appendix contains seven government actions, with NYPD language services and OVS compensation tracked under their own responsibilities.
