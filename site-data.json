@@ -6,9 +6,9 @@
     "subtitle_zh": "推动司法追责、安全整改与承诺兑现，让每个人安全回家，防止悲剧重演。",
     "language": "zh-Hans",
     "as_of_date": "2026-12-06",
-    "metrics_checked": "2026-12-06 01:31 PT 起，各帖标注实际观察时间",
+    "metrics_checked": "2026-12-06 04:31 PT 起，各帖标注实际观察时间",
     "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
-    "post_count": 57,
+    "post_count": 58,
     "timeline_event_count": 33,
     "milestone_count": 7,
     "layout": {
@@ -18,12 +18,12 @@
       "page_count": 5
     },
     "title_en": "The march is over. The work is not.",
-    "x_links_updated": "2026-12-06 01:40 PT",
+    "x_links_updated": "2026-12-06 04:39 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
     "post_ordering": "recorded_views_descending_by_default_with_optional_editorial_recommendation",
     "share_post_count": 37,
-    "community_post_count": 20,
-    "latest_content_check_at": "2026-12-06T09:40:22Z"
+    "community_post_count": 21,
+    "latest_content_check_at": "2026-12-06T12:39:01Z"
   },
   "navigation": [
     {
@@ -138,14 +138,14 @@
       "name": "Bill Ackman",
       "role": "投资人",
       "ask": "质疑 CNN 披露涉案者族裔的标准是否一致。",
-      "views": "2,318,842",
+      "views": "2,426,754",
       "handle": "BillAckman",
       "id": "2129219784432623783",
       "new": false,
       "title": "CNN：何时写族裔，何时不写？",
       "detail": "Ackman 对比 CNN 的社媒呈现，质疑受害者与涉案者的肤色是否影响族裔信息的披露。他要求 CNN 解释编辑标准：哪些情况下写明族裔，哪些情况下省略，同类案件是否遵循一致规则。",
-      "x_views_display": "2,318,842",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "2,426,754",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/BillAckman/status/2129219784432623783",
       "profile": "https://x.com/BillAckman",
@@ -155,22 +155,22 @@
       ],
       "target": "CNN",
       "published_at": "2026-12-05T14:22:10Z",
-      "views_snapshot": 2318842,
-      "metrics_checked_at": "2026-12-06T09:31:41.392457Z"
+      "views_snapshot": 2426754,
+      "metrics_checked_at": "2026-12-06T12:32:28.867279Z"
     },
     {
       "category": "ABC｜报道措辞",
       "name": "Xiaoyin Qu",
       "role": "华人创业者",
       "ask": "要求 ABC 删帖并道歉，提议联合撤广告。",
-      "views": "2,025,742",
+      "views": "2,310,047",
       "handle": "quxiaoyin",
       "id": "2129349926530499016",
       "new": false,
       "title": "Qu 要求 ABC 24 小时内删帖道歉",
       "detail": "Qu 认为 ABC 梁案帖使用“succumbed to his injuries”淡化了被殴致死的暴力性质。她要求 ABC 在 24 小时内删帖道歉，否则将联合华人企业家撤回广告支出，以此推动媒体回应。",
-      "x_views_display": "2,025,742",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "2,310,047",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/quxiaoyin/status/2129349926530499016",
       "profile": "https://x.com/quxiaoyin",
@@ -180,23 +180,23 @@
       ],
       "target": "ABC News",
       "published_at": "2026-12-05T22:59:18Z",
-      "views_snapshot": 2025742,
-      "metrics_checked_at": "2026-12-06T09:31:41.366390Z"
+      "views_snapshot": 2310047,
+      "metrics_checked_at": "2026-12-06T12:32:28.836580Z"
     },
     {
       "category": "NYT｜族裔信息遗漏",
       "name": "Andy Ngo",
       "role": "记者、作者（保守派）",
       "ask": "质问《纽约时报》为何在本案帖子中不提族裔。",
-      "views": "247,869",
+      "views": "302,904",
       "handle": "MrAndyNgo",
       "id": "2129338782310654169",
       "new": true,
       "identity_url": "https://www.andy-ngo.com/about-andy-ngo/",
       "title": "梁案帖为何不提族裔？Ngo 追问 NYT",
       "detail": "Ngo 点名《纽约时报》的梁案帖，质问为何省略受害者与涉案者的族裔信息，要求编辑说明取舍标准。",
-      "x_views_display": "247,869",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "302,904",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/MrAndyNgo/status/2129338782310654169",
       "profile": "https://x.com/MrAndyNgo",
@@ -206,23 +206,23 @@
       ],
       "target": "The New York Times",
       "published_at": "2026-12-05T22:15:01Z",
-      "views_snapshot": 247869,
-      "metrics_checked_at": "2026-12-06T09:31:41.377173Z"
+      "views_snapshot": 302904,
+      "metrics_checked_at": "2026-12-06T12:32:28.848994Z"
     },
     {
       "category": "NYT｜同类案件双重标准",
       "name": "Cabot Phillips",
       "role": "Daily Wire 主持人",
       "ask": "对比两起地铁案件，批评族裔披露标准不一。",
-      "views": "580,171",
+      "views": "608,316",
       "handle": "cabot_phillips",
       "id": "2129231981661602054",
       "new": true,
       "identity_url": "https://www.dailywire.com/author/cabot-phillips",
       "title": "两起地铁死亡案，NYT 是否采用同一标准？",
       "detail": "Phillips 并列《纽约时报》两起地铁死亡案的帖文截图，指出其中一案写明白人施害者的种族，梁案却未写。他据此质疑 NYT 采用双重标准，让读者直接对照两则帖文，追问族裔披露规则。",
-      "x_views_display": "580,171",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "608,316",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/cabot_phillips/status/2129231981661602054",
       "profile": "https://x.com/cabot_phillips",
@@ -232,19 +232,19 @@
       ],
       "target": "The New York Times",
       "published_at": "2026-12-05T15:10:38Z",
-      "views_snapshot": 580171,
-      "metrics_checked_at": "2026-12-06T09:31:41.404764Z"
+      "views_snapshot": 608316,
+      "metrics_checked_at": "2026-12-06T12:32:28.858191Z"
     },
     {
       "name": "Bill Ackman",
       "role": "投资人",
       "handle": "BillAckman",
       "id": "2129257264410153339",
-      "views": "483,024",
+      "views": "509,460",
       "title": "Ackman 要求 NYT 回应族裔披露质疑",
       "detail": "Ackman 质疑《纽约时报》在亚裔受害、黑人涉案时省略族裔信息，却在他所比较的另一种族组合中写明。他要求 NYT 回应这种差异，采用一致的编辑规则，而不是随案件人物的肤色改变披露方式。",
-      "x_views_display": "483,024",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "509,460",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/BillAckman/status/2129257264410153339",
       "profile": "https://x.com/BillAckman",
@@ -254,19 +254,19 @@
       ],
       "target": "The New York Times",
       "published_at": "2026-12-05T16:51:06Z",
-      "views_snapshot": 483024,
-      "metrics_checked_at": "2026-12-06T09:31:41.408717Z"
+      "views_snapshot": 509460,
+      "metrics_checked_at": "2026-12-06T12:32:28.862862Z"
     },
     {
       "name": "Song Yadong",
       "role": "宋亚东 · UFC 格斗选手",
       "handle": "SongYadongLFG",
       "id": "2129353905259913518",
-      "views": "498,717",
+      "views": "595,310",
       "title": "继续踢踩无力自卫者，必须彻查",
       "detail": "宋亚东以职业拳手的视角谴责对已无力自卫的人继续踢踩，强调必须正视这场袭击造成的伤害。他支持家属要求完整调查，包括查明是否涉及仇恨犯罪，并呼吁公众记住梁杰才的名字。",
-      "x_views_display": "498,717",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "595,310",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/SongYadongLFG/status/2129353905259913518",
       "profile": "https://x.com/SongYadongLFG",
@@ -276,22 +276,22 @@
       ],
       "target": "警方／检方",
       "published_at": "2026-12-05T23:15:07Z",
-      "views_snapshot": 498717,
-      "metrics_checked_at": "2026-12-06T09:31:41.381637Z"
+      "views_snapshot": 595310,
+      "metrics_checked_at": "2026-12-06T12:32:28.843042Z"
     },
     {
       "category": "市政府｜治安与服务",
       "name": "Susan Zhuang",
       "role": "纽约市议员",
       "ask": "要求增加警力，改善地铁与语言服务。",
-      "views": "56,994",
+      "views": "57,233",
       "handle": "CMSusanZhuang",
       "id": "2128961118282346500",
       "new": false,
       "title": "地铁保护与家属翻译，市府都要补上",
       "detail": "Susan Zhuang指责市政府没有保护好受害者，事后也未及时提供家属能够理解的沟通，让治安与语言服务的问题同时暴露。她要求增加警员、改善地铁安全，并提供有效语言服务，使家属能够及时获得清楚的信息。",
-      "x_views_display": "56,994",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "57,233",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/CMSusanZhuang/status/2128961118282346500",
       "profile": "https://x.com/CMSusanZhuang",
@@ -301,22 +301,22 @@
       ],
       "target": "纽约市政府／NYPD",
       "published_at": "2026-12-04T21:14:19Z",
-      "views_snapshot": 56994,
-      "metrics_checked_at": "2026-12-06T09:31:41.514522Z"
+      "views_snapshot": 57233,
+      "metrics_checked_at": "2026-12-06T12:32:29.000375Z"
     },
     {
       "category": "市长｜兑现安全承诺",
       "name": "Daniel Dae Kim",
       "role": "韩裔演员",
       "ask": "要求市长兑现保护亚裔社区的承诺。",
-      "views": "3,606,881",
+      "views": "3,747,675",
       "handle": "danieldaekim",
       "id": "2129129611997155797",
       "new": false,
       "title": "市长，保护亚裔的承诺如何兑现？",
       "detail": "Daniel Dae Kim 从梁先生下班乘车遇害写起，将这场悲剧与亚裔长期的不安全感联系起来。他直接追问市长能否兑现改变的承诺，真正保护亚裔居民，而非成为又一位忽视他们、只做表面功夫的政客。",
-      "x_views_display": "3,606,881",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "3,747,675",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/danieldaekim/status/2129129611997155797",
       "profile": "https://x.com/danieldaekim",
@@ -326,23 +326,23 @@
       ],
       "target": "纽约市长",
       "published_at": "2026-12-05T08:23:51Z",
-      "views_snapshot": 3606881,
-      "metrics_checked_at": "2026-12-06T09:31:41.530551Z"
+      "views_snapshot": 3747675,
+      "metrics_checked_at": "2026-12-06T12:32:29.005513Z"
     },
     {
       "category": "市长｜回应迟缓",
       "name": "Michael Rapaport",
       "role": "演员、播客主持人",
       "ask": "批评一周后才发声，并质疑是否更顾及涉案者。",
-      "views": "46,718",
+      "views": "46,795",
       "handle": "MichaelRapaport",
       "id": "2128826932359782863",
       "new": true,
       "identity_url": "https://www.michaelrapaportcomedy.com/welcome",
       "title": "Rapaport 追问市长回应为何迟缓",
       "detail": "Rapaport 引用市长 12 月 2 日的声明，批评案发约一周后才公开回应，并质问是否先顾及涉案者。他把问题指向市府回应重大暴力事件的速度，以及受害者与家属是否得到应有的重视。",
-      "x_views_display": "46,718",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "46,795",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/MichaelRapaport/status/2128826932359782863",
       "profile": "https://x.com/MichaelRapaport",
@@ -352,22 +352,22 @@
       ],
       "target": "纽约市长 · 市政府",
       "published_at": "2026-12-04T12:21:07Z",
-      "views_snapshot": 46718,
-      "metrics_checked_at": "2026-12-06T09:31:41.544614Z"
+      "views_snapshot": 46795,
+      "metrics_checked_at": "2026-12-06T12:32:29.013469Z"
     },
     {
       "category": "左派政策｜党派批评",
       "name": "William Timmons",
       "role": "共和党联邦众议员",
       "ask": "将案件归责于左派犯罪政策，主张严惩。",
-      "views": "21,395",
+      "views": "21,461",
       "handle": "RepTimmons",
       "id": "2129000158985658532",
       "new": false,
       "title": "严惩施暴者，追问宽纵犯罪政策",
       "detail": "Timmons 以勤劳移民、父亲遇害为例，批评左派犯罪政策宽纵施暴者，认为处罚与暴力造成的伤害不相称。他要求严惩施暴者，并追究相关政策责任。",
-      "x_views_display": "21,395",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "21,461",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/RepTimmons/status/2129000158985658532",
       "profile": "https://x.com/RepTimmons",
@@ -377,19 +377,19 @@
       ],
       "target": "左派政策制定者／涉案施暴者",
       "published_at": "2026-12-04T23:49:27Z",
-      "views_snapshot": 21395,
-      "metrics_checked_at": "2026-12-06T09:31:41.560197Z"
+      "views_snapshot": 21461,
+      "metrics_checked_at": "2026-12-06T12:32:29.030989Z"
     },
     {
       "name": "Hakeem Jeffries",
       "role": "众院民主党领袖",
       "handle": "RepJeffries",
       "id": "2129014631012114730",
-      "views": "687,755",
+      "views": "692,194",
       "title": "协助家属赴美，呼吁调查仇恨动机",
       "detail": "Jeffries 表示办公室正在协助家属办理赴美签证，并呼吁按潜在仇恨犯罪调查。可持续追问签证协助与家属援助的进度，以及执法机关的调查回应。",
-      "x_views_display": "687,755",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "692,194",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/RepJeffries/status/2129014631012114730",
       "profile": "https://x.com/RepJeffries",
@@ -399,22 +399,22 @@
       ],
       "target": "家属援助／警方与检方",
       "published_at": "2026-12-05T00:46:57Z",
-      "views_snapshot": 687755,
-      "metrics_checked_at": "2026-12-06T09:31:41.551762Z"
+      "views_snapshot": 692194,
+      "metrics_checked_at": "2026-12-06T12:32:28.994743Z"
     },
     {
       "category": "施暴者｜集会促严惩",
       "name": "Yiatin Chu",
       "role": "华裔社区倡议者",
       "ask": "记录跨桥游行，以 #LockThemUp 要求严惩。",
-      "views": "4,020,482",
+      "views": "4,366,766",
       "handle": "ycinnewyork",
       "id": "2129297460233408865",
       "new": false,
       "title": "看见跨桥游行的追责诉求",
       "detail": "Yiatin Chu 记录跨越布鲁克林大桥的游行与“Lock them up”“No justice, no peace”的呼声，直接呈现社区要求追责的规模与诉求。",
-      "x_views_display": "4,020,482",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "4,366,766",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/ycinnewyork/status/2129297460233408865",
       "profile": "https://x.com/ycinnewyork",
@@ -424,22 +424,22 @@
       ],
       "target": "公众与声援者",
       "published_at": "2026-12-05T19:30:49Z",
-      "views_snapshot": 4020482,
-      "metrics_checked_at": "2026-12-06T09:31:41.539848Z"
+      "views_snapshot": 4366766,
+      "metrics_checked_at": "2026-12-06T12:32:29.016506Z"
     },
     {
       "category": "家属｜法律援助",
       "name": "TAAF",
       "role": "亚裔公益组织",
       "ask": "为家属对接免费法律援助，推动地铁安全。",
-      "views": "152,295",
+      "views": "155,301",
       "handle": "taaforg",
       "id": "2128958397215076633",
       "new": false,
       "title": "已对接公益律师，援助需要持续",
       "detail": "TAAF 表示已通过 Jennifer Wu 为梁杰才家属对接公益律师，让家属在案件追责中获得法律支持。组织也希望与州长、市长和 MTA 合作改善交通安全，并持续向家属提供组织资源与实际援助。",
-      "x_views_display": "152,295",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "155,301",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/taaforg/status/2128958397215076633",
       "profile": "https://x.com/taaforg",
@@ -449,19 +449,19 @@
       ],
       "target": "家属援助",
       "published_at": "2026-12-04T21:03:30Z",
-      "views_snapshot": 152295,
-      "metrics_checked_at": "2026-12-06T09:31:41.658064Z"
+      "views_snapshot": 155301,
+      "metrics_checked_at": "2026-12-06T12:32:29.149262Z"
     },
     {
       "name": "Lee Kuan Yimby",
       "role": "评论者，非李光耀官方",
       "handle": "LeeKuanYimby",
       "id": "2129054632655945997",
-      "views": "961,679",
+      "views": "969,753",
       "title": "支持家属募款，让声援成为实际帮助",
       "detail": "Lee Kuan Yimby 通报梁杰才去世，分享家属的 GoFundMe，并在帖中提醒公众他留下妻子与十一岁的儿子。帖子号召捐款支持家属，让关注案件的人能够通过募款链接，为失去亲人的家庭提供实际帮助。",
-      "x_views_display": "961,679",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "969,753",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": false,
       "url": "https://x.com/LeeKuanYimby/status/2129054632655945997",
       "profile": "https://x.com/LeeKuanYimby",
@@ -471,8 +471,8 @@
       ],
       "target": "家属援助",
       "published_at": "2026-12-05T03:25:55Z",
-      "views_snapshot": 961679,
-      "metrics_checked_at": "2026-12-06T09:31:41.682648Z"
+      "views_snapshot": 969753,
+      "metrics_checked_at": "2026-12-06T12:32:29.153408Z"
     },
     {
       "name": "Tiffany Fong",
@@ -481,9 +481,9 @@
       "id": "2129041772709810541",
       "title": "要求按成人程序审判涉案少年",
       "detail": "Tiffany Fong 转发袭击视频，以“Try them as adults”要求将涉案未成年人按成人程序审判。她主张严重暴力应承担更严格的司法责任。",
-      "views": "102,335",
-      "x_views_display": "102,335",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "102,790",
+      "x_views_display": "102,790",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": true,
       "url": "https://x.com/TiffanyFong/status/2129041772709810541",
       "profile": "https://x.com/TiffanyFong",
@@ -493,8 +493,8 @@
       ],
       "target": "检方／法院",
       "published_at": "2026-12-05T02:34:48Z",
-      "views_snapshot": 102335,
-      "metrics_checked_at": "2026-12-06T09:31:41.821763Z"
+      "views_snapshot": 102790,
+      "metrics_checked_at": "2026-12-06T12:32:29.201930Z"
     },
     {
       "name": "Sam E. Antar",
@@ -503,9 +503,9 @@
       "id": "2129205649670295770",
       "title": "市长是否支持扩大成人审判裁量？",
       "detail": "Sam E. Antar追问市长是否支持家属律师提出的法律改革，让法官可以决定这类严重案件是否按成人程序审理。他要求市长明确表态是否支持改变现行规则，把“全面追责”的承诺落实为具体的改革立场。",
-      "views": "5,776",
-      "x_views_display": "5,776",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "6,069",
+      "x_views_display": "6,069",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": true,
       "url": "https://x.com/SamAntar/status/2129205649670295770",
       "profile": "https://x.com/SamAntar",
@@ -515,8 +515,8 @@
       ],
       "target": "纽约市长（修法立场）",
       "published_at": "2026-12-05T13:26:00Z",
-      "views_snapshot": 5776,
-      "metrics_checked_at": "2026-12-06T09:31:41.703975Z"
+      "views_snapshot": 6069,
+      "metrics_checked_at": "2026-12-06T12:32:29.178678Z"
     },
     {
       "name": "NY Post Opinion",
@@ -526,9 +526,9 @@
       "title": "ICE 争议与梁案：官员是否一视同仁？",
       "detail": "Fleming 在评论中对照官员回应 ICE 争议与梁案的速度，认为他们对移民的关切存在双重标准。她同时追问家庭教育和少年司法的责任，要求政治人物正视梁先生遇害及其家属承受的损失。",
       "identity_url": "https://nypost.com/2026/12/04/opinion/left-politicians-dont-care-about-the-immigrant-beaten-to-death-by-teenagers/",
-      "views": "15,216",
-      "x_views_display": "15,216",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "15,266",
+      "x_views_display": "15,266",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": true,
       "url": "https://x.com/NYPostOpinion/status/2129003446439211404",
       "profile": "https://x.com/NYPostOpinion",
@@ -538,8 +538,8 @@
       ],
       "target": "纽约民选官员",
       "published_at": "2026-12-05T00:02:31Z",
-      "views_snapshot": 15216,
-      "metrics_checked_at": "2026-12-06T09:31:41.687897Z"
+      "views_snapshot": 15266,
+      "metrics_checked_at": "2026-12-06T12:32:29.169221Z"
     },
     {
       "name": "Nicholas Spinnato",
@@ -549,9 +549,9 @@
       "title": "Spinnato：ABC 晚间新闻跟进太迟",
       "detail": "Spinnato 附上 ABC《World News Tonight》的节目片段，称该节目直到梁先生死讯当天才报道此案。他批评的是这档全国晚间新闻的跟进速度，追问一场致命袭击何时才获得全国电视关注。",
       "identity_url": "https://www.newsbusters.org/blogs/nb/nicholas-spinnato/2026/12/04/abc-only-evening-newscast-finally-cover-deadly-nyc-subway",
-      "views": "20,836",
-      "x_views_display": "20,836",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "21,247",
+      "x_views_display": "21,247",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": true,
       "url": "https://x.com/nspin310/status/2129026331862008143",
       "profile": "https://x.com/nspin310",
@@ -561,8 +561,8 @@
       ],
       "target": "ABC《World News Tonight》",
       "published_at": "2026-12-05T01:33:27Z",
-      "views_snapshot": 20836,
-      "metrics_checked_at": "2026-12-06T09:31:41.692157Z"
+      "views_snapshot": 21247,
+      "metrics_checked_at": "2026-12-06T12:32:29.165096Z"
     },
     {
       "name": "Elizabeth Kim",
@@ -571,9 +571,9 @@
       "id": "2129277954030973087",
       "title": "庄文怡现场喊话：市长必须负责",
       "detail": "记者 Elizabeth Kim 记录庄文怡向市长喊话：“The buck stops with you.” 现场群众高喊“我们都是 Jacky”，要求市长对保护居民承担责任。",
-      "views": "161,030",
-      "x_views_display": "161,030",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "169,630",
+      "x_views_display": "169,630",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": true,
       "url": "https://x.com/lizkimtweets/status/2129277954030973087",
       "profile": "https://x.com/lizkimtweets",
@@ -583,8 +583,8 @@
       ],
       "target": "纽约市长",
       "published_at": "2026-12-05T18:13:18Z",
-      "views_snapshot": 161030,
-      "metrics_checked_at": "2026-12-06T09:31:41.811934Z"
+      "views_snapshot": 169630,
+      "metrics_checked_at": "2026-12-06T12:32:29.297937Z"
     },
     {
       "name": "Matt Van Swol",
@@ -593,9 +593,9 @@
       "id": "2128871263351296134",
       "title": "为暴力洗白、反咬受害者，家长必须正视责任",
       "detail": "Matt Van Swol 痛批这名母亲为暴力洗白：她以“不是女儿碰的，是她的脚”淡化袭击，声称女儿“自卫”，又承认录像中少年摸梁的口袋找东西。面对当时重伤、靠生命支持的梁，她仍指责梁也有责任。原帖谴责这种颠倒责任的开脱，追问家长为何拒绝正视孩子的行为与教养责任。",
-      "views": "4,398,439",
-      "x_views_display": "4,398,439",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "4,519,495",
+      "x_views_display": "4,519,495",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "new_this_revision": true,
       "url": "https://x.com/mattvanswol/status/2128871263351296134",
       "profile": "https://x.com/mattvanswol",
@@ -605,8 +605,8 @@
       ],
       "target": "涉案者家长",
       "published_at": "2026-12-04T15:17:16Z",
-      "views_snapshot": 4398439,
-      "metrics_checked_at": "2026-12-06T09:31:41.838201Z"
+      "views_snapshot": 4519495,
+      "metrics_checked_at": "2026-12-06T12:32:29.304109Z"
     },
     {
       "id": "2129292089414611103",
@@ -615,19 +615,19 @@
       "role": "Moms Demand Action 创办人",
       "title": "把集会现场带给更多人",
       "detail": "Shannon Watts 分享 Cadman Plaza 集会视频，介绍梁杰才的遭遇及仇恨犯罪调查争议，将受害者的故事与现场声援一起带给更广泛的受众。",
-      "views": "3,001,067",
+      "views": "3,314,852",
       "url": "https://x.com/shannonrwatts/status/2129292089414611103",
       "profile": "https://x.com/shannonrwatts",
-      "x_views_display": "3,001,067",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "3,314,852",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "awareness",
       "category_ids": [
         "awareness"
       ],
       "target": "公众与声援者",
       "published_at": "2026-12-05T19:09:29Z",
-      "views_snapshot": 3001067,
-      "metrics_checked_at": "2026-12-06T09:31:41.830556Z"
+      "views_snapshot": 3314852,
+      "metrics_checked_at": "2026-12-06T12:32:29.387003Z"
     },
     {
       "id": "2129088964481196152",
@@ -636,19 +636,19 @@
       "role": "杨安泽 · 前总统参选人",
       "title": "记住遇害者留下的家人",
       "detail": "Andrew Yang 向梁杰才的母亲、十一岁儿子和家属致哀，强调这样的悲剧不应发生在美国任何地方。帖子聚焦失去至亲的家庭，呼吁公众关心受害者。",
-      "views": "67,204",
+      "views": "69,064",
       "url": "https://x.com/AndrewYang/status/2129088964481196152",
       "profile": "https://x.com/AndrewYang",
-      "x_views_display": "67,204",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "69,064",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "awareness",
       "category_ids": [
         "awareness"
       ],
       "target": "家属与公众",
       "published_at": "2026-12-05T05:42:20Z",
-      "views_snapshot": 67204,
-      "metrics_checked_at": "2026-12-06T09:31:41.854581Z"
+      "views_snapshot": 69064,
+      "metrics_checked_at": "2026-12-06T12:32:29.343584Z"
     },
     {
       "id": "2128278157702901782",
@@ -657,12 +657,12 @@
       "role": "前联邦检察官 · 共和党政治人物",
       "title": "公开监控，回应执法与夜班通勤风险",
       "detail": "Saritha Komatireddy称自己见过梁杰才的表亲，并要求市府公开相关监控，让公众了解案件经过及地铁安全问题。她把追问延伸到逃票执法和夜班劳动者的通勤风险，质问现行政策为何让守法乘客承担安全代价。",
-      "views": "185,155",
+      "views": "185,348",
       "identity_url": "https://sarithafornewyork.com/free-ex-qa-saritha-komatireddy/",
       "url": "https://x.com/sarithaforny/status/2128278157702901782",
       "profile": "https://x.com/sarithaforny",
-      "x_views_display": "185,155",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "185,348",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "safety",
       "category_ids": [
         "safety",
@@ -670,8 +670,8 @@
       ],
       "target": "纽约市政府／NYPD",
       "published_at": "2026-12-03T00:00:28Z",
-      "views_snapshot": 185155,
-      "metrics_checked_at": "2026-12-06T09:31:41.848886Z"
+      "views_snapshot": 185348,
+      "metrics_checked_at": "2026-12-06T12:32:29.323432Z"
     },
     {
       "id": "2128199753993478343",
@@ -680,19 +680,19 @@
       "role": "亚裔美国人基金会 · 12/2 声明",
       "title": "重伤通知与求助，都需要及时翻译",
       "detail": "TAAF 要求完整调查梁案、提供即时语言服务并增加地铁安全投入，把家属能否及时获得信息列为重点。它强调，英语能力不应决定一个家庭能否得知亲人重伤、理解情况并获得所需援助。",
-      "views": "12,839",
+      "views": "12,925",
       "url": "https://x.com/taaforg/status/2128199753993478343",
       "profile": "https://x.com/taaforg",
-      "x_views_display": "12,839",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "12,925",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "safety",
       "category_ids": [
         "safety"
       ],
       "target": "纽约市政府／警方／交通部门",
       "published_at": "2026-12-02T18:48:56Z",
-      "views_snapshot": 12839,
-      "metrics_checked_at": "2026-12-06T09:31:41.979032Z"
+      "views_snapshot": 12925,
+      "metrics_checked_at": "2026-12-06T12:32:29.349083Z"
     },
     {
       "id": "2129332359329649136",
@@ -701,19 +701,19 @@
       "role": "纽约市议会议长",
       "title": "增加警力与预防投入，跟进预算落实",
       "detail": "市议会议长 Julie Menin 发帖确认参加集会，主张增加 NYPD 资源，并投入暴力预防项目。这为后续监督提供了具体方向：可以继续向议长和市府追问预算、警力配置地点与实施时间，检验支持如何落实。",
-      "views": "20,282",
+      "views": "21,455",
       "url": "https://x.com/SpeakerMenin/status/2129332359329649136",
       "profile": "https://x.com/SpeakerMenin",
-      "x_views_display": "20,282",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "21,455",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "safety",
       "category_ids": [
         "safety"
       ],
       "target": "纽约市议会／市政府／NYPD",
       "published_at": "2026-12-05T21:49:30Z",
-      "views_snapshot": 20282,
-      "metrics_checked_at": "2026-12-06T09:31:41.985503Z"
+      "views_snapshot": 21455,
+      "metrics_checked_at": "2026-12-06T12:32:29.460559Z"
     },
     {
       "id": "2129290058700406826",
@@ -722,12 +722,12 @@
       "role": "纽约犹太社区关系委员会首席执行官 · 犹太社区组织负责人",
       "title": "让犹太与亚裔社群互相支持",
       "detail": "Mark Treyger 公开声援亚裔社区，并在现场感谢华裔过去支持犹太社区，呼吁彼此保护。原帖与现场发言均附链接，呈现跨社群互助的具体行动。",
-      "views": "88,040",
+      "views": "101,910",
       "identity_url": "https://www.jcrcny.org/about-us/staff/",
       "url": "https://x.com/MarkTreyger718/status/2129290058700406826",
       "profile": "https://x.com/MarkTreyger718",
-      "x_views_display": "88,040",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "101,910",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "thanks",
       "category_ids": [
         "thanks"
@@ -741,8 +741,8 @@
       ],
       "target": "亚裔与犹太社群",
       "published_at": "2026-12-05T19:01:24Z",
-      "views_snapshot": 88040,
-      "metrics_checked_at": "2026-12-06T09:31:41.982330Z"
+      "views_snapshot": 101910,
+      "metrics_checked_at": "2026-12-06T12:32:29.539041Z"
     },
     {
       "id": "2129346635608052094",
@@ -751,20 +751,20 @@
       "role": "纽约市议员 · 犹太议员团成员",
       "title": "把集会后的支持转为持续追责",
       "detail": "Lynn Schulman 感谢集会参与者，呼吁把当天的声援转化为梁案追责与亚裔邻里安全。可以继续向这位市议员追问，集会后将推动哪些措施。",
-      "views": "826",
+      "views": "846",
       "identity_url": "https://council.nyc.gov/caucuses/jewish-caucus/",
       "url": "https://x.com/Lynn4NYC/status/2129346635608052094",
       "profile": "https://x.com/Lynn4NYC",
-      "x_views_display": "826",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "846",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "thanks",
       "category_ids": [
         "thanks"
       ],
       "target": "市议会与社区声援者",
       "published_at": "2026-12-05T22:46:13Z",
-      "views_snapshot": 826,
-      "metrics_checked_at": "2026-12-06T09:31:42.016781Z"
+      "views_snapshot": 846,
+      "metrics_checked_at": "2026-12-06T12:32:29.529209Z"
     },
     {
       "id": "2129326704438980941",
@@ -773,19 +773,19 @@
       "role": "孟昭文 · 联邦众议员",
       "title": "让不同受害者得到同等保护",
       "detail": "孟昭文同时悼念梁杰才与 Javits Frimpong，主张争取防仇恨、公共安全和暴力干预经费。她强调所有纽约人都应安全回家，后续可跟进资金与措施落实。",
-      "views": "30,969",
+      "views": "33,058",
       "url": "https://x.com/RepGraceMeng/status/2129326704438980941",
       "profile": "https://x.com/RepGraceMeng",
-      "x_views_display": "30,969",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "x_views_display": "33,058",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "category_id": "thanks",
       "category_ids": [
         "thanks"
       ],
       "target": "联邦议员与公共安全投入",
       "published_at": "2026-12-05T21:27:01Z",
-      "views_snapshot": 30969,
-      "metrics_checked_at": "2026-12-06T09:31:42.002457Z"
+      "views_snapshot": 33058,
+      "metrics_checked_at": "2026-12-06T12:32:29.509372Z"
     },
     {
       "id": "2129061719028781308",
@@ -793,8 +793,8 @@
       "role": "印度裔纽约州众议员",
       "title": "夜班也要安全：推动全天候地铁保障",
       "detail": "Jenifer Rajkumar悼念梁杰才并要求全面追责，推动 Safe Subways Act，将全天候地铁安全指挥、有效求助点与监控列为具体措施。她同时要求加强青少年暴力预防和家属援助，让夜班劳动者回家的安全得到持续保障。",
-      "views": "3,133",
-      "x_views_display": "3,133",
+      "views": "3,160",
+      "x_views_display": "3,160",
       "url": "https://x.com/JeniferRajkumar/status/2129061719028781308",
       "profile": "https://x.com/JeniferRajkumar",
       "category_id": "thanks",
@@ -803,13 +803,13 @@
         "safety"
       ],
       "posted_date": "2026-12-04",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "identity_url": "https://assembly.state.ny.us/mem/Jenifer-Rajkumar/",
       "target": "纽约州议会／地铁安全相关部门",
       "handle": "JeniferRajkumar",
       "published_at": "2026-12-05T03:54:04Z",
-      "views_snapshot": 3133,
-      "metrics_checked_at": "2026-12-06T09:31:42.019755Z"
+      "views_snapshot": 3160,
+      "metrics_checked_at": "2026-12-06T12:32:29.525162Z"
     },
     {
       "id": "2129387197996429609",
@@ -817,8 +817,8 @@
       "role": "乘客权益组织",
       "title": "一起讨论：怎样让地铁真正安全？",
       "detail": "Passengers United 在梁案后发布中英文帖，邀请乘客、交通员工和应急人员参加线上论坛，共同讨论恢复地铁安全。该组织此前的公开信要求加强巡查、医疗转介和安全投入，这条帖提供了参与讨论的入口。",
-      "views": "61",
-      "x_views_display": "61",
+      "views": "62",
+      "x_views_display": "62",
       "url": "https://x.com/PassengersUnite/status/2129387197996429609",
       "profile": "https://x.com/PassengersUnite",
       "category_id": "thanks",
@@ -827,13 +827,13 @@
         "safety"
       ],
       "posted_date": "2026-12-05",
-      "metrics_checked": "2026-12-05 22:23 PT",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "identity_url": "https://www.passengersunited.org/",
       "target": "地铁安全相关部门（公众论坛）",
       "handle": "PassengersUnite",
       "published_at": "2026-12-06T01:27:24Z",
-      "views_snapshot": 61,
-      "metrics_checked_at": "2026-12-06T06:23:21.215580Z"
+      "views_snapshot": 62,
+      "metrics_checked_at": "2026-12-06T12:32:29.538302Z"
     },
     {
       "id": "2129322419466752213",
@@ -841,15 +841,15 @@
       "role": "新闻聚合与 X 节目主持人",
       "title": "让更多人看见梁的遭遇与游行现场",
       "detail": "Mario Nawfal 介绍这位42岁厨师、父亲遭袭去世及家属处境，并转发大桥游行视频。视频注明来自现场记者 Oliya Scootercaster，下方附记者原帖。",
-      "views": "1,139,295",
-      "x_views_display": "1,139,295",
+      "views": "1,236,459",
+      "x_views_display": "1,236,459",
       "url": "https://x.com/MarioNawfal/status/2129322419466752213",
       "profile": "https://x.com/MarioNawfal",
       "category_id": "awareness",
       "category_ids": [
         "awareness"
       ],
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "additional_sources": [
         {
@@ -860,8 +860,8 @@
       "target": "公众与现场记录者",
       "handle": "MarioNawfal",
       "published_at": "2026-12-05T21:10:00Z",
-      "views_snapshot": 1139295,
-      "metrics_checked_at": "2026-12-06T09:31:42.144869Z"
+      "views_snapshot": 1236459,
+      "metrics_checked_at": "2026-12-06T12:32:29.628548Z"
     },
     {
       "id": "2129345396900327719",
@@ -869,8 +869,8 @@
       "role": "保守派政治评论账号",
       "title": "感谢对和平游行的公开支持",
       "detail": "George 引用 Mario 的游行视频，称赞参与者和平有序、展示美国国旗，并公开支持亚裔美国人。这份跨社群声援已带来超过57万次浏览。",
-      "views": "763,999",
-      "x_views_display": "763,999",
+      "views": "844,329",
+      "x_views_display": "844,329",
       "url": "https://x.com/BehizyTweets/status/2129345396900327719",
       "profile": "https://x.com/BehizyTweets",
       "category_id": "thanks",
@@ -878,13 +878,13 @@
         "thanks",
         "awareness"
       ],
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
-      "views_snapshot": 763999,
+      "views_snapshot": 844329,
       "target": "公众与跨社群支持者",
       "handle": "BehizyTweets",
       "published_at": "2026-12-05T22:41:18Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.173538Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.706060Z"
     },
     {
       "id": "2129027948925555128",
@@ -893,9 +893,9 @@
       "role": "前 NYPD Chief of Department · 已退休",
       "title": "Chell 追问：涉案少年此前得到过什么干预？",
       "detail": "Chell 引用据报的少年被捕记录，质问纽约市与州民主党官员此前做过哪些干预、如何保护公众。他将悲剧归因于民主党政策，要求官员向家属交代，并说清今后将作出哪些改变以防止悲剧重演。",
-      "views": "386,706",
-      "x_views_display": "386,706",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "389,194",
+      "x_views_display": "389,194",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-04",
       "url": "https://x.com/JohnMChell/status/2129027948925555128",
       "profile": "https://x.com/JohnMChell",
@@ -910,10 +910,10 @@
           "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
         }
       ],
-      "views_snapshot": 386706,
+      "views_snapshot": 389194,
       "target": "纽约市政府 · 纽约州政府",
       "published_at": "2026-12-05T01:39:53Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.169921Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.723411Z"
     },
     {
       "id": "2129411754707030497",
@@ -922,9 +922,9 @@
       "role": "硅谷101联合创始人 · 前 CNBC 记者",
       "title": "从黄仁勋到梁案：陈茜追问媒体双重标准",
       "detail": "陈茜将媒体对黄仁勋外表、私生活的关注，与梁案报道的族裔披露和措辞作对照，质疑新闻价值排序。她引用 Qu 对 ABC 的批评，要求媒体的编辑取舍接受公众问责，给予遇害者应有的关注。",
-      "views": "41,414",
-      "x_views_display": "41,414",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "51,574",
+      "x_views_display": "51,574",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "url": "https://x.com/Valley101_Qian/status/2129411754707030497",
       "profile": "https://x.com/Valley101_Qian",
@@ -942,10 +942,10 @@
           "url": "https://x.com/quxiaoyin/status/2129349926530499016"
         }
       ],
-      "views_snapshot": 41414,
+      "views_snapshot": 51574,
       "target": "ABC News · 美国媒体",
       "published_at": "2026-12-06T03:04:59Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.165905Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.691293Z"
     },
     {
       "id": "2129404794133491809",
@@ -954,9 +954,9 @@
       "role": "纽约州第45选区众议员 · 共和党",
       "title": "查明仇恨动机，审议 A10124",
       "detail": "Novakhov 呼吁按潜在反亚裔仇恨犯罪调查，并推动自己提出的 A10124 法案：排除仇恨犯罪者获得 youthful offender（YO）特殊处置的资格。法案仍在审议。",
-      "views": "4,617",
-      "x_views_display": "4,617",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "5,038",
+      "x_views_display": "5,038",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "url": "https://x.com/MichaelforNY/status/2129404794133491809",
       "profile": "https://x.com/MichaelforNY",
@@ -974,10 +974,10 @@
           "url": "https://assembly.state.ny.us/mem/Michael-Novakhov/"
         }
       ],
-      "views_snapshot": 4617,
+      "views_snapshot": 5038,
       "target": "警方／检方／纽约州议会",
       "published_at": "2026-12-06T02:37:20Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.153935Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.681757Z"
     },
     {
       "id": "2129401479224303978",
@@ -986,9 +986,9 @@
       "role": "Bannon’s WarRoom 财务与运营负责人",
       "title": "视频发声者追问：公共资源如何阻止暴力？",
       "detail": "Grace 分享 TikTok 用户 accountabilitybestie 的发言：讲述者为梁先生遇害表达愤怒，要求所在社区正视暴力。她还追问黑人议员党团，纳税人的钱如何用于解决这些问题。",
-      "views": "131,227",
-      "x_views_display": "131,227",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "161,875",
+      "x_views_display": "161,875",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "url": "https://x.com/gc22gc/status/2129401479224303978",
       "profile": "https://x.com/gc22gc",
@@ -998,10 +998,10 @@
         "government"
       ],
       "additional_sources": [],
-      "views_snapshot": 131227,
+      "views_snapshot": 161875,
       "target": "黑人议员党团 · 社区问责",
       "published_at": "2026-12-06T02:24:09Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.297330Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.696098Z"
     },
     {
       "id": "2129325713299841211",
@@ -1010,9 +1010,9 @@
       "role": "纽约州第46选区候任众议员 · 民主党",
       "title": "亲自到场：亚裔应当在纽约安全生活",
       "detail": "Chris McCreight 发布亲自参加大桥游行的照片，表示与数千纽约人一起为梁杰才争取公道，强调亚裔在纽约应当有安全感，并呼吁把这一要求大声说出来。",
-      "views": "7,909",
-      "x_views_display": "7,909",
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "8,163",
+      "x_views_display": "8,163",
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "url": "https://x.com/chrismccreight/status/2129325713299841211",
       "profile": "https://x.com/chrismccreight",
@@ -1028,10 +1028,10 @@
           "url": "https://www.aol.com/articles/yorkers-demand-accountability-death-chef-223604000.html"
         }
       ],
-      "views_snapshot": 7909,
+      "views_snapshot": 8163,
       "target": "候任州议员与社区声援者",
       "published_at": "2026-12-05T21:23:05Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.290696Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.784798Z"
     },
     {
       "id": "2129408761672716414",
@@ -1041,10 +1041,10 @@
       "title": "犹太社群与亚裔站在一起：对一个社群的仇恨伤害所有人",
       "detail": "Sydney Altfield 引用 Yiatin Chu 的游行帖，明确声援亚裔社区，并向梁杰才致哀。她强调针对任何一个社群的仇恨都会伤害所有人，呼吁把这场悲剧视为各社群共同面对的责任。",
       "target": "犹太与亚裔社群 · 跨社群互助",
-      "views": "1,090",
-      "x_views_display": "1,090",
-      "views_snapshot": 1090,
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "1,270",
+      "x_views_display": "1,270",
+      "views_snapshot": 1270,
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "published_at": "2026-12-06T02:53:05Z",
       "url": "https://x.com/sydneyaltfield/status/2129408761672716414",
@@ -1061,7 +1061,7 @@
         }
       ],
       "verified_at": "2026-12-06T06:22:48Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.322839Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.850094Z"
     },
     {
       "id": "2129335712495370519",
@@ -1071,10 +1071,10 @@
       "title": "跨越社群差异，让夜班后的地铁成为安全的归途",
       "detail": "Brad Lander 感谢集会组织者与到场声援者，强调梁杰才首先是一位父亲、勤劳厨师和邻居。帖子呼吁各级政府与不同社群共同反对暴力和仇恨，让下班乘地铁回家成为安全、安心的日常。",
       "target": "各级政府 · 地铁安全 · 跨社群合作",
-      "views": "102,475",
-      "x_views_display": "102,475",
-      "views_snapshot": 102475,
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "120,487",
+      "x_views_display": "120,487",
+      "views_snapshot": 120487,
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "published_at": "2026-12-05T22:02:49Z",
       "url": "https://x.com/bradlander/status/2129335712495370519",
@@ -1085,7 +1085,7 @@
       ],
       "identity_url": "https://voterguide.abundanceny.org/past-elections/general-2026/questionnaires/brad-lander",
       "verified_at": "2026-12-06T06:22:48Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.303171Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.855224Z"
     },
     {
       "id": "2129400785645740403",
@@ -1095,10 +1095,10 @@
       "title": "对致命暴力零容忍，要求依法全面追责",
       "detail": "Isaiah Martin 悼念梁杰才，表示袭击视频令他震惊。他谴责这场致命暴力，要求涉案施暴者承担法律允许的全部责任，将争取公道的呼声带给自己的民主党受众。",
       "target": "司法追责 · 更广泛公众声援",
-      "views": "76,352",
-      "x_views_display": "76,352",
-      "views_snapshot": 76352,
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "80,832",
+      "x_views_display": "80,832",
+      "views_snapshot": 80832,
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "published_at": "2026-12-06T02:21:24Z",
       "url": "https://x.com/isaiahrmartin/status/2129400785645740403",
@@ -1109,7 +1109,7 @@
       ],
       "identity_url": "https://ballotpedia.org/Isaiah_Martin_(Texas)",
       "verified_at": "2026-12-06T06:22:48Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.327048Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.844226Z"
     },
     {
       "id": "2129372938495529029",
@@ -1119,10 +1119,10 @@
       "title": "每个人都该平安回家，这样的悲剧不能再次发生",
       "detail": "TheJewishAlly 引用梁先生表亲 Jimmy Wu 要求爱、公道和安全回家的发言，强调所有人都应享有平安归家的权利，并批评纽约领导层与政客。帖子把声援落在共同的通勤安全需求上。",
       "target": "纽约领导层与民选官员 · 安全通勤",
-      "views": "795",
-      "x_views_display": "795",
-      "views_snapshot": 795,
-      "metrics_checked": "2026-12-06 01:31 PT",
+      "views": "817",
+      "x_views_display": "817",
+      "views_snapshot": 817,
+      "metrics_checked": "2026-12-06 04:32 PT",
       "posted_date": "2026-12-05",
       "published_at": "2026-12-06T00:30:45Z",
       "url": "https://x.com/TheJewishAlly/status/2129372938495529029",
@@ -1139,7 +1139,7 @@
         }
       ],
       "verified_at": "2026-12-06T06:22:48Z",
-      "metrics_checked_at": "2026-12-06T09:31:42.331576Z"
+      "metrics_checked_at": "2026-12-06T12:32:29.891741Z"
     },
     {
       "id": "2129314237268758779",
@@ -1155,11 +1155,11 @@
       "category_ids": [
         "government"
       ],
-      "views_snapshot": 3789,
-      "views": "3,789",
-      "x_views_display": "3,789",
-      "metrics_checked": "2026-12-06 01:31 PT",
-      "metrics_checked_at": "2026-12-06T09:31:42.469599Z",
+      "views_snapshot": 3981,
+      "views": "3,981",
+      "x_views_display": "3,981",
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:29.902324Z",
       "verified_at": "2026-12-06T06:25:19Z",
       "evidence_urls": [
         "https://api.fxtwitter.com/SamAntar/status/2129314237268758779",
@@ -1180,11 +1180,11 @@
       "category_ids": [
         "safety"
       ],
-      "views_snapshot": 1030,
-      "views": "1,030",
-      "x_views_display": "1,030",
-      "metrics_checked": "2026-12-06 01:31 PT",
-      "metrics_checked_at": "2026-12-06T09:31:42.459606Z",
+      "views_snapshot": 1042,
+      "views": "1,042",
+      "x_views_display": "1,042",
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:29.927301Z",
       "verified_at": "2026-12-06T06:25:19Z",
       "evidence_urls": [
         "https://api.fxtwitter.com/JeniferRajkumar/status/2129233915202490390",
@@ -1205,11 +1205,11 @@
       "category_ids": [
         "justice"
       ],
-      "views_snapshot": 47824,
-      "views": "47,824",
-      "x_views_display": "47,824",
-      "metrics_checked": "2026-12-06 01:31 PT",
-      "metrics_checked_at": "2026-12-06T09:31:42.460147Z",
+      "views_snapshot": 57158,
+      "views": "57,158",
+      "x_views_display": "57,158",
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.022314Z",
       "verified_at": "2026-12-06T06:25:19Z",
       "evidence_urls": [
         "https://api.fxtwitter.com/RepTimmons/status/2129361078824095909",
@@ -1236,11 +1236,11 @@
       "category_ids": [
         "family"
       ],
-      "views_snapshot": 28868,
-      "views": "28,868",
-      "x_views_display": "28,868",
-      "metrics_checked": "2026-12-06 01:31 PT",
-      "metrics_checked_at": "2026-12-06T09:31:42.475040Z",
+      "views_snapshot": 33197,
+      "views": "33,197",
+      "x_views_display": "33,197",
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.005104Z",
       "verified_at": "2026-12-06T06:25:19Z",
       "evidence_urls": [
         "https://api.fxtwitter.com/MrAndyNgo/status/2129431940096823617",
@@ -1260,11 +1260,11 @@
       "category_ids": [
         "awareness"
       ],
-      "views": "1,848",
-      "x_views_display": "1,848",
-      "views_snapshot": 1848,
-      "metrics_checked": "2026-12-06 01:36 PT",
-      "metrics_checked_at": "2026-12-06T09:36:05.253754Z",
+      "views": "3,185",
+      "x_views_display": "3,185",
+      "views_snapshot": 3185,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.000232Z",
       "published_at": "2026-12-06T07:15:25Z",
       "verified_at": "2026-12-06T09:36:05.253754Z",
       "new_this_revision": true
@@ -1283,11 +1283,11 @@
         "family",
         "awareness"
       ],
-      "views": "102,703",
-      "x_views_display": "102,703",
-      "views_snapshot": 102703,
-      "metrics_checked": "2026-12-06 01:36 PT",
-      "metrics_checked_at": "2026-12-06T09:36:05.272788Z",
+      "views": "108,514",
+      "x_views_display": "108,514",
+      "views_snapshot": 108514,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.070403Z",
       "published_at": "2026-12-05T17:45:42Z",
       "verified_at": "2026-12-06T09:36:05.272788Z",
       "new_this_revision": true
@@ -1306,11 +1306,11 @@
         "family",
         "safety"
       ],
-      "views": "44,222",
-      "x_views_display": "44,222",
-      "views_snapshot": 44222,
-      "metrics_checked": "2026-12-06 01:36 PT",
-      "metrics_checked_at": "2026-12-06T09:36:05.252660Z",
+      "views": "45,835",
+      "x_views_display": "45,835",
+      "views_snapshot": 45835,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.054959Z",
       "published_at": "2026-12-05T20:30:50Z",
       "verified_at": "2026-12-06T09:36:05.252660Z",
       "new_this_revision": true
@@ -1329,11 +1329,11 @@
         "justice",
         "awareness"
       ],
-      "views": "163,422",
-      "x_views_display": "163,422",
-      "views_snapshot": 163422,
-      "metrics_checked": "2026-12-06 01:36 PT",
-      "metrics_checked_at": "2026-12-06T09:36:05.247420Z",
+      "views": "168,024",
+      "x_views_display": "168,024",
+      "views_snapshot": 168024,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.065257Z",
       "published_at": "2026-12-05T05:30:29Z",
       "verified_at": "2026-12-06T09:36:05.247420Z",
       "new_this_revision": true
@@ -1353,9 +1353,9 @@
         "government",
         "safety"
       ],
-      "views": "262",
-      "x_views_display": "262",
-      "views_snapshot": 262,
+      "views": "358",
+      "x_views_display": "358",
+      "views_snapshot": 358,
       "published_at": "2026-12-05T21:49:40Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/Committee100/status/2129332401805357186",
@@ -1369,9 +1369,9 @@
       ],
       "new": true,
       "new_this_revision": true,
-      "metrics_checked_at": "2026-12-06T09:34:20.904483Z",
+      "metrics_checked_at": "2026-12-06T12:32:30.141963Z",
       "verified_at": "2026-12-06T09:34:20.904483Z",
-      "metrics_checked": "2026-12-06 01:34 PT"
+      "metrics_checked": "2026-12-06 04:32 PT"
     },
     {
       "id": "2129369589481939212",
@@ -1387,11 +1387,11 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "459",
-      "x_views_display": "459",
-      "views_snapshot": 459,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:23.850183Z",
+      "views": "487",
+      "x_views_display": "487",
+      "views_snapshot": 487,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.169159Z",
       "published_at": "2026-12-06T00:17:26Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/JCRCNY/status/2129369589481939212",
@@ -1413,7 +1413,7 @@
       "name": "David G. Greenfield",
       "role": "犹太公益机构 Met Council 首席执行官 · 个人账号",
       "title": "Met Council 负责人：与亚裔兄弟姐妹共同要求公正",
-      "detail": "Greenfield 悼念在布鲁克林地铁遇袭后去世的 Jacky，明确表示与亚裔兄弟姐妹共同要求公正。这位犹太公益机构负责人把保护邻里与跨社群互助带给自己的受众。",
+      "detail": "Greenfield 悼念在布鲁克林地铁遇袭后去世的 Jacky，明确表示与亚裔兄弟姐妹共同要求公正。他随后用粤语与英语再次声援，感谢 Susan Zhuang 和 Grace Meng 凝聚纽约人，为 Jacky 争取公道。",
       "ask": "跨社群共同声援",
       "target": "跨社群共同声援",
       "category": "thanks",
@@ -1421,11 +1421,11 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "1,803",
-      "x_views_display": "1,803",
-      "views_snapshot": 1803,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:23.851249Z",
+      "views": "1,849",
+      "x_views_display": "1,849",
+      "views_snapshot": 1849,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.185106Z",
       "published_at": "2026-12-05T22:48:08Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/NYCGreenfield/status/2129347115495358815",
@@ -1438,6 +1438,10 @@
         {
           "label": "Met Council 机构性质",
           "url": "https://metcouncil.org/about-us/"
+        },
+        {
+          "label": "粤语及英语声援原帖",
+          "url": "https://x.com/NYCGreenfield/status/2129375416855179411"
         }
       ]
     },
@@ -1455,11 +1459,11 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "98,817",
-      "x_views_display": "98,817",
-      "views_snapshot": 98817,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:23.851369Z",
+      "views": "100,963",
+      "x_views_display": "100,963",
+      "views_snapshot": 100963,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.202676Z",
       "published_at": "2026-12-05T14:33:54Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/RitchieTorres/status/2129222738979991568",
@@ -1483,11 +1487,11 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "447",
-      "x_views_display": "447",
-      "views_snapshot": 447,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:23.851489Z",
+      "views": "495",
+      "x_views_display": "495",
+      "views_snapshot": 495,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.325380Z",
       "published_at": "2026-12-06T03:15:31Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/AMBichotte/status/2129414404307357885",
@@ -1517,11 +1521,11 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "14,721",
-      "x_views_display": "14,721",
-      "views_snapshot": 14721,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:23.851610Z",
+      "views": "15,763",
+      "x_views_display": "15,763",
+      "views_snapshot": 15763,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.208414Z",
       "published_at": "2026-12-05T22:51:11Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/ShabbosK/status/2129347883082322164",
@@ -1551,11 +1555,11 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "760,280",
-      "x_views_display": "760,280",
-      "views_snapshot": 760280,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:23.851765Z",
+      "views": "914,838",
+      "x_views_display": "914,838",
+      "views_snapshot": 914838,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.311139Z",
       "published_at": "2026-12-06T01:28:28Z",
       "posted_date": "2026-12-05",
       "url": "https://x.com/nicksortor/status/2129387465010290784",
@@ -1577,13 +1581,40 @@
       "category_ids": [
         "thanks"
       ],
-      "views": "2,746,537",
-      "x_views_display": "2,746,537",
-      "views_snapshot": 2746537,
-      "metrics_checked": "2026-12-06 01:33 PT",
-      "metrics_checked_at": "2026-12-06T09:33:39Z",
+      "views": "2,891,679",
+      "x_views_display": "2,891,679",
+      "views_snapshot": 2891679,
+      "metrics_checked": "2026-12-06 04:32 PT",
+      "metrics_checked_at": "2026-12-06T12:32:30.345765Z",
       "published_at": "2026-12-05T01:28:46Z",
       "verified_at": "2026-12-06T09:33:39Z"
+    },
+    {
+      "id": "2129034874950693114",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "role": "企业家 · 个人账号",
+      "title": "“华人的生命同样重要”——Musk 公开回应赞同",
+      "detail": "Heidi 在梁杰才遇害报道下写下“Chinese lives matter”。Musk 回复“Yes”，明确赞同华人生命同样重要。转发这条声援，让更多受众关注梁案与华人安全。",
+      "target": "公众与跨社群支持者",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ],
+      "url": "https://x.com/elonmusk/status/2129034874950693114",
+      "views": "1,820,076",
+      "x_views_display": "1,820,076",
+      "views_snapshot": 1820076,
+      "published_at": "2026-12-05T02:07:24Z",
+      "verified_at": "2026-12-06T12:33:18.428256Z",
+      "metrics_checked_at": "2026-12-06T12:33:18.428256Z",
+      "metrics_checked": "2026-12-06 04:33 PT",
+      "additional_sources": [
+        {
+          "label": "Heidi：“Chinese lives matter”原帖",
+          "url": "https://x.com/HeidiBriones/status/2129016006614073622"
+        }
+      ]
     }
   ],
   "headline_demands": [
@@ -1949,7 +1980,14 @@
               "https://bsky.app/profile/alfredtwu.com/post/3n3vu47pdes25"
             ],
             "status": "reported_completed",
-            "published_at": "2026-12-06T06:34:42Z"
+            "published_at": "2026-12-06T06:34:42Z",
+            "additional_sources": [
+              {
+                "label": "KTVU 守夜报道原帖",
+                "url": "https://x.com/KTVU/status/2129470955193876644"
+              }
+            ],
+            "source_verified_at": "2026-12-06T12:34:32Z"
           }
         ]
       },
@@ -2378,7 +2416,7 @@
         "post_id": "2129347115495358815",
         "name": "David G. Greenfield",
         "role": "犹太公益机构 Met Council 首席执行官 · 个人账号",
-        "summary": "Greenfield 悼念在布鲁克林地铁遇袭后去世的 Jacky，明确表示与亚裔兄弟姐妹共同要求公正。这位犹太公益机构负责人把保护邻里与跨社群互助带给自己的受众。",
+        "summary": "Greenfield 以英语及粤语声援亚裔邻居，共同要求为 Jacky 伸张正义；他还感谢 Susan Zhuang 和 Grace Meng 凝聚纽约人的行动。这些来自其个人账号。",
         "source_kind": "x_post",
         "source_url": "https://x.com/NYCGreenfield/status/2129347115495358815",
         "profile_url": "https://x.com/NYCGreenfield",
@@ -2388,6 +2426,10 @@
           {
             "label": "Met Council 机构性质",
             "url": "https://metcouncil.org/about-us/"
+          },
+          {
+            "label": "粤语及英语声援原帖",
+            "url": "https://x.com/NYCGreenfield/status/2129375416855179411"
           }
         ]
       },
@@ -2459,6 +2501,22 @@
         "summary": "纽约州总检察长 Letitia James 向梁杰才家属致哀，呼吁人们团结起来、互相保护。转发这条声援，也让对公共安全与亚裔受害者的关注持续下去。",
         "source_kind": "x_post",
         "source_url": "https://x.com/NewYorkStateAG/status/2129025151333204349"
+      },
+      {
+        "id": "elonmusk",
+        "post_id": "2129034874950693114",
+        "name": "Elon Musk",
+        "role": "企业家 · 个人账号",
+        "summary": "Heidi 在梁杰才遇害报道下写下“Chinese lives matter”。Musk 回复“Yes”，明确赞同华人生命同样重要。转发这条声援，让更多受众关注梁案与华人安全。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/elonmusk/status/2129034874950693114",
+        "statement_date": "2026-12-05",
+        "additional_sources": [
+          {
+            "label": "Heidi：“Chinese lives matter”原帖",
+            "url": "https://x.com/HeidiBriones/status/2129016006614073622"
+          }
+        ]
       }
     ],
     "groups": [
@@ -2511,7 +2569,8 @@
           "isaiahrmartin",
           "TheJewishAlly",
           "nicksortor",
-          "NewYorkStateAG"
+          "NewYorkStateAG",
+          "elonmusk"
         ]
       }
     ],
@@ -2556,7 +2615,8 @@
       "AMBichotte",
       "ShabbosK",
       "nicksortor",
-      "NewYorkStateAG"
+      "NewYorkStateAG",
+      "elonmusk"
     ]
   },
   "context_notes": {
@@ -2570,9 +2630,13 @@
       "title": "要求媒体说清事实",
       "subtitle": "按问题选帖：编辑标准、社媒措辞、报道时机，以及可以核对的事实错误。",
       "procedure_correction": {
-        "detail": "截至 12/5 晚核查，CNN 最新授权转载已加入游行消息，仍称三名涉案者均由家庭法院处理；检方则已公布 17 岁被告在 Brooklyn Supreme Court YP1 的庭期。",
+        "detail": "CNN 已附受害者姓名更正说明。12/6 核查时，原稿及授权转载仍称三名涉案者均由家庭法院处理；检方公布的 17 岁被告庭期则在 Brooklyn Supreme Court YP1。",
         "ask": "具体要求：区分三案程序，修订文本，并注明更正时间及依据。",
         "sources": [
+          {
+            "label": "CNN 原稿及姓名更正",
+            "url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack"
+          },
           {
             "label": "CNN 授权稿",
             "url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
@@ -2581,7 +2645,8 @@
             "label": "检方原文",
             "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
           }
-        ]
+        ],
+        "checked_at": "2026-12-06T12:32:30Z"
       },
       "evaluation": "事实错误 → 看更正文本与依据。编辑取舍 → 看统一标准和本案解释。措辞争议 → 看 ABC 对删帖、道歉要求的回应。持续关注 → 看庭审、整改与受害者服务的后续报道。",
       "coverage_note": "CNN、ABC、NYT 已报道本案；此处追问具体呈现与责任。"
@@ -3069,11 +3134,13 @@
           {
             "id": "cnn-death",
             "outlet": "CNN",
-            "date_label": "12/4",
+            "date_label": "12/5 更新",
             "kind": "新闻报道",
-            "title": "CNN 报道纽约厨师遭地铁袭击后去世",
-            "summary": "全国媒体对梁杰才死讯的报道，也是后续报道措辞和编辑标准争议的对照材料。",
-            "url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack"
+            "title": "CNN：已更正受害者姓名，司法程序表述仍待更正",
+            "summary": "原稿已附姓名更正说明，将受害者姓名改为 Liang Jie Cai；正文仍把三名涉案者一并描述为由家庭法院处理，与检方公布的 17 岁被告程序不符。",
+            "url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
+            "article_modified_at": "2026-12-06T00:28:47.755Z",
+            "checked_at": "2026-12-06T12:32:30Z"
           },
           {
             "id": "nyt-death",
