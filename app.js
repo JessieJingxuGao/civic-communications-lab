@@ -41,11 +41,20 @@
   window.addEventListener('hashchange',()=>followHash());
   const sharePosts = new Map();
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const sourceLink = (url, label, id='') => `<a href="${esc(url)}" target="_blank" rel="noopener" data-track="source_click" data-item-id="${esc(id)}">${esc(label)}</a>`;
+  const allowedSource = url => {
+    try {
+      const link=new URL(url);
+      if(link.protocol!=='https:')return false;
+      if(page==='media')return true;
+      return ['gofundme.com','www.gofundme.com'].includes(link.hostname)||
+        (['x.com','www.x.com','twitter.com','www.twitter.com'].includes(link.hostname)&&/^\/[^/]+\/status\/\d+(?:\/|$)/.test(link.pathname));
+    } catch {return false;}
+  };
+  const sourceLink = (url, label, id='') => allowedSource(url)?`<a href="${esc(url)}" target="_blank" rel="noopener" data-track="source_click" data-item-id="${esc(id)}">${esc(label)}</a>`:'';
   const track = (event, details={}) => window.civicTrack?.(event, {page_id:page,...details});
   const intro = (title, subtitle='') => `<div class="section-intro"><h2>${esc(title)}</h2>${subtitle?`<p>${esc(subtitle)}</p>`:''}</div>`;
-  const sources = items => items?.length ? `<div class="source-row">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
-  const extraSources = items => items?.length ? `<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
+  const sources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="source-row">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
+  const extraSources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
 
   let widgetPromise;
   function getWidgets() {
@@ -154,7 +163,7 @@
         ${p.target&&page==='share'?`<p class="post-target"><span>涉及</span>${esc(p.target)}</p>`:''}
         <p class="post-detail">${esc(p.detail)}</p>
         <div class="poster"><p class="poster-name">${esc(p.name)}</p><p class="poster-role">${esc(p.role)}</p></div>
-        <div class="post-meta"><span class="views" title="核查：${esc(p.metrics_checked)}">约 ${esc(p.views)} 浏览</span><div class="card-actions"><a href="${esc(p.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${p.id}">查看原帖 ↗</a><a href="${esc(p.profile)}" target="_blank" rel="noopener" data-track="profile_click" data-post-id="${p.id}">作者主页</a></div></div>
+        <div class="post-meta"><span class="views" title="核查：${esc(p.metrics_checked)}">约 ${esc(p.views)} 浏览</span><div class="card-actions"><a href="${esc(p.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${p.id}">查看原帖 ↗</a></div></div>
         ${extraSources(p.additional_sources)}
         <div class="card-expanders"><details class="post-preview" data-post-id="${p.id}" data-state="idle"><summary>预览原帖<span>X</span></summary><div class="preview-body"><p class="preview-status" role="status" aria-live="polite"></p><div class="x-embed"></div><button type="button" class="retry-preview" data-retry-preview hidden>重新载入预览</button></div></details></div>
       </article>`;
@@ -162,9 +171,7 @@
 
     function sharePage() {
       const filters=filterOptions.map(f=>`<button type="button" class="post-filter" data-post-filter="${f.id}" aria-pressed="${f.id==='all'}" aria-controls="post-list">${esc(f.label)}</button>`).join('');
-      const m=data.context_notes.media,c=m.procedure_correction;
-      const mediaContext=`<details class="context-details media-context" id="media-context"><summary>继续追问：更正、编辑标准与后续报道</summary><div><h4>要求 CNN 更正程序表述</h4><p>${esc(c.detail)} ${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p><p class="boundary-note">${esc(m.coverage_note)}</p></div></details>`;
-      return `<section id="posts">${intro('请转发支持','每条都附具体诉求、作者身份与原帖链接。默认按内容质量与传播量综合推荐。')}<div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div>${mediaContext}</section><aside class="next-page"><h3>也向跨社群支持者说声谢谢</h3><p>感谢公开声援与实际行动，让共同的安全诉求继续得到支持。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
+      return `<section id="posts">${intro('请转发支持','每条都附具体诉求、作者身份与原帖链接。默认按内容质量与传播量综合推荐。')}<div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div></section><aside class="next-page"><h3>也向跨社群支持者说声谢谢</h3><p>感谢公开声援与实际行动，让共同的安全诉求继续得到支持。</p><a href="thanks.html" class="button button-green">向支持者表达感谢</a></aside>`;
     }
 
     function thanksPage() {
@@ -172,7 +179,7 @@
       const supporterCard=id=>{
         const s=supporters.get(id);
         if(s.post_id)return card(s.post_id,{role:s.role,detail:s.summary,additional_sources:s.additional_sources});
-        return `<article class="post-card" data-supporter-id="${esc(s.id)}"><p class="poster-name">${esc(s.name)}</p><p class="poster-role">${esc(s.role)}</p><p class="post-detail">${esc(s.summary)}</p>${s.source_note?`<p class="source-note">${esc(s.source_note)}</p>`:''}<div class="post-meta"><div class="card-actions">${sourceLink(s.source_url,s.source_label,s.id)}${s.profile_url?`<a href="${esc(s.profile_url)}" target="_blank" rel="noopener" data-track="profile_click" data-item-id="${esc(s.id)}">${esc(s.profile_label||'X 主页')}</a>`:''}</div></div></article>`;
+        return `<article class="post-card" data-supporter-id="${esc(s.id)}"><p class="poster-name">${esc(s.name)}</p><p class="poster-role">${esc(s.role)}</p><p class="post-detail">${esc(s.summary)}</p>${s.source_note?`<p class="source-note">${esc(s.source_note)}</p>`:''}<div class="post-meta"><div class="card-actions">${sourceLink(s.source_url,s.source_label,s.id)}</div></div></article>`;
       };
       return intro(thanks.title,thanks.subtitle)+`<div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite">各组按综合推荐排序</p>${sortControl}</div>`+thanks.groups.map(g=>`<section class="post-group" data-supporter-group="${esc(g.id)}"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="card-grid">${g.supporter_ids.map(supporterCard).join('')}</div></section>`).join('')+`<aside class="shared-demands"><h3>感谢之后，让支持延续</h3><ul>${thanks.proposed_shared_demands.map(x=>`<li>${esc(x.text)}</li>`).join('')}</ul><p class="boundary-note">${esc(thanks.boundary_note)}</p><a href="literacy.html">认识这些组织与人物能推动什么</a></aside>`;
     }
@@ -182,21 +189,25 @@
       const events=data.timeline.groups.flatMap(g=>g.events.map(event=>({...event,category:g.title})));
       const dates=[...new Set(events.map(e=>e.date_label))].sort((a,b)=>dateOrder.indexOf(a)-dateOrder.indexOf(b));
       const history=dates.map(date=>`<section class="timeline-day"><h3 class="timeline-date">${esc(date)}</h3><div class="timeline-entries">${events.filter(e=>e.date_label===date).map(ev=>`<article class="timeline-event"><p class="event-category">${esc(ev.category)}</p><h4>${esc(ev.title)}</h4><p>${esc(ev.detail)}</p><div class="source-row">${sourceLink(ev.source_url,'来源 ↗',ev.id)}${(ev.additional_sources||[]).map(x=>sourceLink(x.url,x.label)).join('')}</div></article>`).join('')}</div></section>`).join('');
-      return intro(data.timeline.title,data.timeline.context)+`<div class="case-dates"><p><strong>11/25</strong><span>下班途中遇袭</span></p><p><strong>12/4</strong><span>抢救九天后去世</span></p><p><strong>12/5</strong><span>跨桥声援游行</span></p></div><div class="timeline-list">${history}</div><details class="context-details evidence-details"><summary>影像与原始报道</summary><div class="evidence-strip"><figure><a href="${esc(data.sources.abc)}" target="_blank" rel="noopener" data-track="source_click"><img loading="lazy" src="assets/jacky.jpg" width="640" height="360" alt="梁杰才生前照"></a><figcaption>生前照：Jimmy Wu / ABC</figcaption></figure><figure><a href="${esc(data.sources.video)}" target="_blank" rel="noopener" data-track="source_click"><img loading="lazy" src="assets/incident.jpg" width="640" height="640" alt="地铁站袭击画面"></a><figcaption>袭击画面 · 查看原始报道</figcaption></figure></div></details><aside class="next-page"><h3>下一步，具体找谁追问？</h3><a href="literacy.html" class="button button-green">查看责任方与可提要求</a></aside>`;
+      return intro(data.timeline.title,data.timeline.context)+`<div class="case-dates"><p><strong>11/25</strong><span>下班途中遇袭</span></p><p><strong>12/4</strong><span>抢救九天后去世</span></p><p><strong>12/5</strong><span>跨桥声援游行</span></p></div><div class="timeline-list">${history}</div><details class="context-details evidence-details"><summary>相关影像</summary><div class="evidence-strip"><figure><img loading="lazy" src="assets/jacky.jpg" width="640" height="360" alt="梁杰才生前照"><figcaption>生前照：Jimmy Wu / ABC</figcaption></figure><figure><img loading="lazy" src="assets/incident.jpg" width="640" height="640" alt="地铁站袭击画面"><figcaption>地铁站袭击画面</figcaption></figure></div></details><aside class="next-page"><h3>下一步，具体找谁追问？</h3><a href="literacy.html" class="button button-green">查看责任方与可提要求</a></aside>`;
     }
 
     function literacyPage() {
       const l=data.literacy,m=data.milestones_context;
       const routes=[['案件与指控进展','检方 · 市法律局 · 法院','brooklyn-da'],['巡防、监控、及时通知','NYPD · MTA · 市府','nypd'],['改变少年司法制度','州议会 · 州长','state-legislature'],['让家属得到实际帮助','家属律师 · TAAF · 联邦议员','jennifer-wu']];
-      return intro(l.title,l.subtitle)+`<nav class="literacy-directory" aria-label="按问题寻找责任方">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${ask}</strong><span>${who}</span></a>`).join('')}</nav>`+l.groups.map(g=>`<section class="literacy-group"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="literacy-grid">${g.items.map(i=>`<article class="literacy-card" id="${esc(i.id)}"><h4>${esc(i.name)}</h4><p class="people">${esc(i.people)}</p><dl><div><dt>负责什么</dt><dd>${esc(i.role)}</dd></div><div><dt>具体追问</dt><dd>${esc(i.ask)}</dd></div></dl><details class="context-details"><summary>职责边界与来源</summary><div><p>${esc(i.limit)}</p>${sources(i.sources)}</div></details></article>`).join('')}</div></section>`).join('')+`<section class="milestones-section" id="milestones">${intro('附录：继续跟进的九项结果','把公开表态变成能够核对的进展。')}<aside class="note-box official-note"><h3>已公开提出的诉求</h3><p>${esc(m.public_demands)}</p><p class="boundary-note">${esc(m.boundary_note)}</p></aside><div class="milestone-list">${data.milestones.map(x=>`<article class="milestone"><header><h3>${esc(x.title)}</h3><p class="owner">${esc(x.owner)}</p></header><div><p class="label">具体要求</p><p>${esc(x.ask)}</p></div><div><p class="label">怎样知道有进展</p><p>${esc(x.proof)}</p><div class="source-row">${sourceLink(x.source_url,'依据',x.id)}${(x.additional_sources||[]).filter(s=>s.url!==x.source_url).map(s=>sourceLink(s.url,s.label)).join('')}</div></div></article>`).join('')}</div><aside class="note-box"><h3>${esc(m.audit.title)}</h3><p>${esc(m.audit.detail)}</p>${sources([{url:m.audit.source_url,label:'审计原文'}])}</aside></section>`;
+      return intro(l.title,l.subtitle)+`<nav class="literacy-directory" aria-label="按问题寻找责任方">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${ask}</strong><span>${who}</span></a>`).join('')}</nav>`+l.groups.map(g=>`<section class="literacy-group"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="literacy-grid">${g.items.map(i=>`<article class="literacy-card" id="${esc(i.id)}"><h4>${esc(i.name)}</h4><p class="people">${esc(i.people)}</p><dl><div><dt>负责什么</dt><dd>${esc(i.role)}</dd></div><div><dt>具体追问</dt><dd>${esc(i.ask)}</dd></div></dl><details class="context-details"><summary>职责边界</summary><div><p>${esc(i.limit)}</p>${sources(i.sources)}</div></details></article>`).join('')}</div></section>`).join('')+`<section class="milestones-section" id="milestones">${intro('附录：继续跟进的九项结果','把公开表态变成能够核对的进展。')}<aside class="note-box official-note"><h3>已公开提出的诉求</h3><p>${esc(m.public_demands)}</p><p class="boundary-note">${esc(m.boundary_note)}</p></aside><div class="milestone-list">${data.milestones.map(x=>`<article class="milestone"><header><h3>${esc(x.title)}</h3><p class="owner">${esc(x.owner)}</p></header><div><p class="label">具体要求</p><p>${esc(x.ask)}</p></div><div><p class="label">怎样知道有进展</p><p>${esc(x.proof)}</p><div class="source-row">${sourceLink(x.source_url,'依据',x.id)}${(x.additional_sources||[]).filter(s=>s.url!==x.source_url).map(s=>sourceLink(s.url,s.label)).join('')}</div></div></article>`).join('')}</div><aside class="note-box"><h3>${esc(m.audit.title)}</h3><p>${esc(m.audit.detail)}</p>${sources([{url:m.audit.source_url,label:'审计原文'}])}</aside></section>`;
     }
-    const renderPage={share:sharePage,thanks:thanksPage,timeline:timelinePage,literacy:literacyPage};
+    function mediaPage() {
+      const coverage=data.media_coverage,m=data.context_notes.media,c=m.procedure_correction;
+      const correction=`<details class="context-details media-context"><summary>CNN 程序表述：一项可核对的更正要求</summary><div><p>${esc(c.detail)}</p><p>${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p></div></details>`;
+      return intro(coverage.title,coverage.subtitle)+coverage.groups.map(g=>`<section class="coverage-group"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="card-grid">${g.articles.map(a=>`<article class="coverage-card" id="${esc(a.id)}"><div class="coverage-meta"><strong>${esc(a.outlet)}</strong><span>${esc(a.kind)}${a.date_label?' · '+esc(a.date_label):''}</span></div><h4>${esc(a.title)}</h4><p>${esc(a.summary)}</p><div class="source-row">${sourceLink(a.url,a.kind==='评论'?'阅读评论':a.kind==='现场发言'?'观看现场录像':a.kind==='X 报道帖'?'查看报道原帖':'阅读报道',a.id)}</div></article>`).join('')}</div></section>`).join('')+correction+`<aside class="next-page"><h3>对媒体的具体追问</h3><p>围绕措辞、事实更正与编辑标准，选择值得转发的 X 帖子。</p><a class="button button-green" href="index.html#filter-media">查看媒体问责帖子</a></aside>`;
+    }
+    const renderPage={share:sharePage,thanks:thanksPage,media:mediaPage,timeline:timelinePage,literacy:literacyPage};
     document.getElementById('page-content').innerHTML=(renderPage[page]||sharePage)();
     if(page==='share') {
       const cards=[...document.querySelectorAll('#post-list > .post-card')];
       const buttons=[...document.querySelectorAll('[data-post-filter]')];
       const count=document.getElementById('post-count');
-      const mediaContext=document.getElementById('media-context');
       setShareFilter=(filter,{updateHash=false,trackEvent=false}={})=>{
         const option=filterOptions.find(f=>f.id===filter);
         if(!option)return;
@@ -213,7 +224,6 @@
         buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.postFilter===filter)));
         const orderLabel=sortMode==='views'?'浏览量优先':'综合推荐';
         count.textContent=(filter==='all'?`全部 ${visible} 条`:`${option.label} · ${visible} 条`)+` · ${orderLabel}`;
-        mediaContext.hidden=!['all','media'].includes(filter);
         if(updateHash)history.replaceState(null,'',filter==='all'?'#posts':'#filter-'+filter);
         if(trackEvent)track('filter_click',{filter_id:filter,visible_count:visible,total_count:cards.length});
       };
@@ -239,6 +249,6 @@
       render(data);document.getElementById('loading').hidden=true;
       followHash({scroll:true});
     }).catch(()=>{
-      document.getElementById('loading').innerHTML='<div class="error-box">内容暂时无法载入。请刷新页面，或<a href="assets/the-march-is-over.pdf">下载案例 PDF</a>。</div>';
+      document.getElementById('loading').innerHTML='<div class="error-box">内容暂时无法载入，请刷新页面重试。</div>';
     });
 })();

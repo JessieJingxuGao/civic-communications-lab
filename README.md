@@ -11,11 +11,11 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 37 selected X posts, with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
-- Four independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, the case timeline on `timeline.html`, and a 15-entry guide to institutions and people on `literacy.html`. The nine follow-up milestones remain an appendix to the literacy page.
-- A date-ordered timeline with 24 events and category labels, linked evidence, a preserved six-page PDF, and nine follow-up milestones.
+- Five independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 15-entry guide to institutions and people on `literacy.html`. The nine follow-up milestones remain an appendix to the literacy page.
+- A date-ordered timeline with 24 events and category labels, preserved research sources and a six-page PDF archive, and nine follow-up milestones.
 - A shared header featuring the family-sourced hospital photograph; the homepage leads with three concrete demands. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 15-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
-- On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. Foy and NC Asian American Coalition link to their X profiles and the original video/statement; no verified case-specific X post is claimed for them.
+- On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. No verified case-specific X post is claimed for Foy and NC Asian American Coalition. Their summaries remain on the thanks page without outbound links; the FOX5 footage is on the media page.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
 
 ## Site
@@ -34,7 +34,7 @@ Open `http://localhost:4173`. The sharing page shows all 37 unique posts by defa
 
 | File | Purpose |
 | --- | --- |
-| `index.html`, `thanks.html`, `timeline.html`, `literacy.html` | Four static page shells with shared visual design and navigation |
+| `index.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html` | Five static page shells with shared visual design and navigation |
 | `site-data.json` | Posts, sources, timeline, supporters, literacy guide and milestones |
 | `app.js` | Page rendering, post sorting, lazy X widgets and legacy redirects |
 | `styles.css` | Responsive desktop and mobile layout |
@@ -44,7 +44,7 @@ Open `http://localhost:4173`. The sharing page shows all 37 unique posts by defa
 
 Keep claim attribution, source URLs, and verification dates with updates. Do not label historical counts as current. Photographs and linked posts remain subject to their original owners' rights.
 
-When publishing content or UI changes, update the `v=` release token on the stylesheet and app script in all four HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface.
+When publishing content or UI changes, update the `v=` release token on the stylesheet and app script in all five HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface.
 
 ## Analytics
 
@@ -57,15 +57,13 @@ The integration is ready to record:
 | Event | Meaning | Parameters |
 | --- | --- | --- |
 | `page_view` | One page load | Page title and clean site URL |
-| `nav_click` | Navigation between the four pages | `page_id`, `destination` |
+| `nav_click` | Navigation between the five pages | `page_id`, `destination` |
 | `section_click` | Jumps to a responsible institution | `page_id`, `item_id` |
 | `filter_click` | Filters the sharing feed by demand | `page_id`, `filter_id`, `visible_count`, `total_count` |
 | `sort_change` | Changes between editorial recommendation and recorded views | `page_id`, `sort_mode`, `filter_id` |
 | `post_preview` | Opens a native X preview | `page_id`, `post_id` |
 | `post_click` | Opens an X post | `post_id`, `page_id`, `link_url` |
-| `profile_click` | Opens an author's profile | `post_id`, `page_id`, `link_url` |
 | `source_click` | Opens a supporting source | `item_id`, `page_id`, `link_url` |
-| `pdf_download` | Clicks the PDF link | `page_id`, `link_url` |
 
 Each page load records one page view when analytics is enabled. Section jumps and preview expansion do not add page views. Legacy redirects skip analytics on the intermediate page. In GA4, use these specific event names for totals; the automatically collected outbound `click` event is separate. To break down reports, register event-scoped custom dimensions for `page_id`, `post_id`, `item_id`, and `filter_id` before gathering data. Use Realtime/DebugView after activation to verify one page load and each interaction type. Browser blockers can prevent collection.
 
@@ -84,3 +82,7 @@ A failed or blocked embed retains the author's identity, Chinese explanation, vi
 New screenshot references verified on 2026-12-05: Mario Nawfal's march video is in awareness; George / @BehizyTweets' response is in cross-community thanks. The underlying video journalist is separately linked.
 
 Screenshot additions verified directly on X at **2026-12-05 20:38 PT**: John M. Chell, Qian Chen, Michael Novakhov, Grace Chong, and Chris McCreight. George’s existing post has an updated snapshot. The thanks page now has 11 supporters. Chell’s reported arrest-history and political claims remain attributed to him. A10124 is a proposal about youthful-offender eligibility, not a law requiring all minors to face adult trial.
+
+## Link placement
+
+News articles, reporting videos and the CNN correction context are collected on `media.html`. Other pages expose only X status URLs and GoFundMe as external links; profile links, government/organization website links and PDF download links are removed from the UI. Internal page navigation and section jumps remain. Original research URLs remain in `site-data.json` for traceability.

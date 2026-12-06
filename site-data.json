@@ -15,7 +15,7 @@
       "single_page": false,
       "shared_header": true,
       "navigation_mode": "pages",
-      "page_count": 4
+      "page_count": 5
     },
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-05 20:38 PT",
@@ -32,6 +32,11 @@
       "id": "thanks",
       "label": "感谢跨社群支持",
       "href": "thanks.html"
+    },
+    {
+      "id": "media",
+      "label": "主流媒体报道",
+      "href": "media.html"
     },
     {
       "id": "timeline",
@@ -2113,5 +2118,197 @@
     "2129000158985658532",
     "2129346635608052094",
     "2128871263351296134"
-  ]
+  ],
+  "media_coverage": {
+    "title": "主流媒体报道",
+    "subtitle": "从案情、家属到游行与公共安全，集中阅读原报道、现场发言及评论。",
+    "groups": [
+      {
+        "id": "case-and-justice",
+        "title": "案情与司法进展",
+        "articles": [
+          {
+            "id": "abc7-video",
+            "outlet": "ABC7 New York",
+            "date_label": "12/3",
+            "kind": "新闻报道",
+            "title": "袭击视频中的追打经过",
+            "summary": "报道监控呈现的追打过程：梁离开车厢后，仍被追到站台殴打、踢踩头部。",
+            "url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/"
+          },
+          {
+            "id": "abc-death",
+            "outlet": "ABC News",
+            "date_label": "12/4",
+            "kind": "新闻报道",
+            "title": "死亡消息与三名涉案者的指控调整",
+            "summary": "报道梁杰才去世、检方拟升级指控，以及两名较小涉案者的家庭法院程序。",
+            "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+          },
+          {
+            "id": "abc7-interview",
+            "outlet": "ABC7 New York",
+            "date_label": "",
+            "kind": "采访报道",
+            "title": "检方解释年龄、司法程序与仇恨动机调查",
+            "summary": "涉及三名涉案者年龄、案件如何处理，以及现阶段仇恨犯罪调查的证据情况。",
+            "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+          },
+          {
+            "id": "cbs-death",
+            "outlet": "CBS New York",
+            "date_label": "12/4",
+            "kind": "新闻报道",
+            "title": "抢救九天后去世，家属决定捐献器官",
+            "summary": "报道梁杰才离世及家属捐献器官的决定，让他继续帮助他人。",
+            "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+          },
+          {
+            "id": "cnn-death",
+            "outlet": "CNN",
+            "date_label": "12/4",
+            "kind": "新闻报道",
+            "title": "CNN 报道纽约厨师遭地铁袭击后去世",
+            "summary": "全国媒体对梁杰才死讯的报道，也是后续报道措辞和编辑标准争议的对照材料。",
+            "url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack"
+          },
+          {
+            "id": "nyt-death",
+            "outlet": "The New York Times",
+            "date_label": "12/4",
+            "kind": "X 报道帖",
+            "title": "《纽约时报》发布梁杰才死讯帖",
+            "summary": "查看该报发布死讯时的原始社交媒体表述。",
+            "url": "https://x.com/nytimes/status/2129048169946235225"
+          },
+          {
+            "id": "cnn-follow",
+            "outlet": "CNN／KESQ 授权转载",
+            "date_label": "12/5",
+            "kind": "新闻报道",
+            "title": "后续报道：三案司法程序表述待更正",
+            "summary": "这一版稿件称三案均在家庭法院；检方声明则列出 17 岁被告在 Brooklyn Supreme Court 的庭期。",
+            "url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
+          }
+        ]
+      },
+      {
+        "id": "march-and-support",
+        "title": "游行、家属与跨社群支持",
+        "articles": [
+          {
+            "id": "abc7-rally",
+            "outlet": "ABC7 New York",
+            "date_label": "12/5",
+            "kind": "现场报道",
+            "title": "家属呼吁正义而非复仇，要求安全回家",
+            "summary": "记录游行与表亲 Jimmy Wu 的发言，并跟进他杀认定及仇恨动机调查。",
+            "url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/"
+          },
+          {
+            "id": "world-rally",
+            "outlet": "世界日报",
+            "date_label": "12/5",
+            "kind": "现场报道",
+            "title": "游行提出哪些诉求，哪些官员到场",
+            "summary": "记录调查追责、公共安全等诉求，以及庄文怡、孟昭文、刘醇逸等六名民选官员到场。",
+            "url": "https://www.worldjournal.com/wj/story/121470/9922750"
+          },
+          {
+            "id": "ap-family",
+            "outlet": "Associated Press",
+            "date_label": "",
+            "kind": "新闻报道",
+            "title": "国会议员协助受害者家属",
+            "summary": "报道中的家属支援信息，可用于跟进联邦议员的实际协助。",
+            "url": "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81"
+          },
+          {
+            "id": "documented-family",
+            "outlet": "Documented",
+            "date_label": "12/4",
+            "kind": "新闻报道",
+            "title": "超过 1.5 万人捐款支持家属",
+            "summary": "报道梁杰才死讯及家属筹款进展：当时募款超过 97.5 万美元。",
+            "url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/"
+          },
+          {
+            "id": "fox5-treyger",
+            "outlet": "FOX5 New York",
+            "date_label": "",
+            "kind": "现场发言",
+            "title": "Mark Treyger：亚裔与犹太社区相互保护",
+            "summary": "现场感谢华裔过去对犹太社区的支持，并公开声援亚裔社区。链接直接定位发言片段。",
+            "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s"
+          },
+          {
+            "id": "fox5-foy",
+            "outlet": "FOX5 New York",
+            "date_label": "12/5",
+            "kind": "现场发言",
+            "title": "Kirsten John Foy：为受害者支持和预防暴力投入经费",
+            "summary": "The Arc of Justice 创办人在现场要求市长投入亚裔受害者创伤支持和青少年暴力预防经费。",
+            "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s"
+          }
+        ]
+      },
+      {
+        "id": "early-coverage",
+        "title": "回看早期报道",
+        "articles": [
+          {
+            "id": "daily-news-early",
+            "outlet": "New York Daily News",
+            "date_label": "11/26",
+            "kind": "新闻报道",
+            "title": "案发次日：重伤消息与警方通缉",
+            "summary": "早期报道袭击、受害者危重伤情以及警方寻找嫌疑人的进展。",
+            "url": "https://www.nydailynews.com/2026/11/26/man-beaten-into-critical-condition-on-brooklyn-subway-train-by-two-young-men/"
+          },
+          {
+            "id": "abc7-cousin",
+            "outlet": "ABC7 New York",
+            "date_label": "11/30",
+            "kind": "家属采访",
+            "title": "CeFaan Kim 独家采访表亲",
+            "summary": "披露梁杰才的伤情，并由表亲讲述其看过的监控内容。",
+            "url": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/"
+          }
+        ]
+      },
+      {
+        "id": "opinion-and-policy",
+        "title": "评论与公共安全诉求",
+        "articles": [
+          {
+            "id": "nypost-opinion",
+            "outlet": "New York Post Opinion",
+            "date_label": "12/4",
+            "kind": "评论",
+            "title": "Kirsten Fleming：官员是否一视同仁地关心移民",
+            "summary": "评论对照官员回应 ICE 争议与梁案的速度，质疑选择性关注，并追问家庭教育和少年司法责任。",
+            "url": "https://nypost.com/2026/12/04/opinion/left-politicians-dont-care-about-the-immigrant-beaten-to-death-by-teenagers/"
+          },
+          {
+            "id": "passengers-letter",
+            "outlet": "AOL 转载",
+            "date_label": "12/5",
+            "kind": "公开信报道",
+            "title": "乘客权益组织要求加强巡逻与地铁安全投入",
+            "summary": "Passengers United 的公开信要求加强巡逻，将拥堵费收入用于地铁安全。",
+            "url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html"
+          },
+          {
+            "id": "rajkumar-safety",
+            "outlet": "South Asian Herald",
+            "date_label": "12/5",
+            "kind": "声明报道",
+            "title": "Rajkumar 要求全天候地铁安全保障",
+            "summary": "介绍 Safe Subways Act、全天候安全指挥、有效求助点与监控，以及家属援助和暴力预防诉求。",
+            "url": "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/"
+          }
+        ]
+      }
+    ]
+  }
 }
