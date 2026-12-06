@@ -6,7 +6,7 @@
   const enabled=/^G-[A-Z0-9]+$/.test(id)&&!local;
   window.civicTrack=(name,details={})=>{
     if(!enabled)return;
-    const allowed=['tab_click','post_click','profile_click','source_click','pdf_download'];
+    const allowed=['tab_click','post_click','profile_click','source_click','pdf_download','template_copy'];
     if(!allowed.includes(name))return;
     window.gtag('event',name,details);
   };

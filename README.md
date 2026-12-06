@@ -11,6 +11,7 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 28 linked X posts, with poster identities, specific demands, and recorded view counts.
+- Chinese-first interface, with 28 pairs of Chinese and English sharing templates. Each post card has a language switch and a copy button that includes the original post URL. These are reader templates, not quotes from the authors.
 - Six tabs beneath one shared header: government and justice, awareness and safety, media, timeline, thanks, and an appendix.
 - 24 timeline events, linked evidence, a six-page downloadable PDF, and nine follow-up milestones.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
@@ -56,10 +57,11 @@ The integration is ready to record:
 | `profile_click` | Opens an author's profile | `post_id`, `tab_id`, `link_url` |
 | `source_click` | Opens a supporting source | `item_id`, `tab_id`, `link_url` |
 | `pdf_download` | Clicks the PDF link | `tab_id`, `link_url` |
+| `template_copy` | Successfully copies sharing text and its source URL | `post_id`, `tab_id`, `language` |
 
 Tab switching does not reload the page or update browser history, so it does not intentionally add page views. In GA4, use these specific event names for totals; the automatically collected outbound `click` event is separate. To break down reports, register event-scoped custom dimensions for `tab_id`, `post_id`, and `item_id` before gathering data. Use Realtime/DebugView after activation to verify one page load and each interaction type. Browser blockers can prevent collection.
 
-Local preview disables analytics. Google advertising signals and ad personalization are disabled in the tag configuration. Once enabled, a brief analytics notice appears in the footer.
+Local preview disables analytics. Google advertising signals and ad personalization are disabled in the tag configuration. Once enabled, a brief analytics notice appears in the footer. Template text and clipboard contents are not sent to analytics.
 
 ## Hosting
 

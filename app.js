@@ -3,6 +3,7 @@
 (() => {
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   let activeTab = 'accountability';
+  const sharePosts = new Map();
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const sourceLink = (url, label, id='') => `<a href="${esc(url)}" target="_blank" rel="noopener" data-track="source_click" data-item-id="${esc(id)}">${esc(label)}</a>`;
   const track = (event, details) => window.civicTrack?.(event, {tab_id: activeTab, ...details});
@@ -32,9 +33,47 @@
       if(next!==undefined){event.preventDefault();selectTab(tabs[next].dataset.tab,{record:true,focus:true});tabs[next].scrollIntoView({block:'nearest',inline:'nearest'});}
     });
   });
-  document.addEventListener('click',event=>{
+  const resizeTemplate = box => {
+    const text=box.querySelector('.share-text');
+    text.style.height='auto';
+    text.style.height=Math.min(text.scrollHeight+2,360)+'px';
+  };
+  document.addEventListener('toggle',event=>{
+    if(event.target.matches('.share-template')&&event.target.open)resizeTemplate(event.target);
+  },true);
+  window.addEventListener('resize',()=>document.querySelectorAll('.share-template[open]').forEach(resizeTemplate));
+  document.addEventListener('click',async event=>{
     const tabLink=event.target.closest('[data-select-tab]');
     if(tabLink){event.preventDefault();selectTab(tabLink.dataset.selectTab,{record:true,scroll:true});return;}
+    const languageButton=event.target.closest('[data-share-language]');
+    if(languageButton){
+      const box=languageButton.closest('.share-template'), language=languageButton.dataset.shareLanguage;
+      const post=sharePosts.get(box.dataset.postId);
+      box.dataset.language=language;
+      box.querySelectorAll('[data-share-language]').forEach(button=>button.setAttribute('aria-pressed',String(button===languageButton)));
+      const text=box.querySelector('.share-text');
+      text.value=post.share_templates[language]+'\n\n'+post.url;
+      text.lang=language==='zh'?'zh-Hans':'en';
+      box.querySelector('.copy-status').textContent='';
+      resizeTemplate(box);
+      return;
+    }
+    const copyButton=event.target.closest('[data-copy-template]');
+    if(copyButton){
+      const box=copyButton.closest('.share-template'), text=box.querySelector('.share-text');
+      const status=box.querySelector('.copy-status'), language=box.dataset.language;
+      copyButton.disabled=true;
+      try{
+        if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
+        await navigator.clipboard.writeText(text.value);
+        if(box.dataset.language===language)status.textContent='已复制文案和原帖链接，可粘贴到 X。';
+        track('template_copy',{post_id:box.dataset.postId,language});
+      }catch{
+        text.focus();text.select();
+        status.textContent='请长按文案或按 Ctrl / ⌘ + C 复制。';
+      }finally{copyButton.disabled=false;}
+      return;
+    }
     const link=event.target.closest('a[data-track]');
     if(link){track(link.dataset.track,{item_id:link.dataset.itemId||'',post_id:link.dataset.postId||'',link_url:link.href.split('?')[0]});}
   });
@@ -45,6 +84,25 @@
 
   function render(data){
     const postMap=new Map(data.posts.map(p=>[p.id,p]));
+    data.posts.forEach(p=>sharePosts.set(p.id,p));
+    let shareIndex=0;
+    const template=p=>{
+      if(!p.share_templates)return '';
+      const controlId='share-'+(++shareIndex);
+      return `<details class="share-template" data-post-id="${p.id}" data-language="zh">
+        <summary>转发文案<span>中文 / English</span></summary>
+        <div class="share-body">
+          <div class="share-languages" role="group" aria-label="选择转发文案语言">
+            <button type="button" data-share-language="zh" aria-pressed="true" aria-controls="${controlId}">中文</button>
+            <button type="button" data-share-language="en" aria-pressed="false" aria-controls="${controlId}" lang="en">English</button>
+          </div>
+          <label class="sr-only" for="${controlId}">转发 ${esc(p.name)} 帖子的参考文案与原帖链接</label>
+          <textarea class="share-text" id="${controlId}" lang="zh-Hans" rows="7" readonly spellcheck="false">${esc(p.share_templates.zh+'\n\n'+p.url)}</textarea>
+          <button class="copy-template" type="button" data-copy-template>复制文案与链接</button>
+          <p class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </details>`;
+    };
     const category=id=>data.post_categories.find(c=>c.id===id).post_ids;
     const intro=(title,subtitle='')=>`<div class="section-intro"><h2>${esc(title)}</h2>${subtitle?`<p>${esc(subtitle)}</p>`:''}</div>`;
     const extraSources=items=>items?.length?`<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>`:'';
@@ -57,21 +115,22 @@
         <p class="post-detail">${esc(p.detail)}</p>
         <div class="post-meta"><span class="views">X · 约 ${esc(p.views)} 浏览</span><div class="card-actions"><a href="${esc(p.url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${p.id}">查看原帖</a><a href="${esc(p.profile)}" target="_blank" rel="noopener" data-track="profile_click" data-post-id="${p.id}">作者主页</a></div></div>
         ${extraSources(p.additional_sources)}
+        ${template(p)}
       </article>`;
     };
     const group=(id,title,ids,note='')=>`<div class="post-group ${id}"><div class="group-title"><h3>${esc(title)}</h3>${note?`<span class="group-note">${esc(note)}</span>`:''}</div><div class="card-grid">${ids.map(x=>card(x)).join('')}</div></div>`;
     const official=data.context_notes.official_actions;
     const officialBox=`<aside class="note-box official-note"><h3>已发生的行动，也要继续跟进</h3><p>${esc(official.detail)}</p><div class="source-row">${sourceLink(official.source_url,'现场报道')}</div></aside>`;
     document.getElementById('panel-accountability').innerHTML=
-      intro('请转发支持，为 Jacky 追问责任','按诉求选帖。查看原帖后，转发你认同的主张。')+
-      `<div class="pill-row">${data.headline_demands.map(x=>`<a class="demand-pill" href="${esc(x.source_url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${x.post_id}"><strong lang="en">${esc(x.title)}</strong><span>${esc(x.detail)}</span></a>`).join('')}</div>`+
+      intro('请转发支持，为梁杰才追问责任','按诉求选帖，展开「转发文案」选择中文或英文。一键复制，已附原帖链接。')+
+      `<div class="pill-row">${data.headline_demands.map(x=>`<a class="demand-pill" href="${esc(x.source_url)}" target="_blank" rel="noopener" data-track="post_click" data-post-id="${x.post_id}"><strong>${esc(x.title)}</strong><span>${esc(x.detail)}</span></a>`).join('')}</div>`+
       group('government','回应迟缓、选择性关注与承诺兑现',category('government'))+
       group('justice','调查与司法：选择你认可的方向',category('justice').slice(0,4))+
       group('justice','家长责任：反对替暴力开脱',category('justice').slice(4))+
       `<aside class="note-box"><h3>问责要落到有权限的部门</h3><div class="jurisdictions"><div><strong>市长 / NYPD</strong><p>巡防、响应和翻译。</p></div><div><strong>州长 / MTA</strong><p>设施、运营与安全投入。</p></div><div><strong>州议会</strong><p>未成年人严重暴力的法律改革。</p></div></div></aside>`;
     document.getElementById('panel-support').innerHTML=
       intro('扩大声量，把支持落实','让事件被看见，让援助送到位；持续追问巡防、语言服务与安全预算。')+officialBox+
-      group('awareness','扩大声量 · General awareness',category('awareness'),'致哀与传播，也是一种支持')+
+      group('awareness','扩大声量',category('awareness'),'致哀与传播，也是一种支持')+
       group('family','家属支持：把援助送到位',category('family'))+
       group('safety','地铁安全与语言服务',category('safety'));
     const media=data.context_notes.media,correction=media.procedure_correction;
