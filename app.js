@@ -60,6 +60,29 @@
   const sources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="source-row">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
   const extraSources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
 
+  async function copyThanks(button) {
+    const text=document.getElementById(button.dataset.copyThanks)?.textContent;
+    if(!text)return;
+    const status=button.closest('.thanks-wording').querySelector('.copy-status');
+    button.disabled=true;
+    status.textContent='';
+    let copied=false;
+    try {
+      await navigator.clipboard.writeText(text);
+      copied=true;
+    } catch {
+      const field=document.createElement('textarea');
+      field.value=text;field.readOnly=true;field.className='sr-only';
+      document.body.append(field);field.select();
+      try {copied=document.execCommand('copy');} catch {}
+      field.remove();
+    }
+    button.disabled=false;
+    button.focus({preventScroll:true});
+    status.textContent=copied?`已复制${button.dataset.language==='zh'?'中文':'英文'}感谢文案。`:'未能自动复制，请长按或选中文字复制。';
+    if(copied)track('copy_thanks',{language:button.dataset.language});
+  }
+
   let widgetPromise;
   function getWidgets() {
     if (window.twttr?.widgets?.createTweet) return Promise.resolve(window.twttr.widgets);
@@ -112,6 +135,8 @@
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
   document.addEventListener('click',event=>{
+    const copyButton=event.target.closest('[data-copy-thanks]');
+    if(copyButton){copyThanks(copyButton);return;}
     const filterButton=event.target.closest('[data-post-filter]');
     if(filterButton){setShareFilter?.(filterButton.dataset.postFilter,{updateHash:true,trackEvent:true});return;}
     const retry=event.target.closest('[data-retry-preview]');
@@ -194,7 +219,8 @@
       };
       const posts=recommendedSupporters.filter(id=>supporters.get(id).post_id);
       const records=recommendedSupporters.filter(id=>!supporters.get(id).post_id);
-      return intro(thanks.title,thanks.subtitle)+`<section id="community-posts"><div class="post-filters" role="group" aria-label="按社群筛选支持帖子">${filters}</div><div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite"></p>${sortControl}</div><div class="card-grid" id="supporter-list" aria-describedby="thanks-order">${posts.map(id=>{const s=supporters.get(id);return card(s.post_id,{supporter_id:id,name:s.name,role:s.role,detail:s.summary,additional_sources:s.additional_sources});}).join('')}</div></section><details class="context-details" id="support-records"><summary>更多现场与组织声援</summary><div><div class="card-grid">${records.map(record).join('')}</div></div></details>`;
+      const wording=`<section class="thanks-wording" aria-labelledby="thanks-wording-title"><h3 id="thanks-wording-title">感谢参考文案</h3><div class="thanks-wording-grid">${[['zh','中文','zh-Hans'],['en','English','en']].map(([id,label,lang])=>`<div class="thanks-wording-card"><div class="thanks-wording-heading"><h4 lang="${lang}">${label}</h4><button type="button" class="copy-thanks" data-copy-thanks="thanks-wording-${id}" data-language="${id}">复制${id==='zh'?'中文':'英文'}</button></div><p id="thanks-wording-${id}" lang="${lang}">${esc(thanks.thank_you_wording[id])}</p></div>`).join('')}</div><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p></section>`;
+      return intro(thanks.title,thanks.subtitle)+wording+`<section id="community-posts"><div class="post-filters" role="group" aria-label="按社群筛选支持帖子">${filters}</div><div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite"></p>${sortControl}</div><div class="card-grid" id="supporter-list" aria-describedby="thanks-order">${posts.map(id=>{const s=supporters.get(id);return card(s.post_id,{supporter_id:id,name:s.name,role:s.role,detail:s.summary,additional_sources:s.additional_sources});}).join('')}</div></section><details class="context-details" id="support-records"><summary>更多现场与组织声援</summary><div><div class="card-grid">${records.map(record).join('')}</div></div></details>`;
     }
 
     function timelinePage() {

@@ -1707,6 +1707,10 @@
   },
   "thanks": {
     "title": "请转发跨社群支持",
+    "thank_you_wording": {
+      "zh": "感谢你为梁杰才发声，与华人和亚裔社群站在一起。让我们继续携手争取公正，让每个人都能安全回家。#JusticeForJackyLiang",
+      "en": "Thank you for speaking up for Jacky Liang and standing with Chinese and Asian communities. Let’s keep working together for justice and safe rides home for all. #JusticeForJackyLiang"
+    },
     "subtitle": "转发具体的声援与行动，也向支持者表达感谢。按社群筛选，查看他们为谁发声、提出了什么要求。",
     "intro": "他们已公开声援家属、要求追责或推动通勤安全。",
     "reader_action": "查看原帖或发言，点赞、留言、转发或关注，感谢具体支持，也继续跟进后续行动。",
