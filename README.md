@@ -13,7 +13,8 @@ A Chinese-language guide to the Jacky Liang case, organized by public demands, g
 - 37 selected X posts, with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
 - Chinese-first interface, with 37 pairs of Chinese and English sharing templates. Each post card has a language switch and a copy button that includes the original post URL. These are reader templates, not quotes from the authors.
 - Four independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, the case timeline on `timeline.html`, and a 15-entry guide to institutions and people on `literacy.html`. The nine follow-up milestones remain an appendix to the literacy page.
-- 24 timeline events, linked evidence, a six-page downloadable PDF, and nine follow-up milestones.
+- A date-ordered timeline with 24 events and category labels, linked evidence, a preserved six-page PDF, and nine follow-up milestones.
+- A shared header featuring the family-sourced hospital photograph; the homepage leads with three concrete demands. Cards separate the issue, target, summary, author and actions; previews and bilingual templates expand on demand. Supporter summaries and the 15-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
 - On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. Foy and NC Asian American Coalition link to their X profiles and the original video/statement; no verified case-specific X post is claimed for them.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
@@ -28,7 +29,7 @@ Buildless HTML, CSS, and JavaScript, hosted with GitHub Pages. The page does not
 python3 -m http.server 4173
 ```
 
-Open `http://localhost:4173`. The sharing page shows all 37 unique posts by default, including cross-community voices. Seven optional demand filters use pills; cards may carry more than one category. Filtering hides cards without rebuilding them, preserving loaded previews and language choices. New links such as `#filter-media` select a filter; old `#government`, `#media`, and `#awareness` links still work. Legacy `#thanks`, `#timeline`, and `#milestones` links redirect to the corresponding page.
+Open `http://localhost:4173`. The sharing page shows all 37 unique posts by default, including cross-community voices. Seven optional demand filters use pills; cards may carry more than one category. The default order is an editorial recommendation combining clarity, specificity, direct sourcing and recorded reach; each demand filter has its own ranking. Readers can switch to descending recorded views. Filtering and sorting reuse existing card nodes, preserving open details and language choices; browsers supporting `moveBefore` also preserve live embed state while moving cards. The thanks page ranks groups and their entries, with a view-count sort within each group (sources without counts follow measured posts). New links such as `#filter-media` select a filter; old `#government`, `#media`, and `#awareness` links still work. Legacy `#thanks`, `#timeline`, and `#milestones` links redirect to the corresponding page.
 
 ## Edit content
 
@@ -39,6 +40,8 @@ Open `http://localhost:4173`. The sharing page shows all 37 unique posts by defa
 | `app.js` | Page rendering, bilingual copy controls, lazy X widgets and legacy redirects |
 | `styles.css` | Responsive desktop and mobile layout |
 | `assets/` | Source-attributed photographs and downloadable PDF |
+
+`recommended_post_ids` defines the default all-post order; each `post_categories[].post_ids` array is that category’s editorial order. `thanks.groups` and their `supporter_ids` are likewise ordered deliberately. These are editorial judgments, not calculated quality scores. For measured reach, the app reads exact `views_snapshot` values when present, otherwise the recorded `x_views_display` (including K/M abbreviations); equal counts retain recommendation order.
 
 Keep claim attribution, source URLs, and verification dates with updates. Do not label historical counts as current. Photographs and linked posts remain subject to their original owners' rights.
 
@@ -58,6 +61,7 @@ The integration is ready to record:
 | `nav_click` | Navigation between the four pages | `page_id`, `destination` |
 | `section_click` | Jumps to a responsible institution | `page_id`, `item_id` |
 | `filter_click` | Filters the sharing feed by demand | `page_id`, `filter_id`, `visible_count`, `total_count` |
+| `sort_change` | Changes between editorial recommendation and recorded views | `page_id`, `sort_mode`, `filter_id` |
 | `post_preview` | Opens a native X preview | `page_id`, `post_id` |
 | `post_click` | Opens an X post | `post_id`, `page_id`, `link_url` |
 | `profile_click` | Opens an author's profile | `post_id`, `page_id`, `link_url` |
@@ -81,4 +85,4 @@ A failed or blocked embed retains the author's identity, Chinese explanation, vi
 
 New screenshot references verified on 2026-12-05: Mario Nawfal's march video is in awareness; George / @BehizyTweets' response is in cross-community thanks. The underlying video journalist is separately linked.
 
-Screenshot additions verified directly on X at **2026-12-05 20:38 PT**: John M. Chell, Qian Chen, Michael Novakhov, Grace Chong, and Chris McCreight. George’s existing post has an updated snapshot. New posts lead the feed; the thanks page now has 11 supporters. Chell’s reported arrest-history and political claims remain attributed to him. A10124 is a proposal about youthful-offender eligibility, not a law requiring all minors to face adult trial.
+Screenshot additions verified directly on X at **2026-12-05 20:38 PT**: John M. Chell, Qian Chen, Michael Novakhov, Grace Chong, and Chris McCreight. George’s existing post has an updated snapshot. The thanks page now has 11 supporters. Chell’s reported arrest-history and political claims remain attributed to him. A10124 is a proposal about youthful-offender eligibility, not a law requiring all minors to face adult trial.
