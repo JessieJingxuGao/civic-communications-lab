@@ -4,11 +4,14 @@
     "title": "媒体与官员动态",
     "subtitle": "跟进谁在声援、谁在追问，以及承诺之后采取了什么行动。",
     "interval_hours": 3,
-    "schedule_active": true,
+    "schedule_active": false,
     "last_attempt_at": "2026-12-06T06:19:00Z",
     "last_checked_at": "2026-12-06T06:28:02Z",
     "status": "partial",
-    "check_note": "本轮复核公开账号时间线与已收录原帖，新增 4 条官员记录，刷新已收录帖可取得的浏览量；全站六页同步核查。部分来源的新帖检索仍待补查。"
+    "check_note": "本轮复核公开账号时间线与已收录原帖，新增 4 条官员记录，刷新已收录帖可取得的浏览量；全站六页同步核查。部分来源的新帖检索仍待补查。",
+    "archived": true,
+    "archived_at": "2026-12-06T06:41:34Z",
+    "archive_note": "独立动态页已移除；来源名单供现有五页继续检索，原记录作为研究存档。"
   },
   "sources": [
     {

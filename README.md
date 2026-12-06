@@ -11,10 +11,10 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 45 selected X posts across two separate feeds (32 demand-focused posts and 13 cross-community posts), with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
-- A new `monitor.html` page tracks media and elected-official statements, with publisher/type filters, view-count sorting by default, with publication-time sorting available, X previews and linked replies. A local Codex scheduled task checks all six tabs every three hours while the computer and app are running; `monitoring.json` records actual checks and partial failures. See `MONITORING.md`.
-- Six independent pages: one continuous post feed with optional demand pills on `index.html`, live-check records on `monitor.html`, a cross-community sharing feed on `thanks.html`, 23 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 10-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page.
+- A local Codex scheduled task checks all five tabs every three hours while the computer and app are running, until **2026-12-15 at 22:32 PT** (**2026-12-16 at 06:32 UTC**). New media and official statements go into the relevant existing page; `site-updates.json` records actual per-tab checks and partial failures. See `MONITORING.md`.
+- Five independent pages: one continuous post feed with optional demand pills on `index.html`, a cross-community sharing feed on `thanks.html`, 23 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 10-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page. The former statements-and-actions tab has been removed; `monitor.html` only redirects old links to the home page.
 - A date-ordered timeline with 29 events and category labels, preserved research sources and a six-page PDF archive, and seven government follow-up milestones.
-- All six pages use the same compact header with the family-sourced hospital photograph and GoFundMe link. The sharing introduction and three demands appear below the navigation, inside the first tab; the header does not repeat tab-entry buttons. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 10-entry responsibility guide use concise reader-facing copy.
+- All five pages use the same compact header with the family-sourced hospital photograph and GoFundMe link. The sharing introduction and three demands appear below the navigation, inside the first tab; the header does not repeat tab-entry buttons. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 10-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
 - On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. No verified case-specific X post is claimed for Foy and NC Asian American Coalition. Their summaries remain on the thanks page without outbound links; the FOX5 footage is on the media page.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
@@ -29,16 +29,18 @@ Buildless HTML, CSS, and JavaScript, hosted with GitHub Pages. The page does not
 python3 -m http.server 4173
 ```
 
-Open `http://localhost:4173`. The sharing page shows 32 unique demand-focused posts by default. Cross-community posts are excluded from every sharing filter and live exclusively on `thanks.html`. Six optional demand filters use pills; cards may carry more than one category. All post feeds and their filters default to descending recorded views. Readers can switch to editorial recommendation on sharing/community pages or newest first on monitoring. Missing counts sort last; equal counts retain the underlying stable order. Filtering and sorting reuse existing card nodes, preserving open details; browsers supporting `moveBefore` also preserve live embed state while moving cards. The cross-community page uses one continuous feed of 13 X posts, community pill filters and view-count/recommendation sorting. Two records without verified X posts remain in a collapsed additional-support section. Filters include Jewish, Indian, Black creator voices, Asian cross-community advocacy, rider/civil-rights organizations and public/elected supporters. The Black-voice category identifies the video speaker rather than the reposting account. New links such as `#filter-media` select a filter; old `#government`, `#media`, and `#awareness` links still work. Legacy `#thanks`, `#timeline`, and `#milestones` links redirect to the corresponding page.
+Open `http://localhost:4173`. The sharing page shows 32 unique demand-focused posts by default. Cross-community posts are excluded from every sharing filter and live exclusively on `thanks.html`. Six optional demand filters use pills; cards may carry more than one category. All post feeds and their filters default to descending recorded views. Readers can switch to editorial recommendation on sharing/community pages. Missing counts sort last; equal counts retain the underlying stable order. Filtering and sorting reuse existing card nodes, preserving open details; browsers supporting `moveBefore` also preserve live embed state while moving cards. The cross-community page uses one continuous feed of 13 X posts, community pill filters and view-count/recommendation sorting. Two records without verified X posts remain in a collapsed additional-support section. Filters include Jewish, Indian, Black creator voices, Asian cross-community advocacy, rider/civil-rights organizations and public/elected supporters. The Black-voice category identifies the video speaker rather than the reposting account. New links such as `#filter-media` select a filter; old `#government`, `#media`, and `#awareness` links still work. Legacy `#thanks`, `#timeline`, and `#milestones` links redirect to the corresponding page.
 
 ## Edit content
 
 | File | Purpose |
 | --- | --- |
-| `index.html`, `monitor.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html` | Six static page shells with shared visual design and navigation |
-| `monitoring.json` | Statements, source watchlist and actual check history |
-| `scripts/validate_monitor.py`, `scripts/validate_site.py` | Pre-publication validation for scheduled updates |
-| `site-updates.json` | All-tab watchlist, per-tab coverage and recent update history |
+| `index.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html` | Five static page shells with shared visual design and navigation |
+| `monitor.html` | Compatibility redirect to the home page; not a content page or navigation tab |
+| `monitoring.json` | Historical research archive of statements, sources and past checks; read for discovery and verification, not a separately maintained feed |
+| `scripts/validate_site.py` | Pre-publication validation for the five-page site and scheduled updates |
+| `scripts/validate_monitor.py` | Validation of the historical research archive when that archive is deliberately changed |
+| `site-updates.json` | All-site watchlist, five-tab coverage and recent update history |
 | `site-data.json` | Posts, sources, timeline, supporters, literacy guide and milestones |
 | `app.js` | Page rendering, post sorting, lazy X widgets and legacy redirects |
 | `styles.css` | Responsive desktop and mobile layout |
@@ -48,7 +50,7 @@ Open `http://localhost:4173`. The sharing page shows 32 unique demand-focused po
 
 Keep claim attribution, source URLs, and verification dates with updates. Do not label historical counts as current. Photographs and linked posts remain subject to their original owners' rights.
 
-When publishing content or UI changes, update the `v=` release token on the stylesheet and app script in all six HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface.
+When publishing UI changes, update the `v=` release token on the stylesheet and app script in all five content HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface. Routine data requests bypass cache.
 
 ## Analytics
 
@@ -61,7 +63,7 @@ The integration is ready to record:
 | Event | Meaning | Parameters |
 | --- | --- | --- |
 | `page_view` | One page load | Page title and clean site URL |
-| `nav_click` | Navigation between the six pages | `page_id`, `destination` |
+| `nav_click` | Navigation between the five pages | `page_id`, `destination` |
 | `section_click` | Jumps to a responsible institution | `page_id`, `item_id` |
 | `filter_click` | Filters the sharing feed by demand | `page_id`, `filter_id`, `visible_count`, `total_count` |
 | `sort_change` | Changes between editorial recommendation and recorded views | `page_id`, `sort_mode`, `filter_id` |
@@ -85,7 +87,7 @@ A failed or blocked embed retains the author's identity, Chinese explanation, vi
 
 New screenshot references verified on 2026-12-05: Mario Nawfal's march video is in awareness; George / @BehizyTweets' response is in cross-community thanks. The underlying video journalist is separately linked.
 
-Screenshot additions verified directly on X at **2026-12-05 20:38 PT**: John M. Chell, Qian Chen, Michael Novakhov, Grace Chong, and Chris McCreight. George’s existing post has an updated snapshot. The thanks page now has 11 supporters. Chell’s reported arrest-history and political claims remain attributed to him. A10124 is a proposal about youthful-offender eligibility, not a law requiring all minors to face adult trial.
+Screenshot additions verified directly on X at **2026-12-05 20:38 PT**: John M. Chell, Qian Chen, Michael Novakhov, Grace Chong, and Chris McCreight. George’s existing post received an updated snapshot in that revision, when the thanks page contained 11 supporters. Chell’s reported arrest-history and political claims remain attributed to him. A10124 is a proposal about youthful-offender eligibility, not a law requiring all minors to face adult trial.
 
 ## Link placement
 
@@ -95,12 +97,14 @@ The rights and public responsibility tab is limited to public institutions and e
 
 The sharing page keeps `#posts` at the filters and post feed, below its introduction. Demand-filter deep links skip the introduction and account for the sticky navigation once.
 
-Monitoring data is fetched separately with cache bypass; routine data refreshes do not require changing the global UI release token. The monitoring page keeps external links limited to X posts and GoFundMe. Original reporting links remain in the media tab. Mainstream media remains the last navigation item.
+The former statements-and-actions tab must not be restored. Its `monitoring.json` research archive remains available for source discovery, but the public interface does not load or display it. Routine updates do not need to append separate archive records. Original reporting links remain in the media tab, which stays last in navigation.
 
 Legacy `index.html#filter-thanks` links redirect to the separate community feed. Its `#community-…` links select the matching community pill. Posts are retained in the shared data for reuse, but the sharing page always excludes IDs belonging to community supporters.
 
 ## All-tab upkeep
 
-The existing `jacky-liang` automation now maintains all six tabs. Every run searches beyond the existing watchlist, preserves historical posts, deduplicates new material and records actual per-tab coverage in `site-updates.json`. The first all-tab pass added four demand posts, four community posts, four official records, five media articles and five timeline events; refreshed the 61 previously stored unique X posts; and added two public oversight offices plus verified bill statuses. Newly collected records are not necessarily newly published. Incomplete source checks remain explicit.
+The existing `jacky-liang` automation maintains all five tabs every three hours, ending **2026-12-15 at 22:32 PT**. Do not extend the schedule or restore the deleted statements-and-actions tab. Every run searches beyond the existing watchlist, preserves historical posts, deduplicates new material and records actual coverage of the five tabs in `site-updates.json`. Route official and media material by purpose: demand-focused X posts to sharing, cross-community solidarity to thanks, dated actions and developments to the timeline, public responsibilities and verifiable commitments to literacy, and original reporting or commentary to media.
 
-All page data requests bypass cache. Timeline events require ISO `sort_date` values, so new months and years sort correctly. Before publication run both validation scripts and `git diff --check`; do not reset verification dates without checking the corresponding source.
+The first all-tab pass, before the standalone statements tab was removed, added four demand posts, four community posts, four official records, five media articles and five timeline events; refreshed the 61 previously stored unique X posts; and added two public oversight offices plus verified bill statuses. Historical statement records remain in `monitoring.json`. Newly collected records are not necessarily newly published. Incomplete source checks remain explicit.
+
+All page data requests bypass cache. Timeline events require ISO `sort_date` values, so new months and years sort correctly. Before publication run `scripts/validate_site.py` and `git diff --check`; validate the historical archive separately only if deliberately changing it. Do not reset verification dates without checking the corresponding source.

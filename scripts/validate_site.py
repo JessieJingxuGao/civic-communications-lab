@@ -78,11 +78,13 @@ require(len({a['url'] for a in articles}) == len(articles), 'Duplicate media art
 require(data['meta']['timeline_event_count'] == len(events), 'Wrong timeline count')
 require(data['meta']['milestone_count'] == len(data['milestones']), 'Wrong milestone count')
 pages = {item['id'] for item in data['navigation']}
-require(pages == {'share', 'monitor', 'thanks', 'timeline', 'literacy', 'media'}, 'Wrong tab set')
+require(pages == {'share', 'thanks', 'timeline', 'literacy', 'media'}, 'Wrong tab set')
 require(data['navigation'][-1]['id'] == 'media', 'Media must be last tab')
+require(data['meta']['layout']['page_count'] == len(pages), 'Wrong page count')
 versions = set()
 for page in data['navigation']:
     text = (ROOT / page['href']).read_text()
+    require('href="monitor.html"' not in text, 'Retired tab linked from ' + page['href'])
     versions.update(re.findall(r'(?:app\.js|styles\.css)\?v=([^"\s]+)', text))
 require(len(versions) == 1, 'Page release tokens disagree')
 require(set(updates['tab_checks']) == pages, 'Missing tab check record')
@@ -93,10 +95,10 @@ for tab, check in updates['tab_checks'].items():
     require(bool(check['checked_urls']), 'Missing evidence scope: ' + tab)
 require(len(updates['runs']) <= 20, 'Too many run logs')
 for run in updates['runs']:
-    require(set(run['tabs']) == pages, 'Run lacks one or more tabs')
+    require(set(run['tabs']) == set(run.get('scope_tabs', pages)), 'Run lacks a tab from its recorded scope')
     timestamp(run['completed_at'], 'run')
 
 if errors:
     raise SystemExit('\n'.join(errors))
-print('Site data valid: %d sharing posts, %d community posts, %d timeline events, 6 tab checks.' %
+print('Site data valid: %d sharing posts, %d community posts, %d timeline events, 5 tab checks.' %
       (len(sharing), len(community), len(events)))

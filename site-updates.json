@@ -2,7 +2,7 @@
   "schema_version": 1,
   "automation_id": "jacky-liang",
   "interval_hours": 3,
-  "scope": "all_six_tabs",
+  "scope": "all_five_tabs",
   "watchlist": {
     "query_terms": [
       "Jacky Liang",
@@ -61,7 +61,7 @@
       "sarithaforny",
       "sydneyaltfield"
     ],
-    "official_and_media_accounts_file": "monitoring.json",
+    "official_and_media_accounts_file": "monitoring.json:sources (research archive; no separate public feed)",
     "article_sources_file": "site-data.json:media_coverage",
     "official_policy_urls": [
       "https://www.nysenate.gov/legislation/bills/2025/A8042",
@@ -141,78 +141,6 @@
         "https://www.teapaw.org/quxiaoyin"
       ],
       "note": "检查所列账号公开时间线首屏，补入4条诉求帖，并刷新原有28条浏览量；未覆盖全部作者或回复。"
-    },
-    "monitor": {
-      "status": "partial",
-      "checked_at": "2026-12-06T06:28:02Z",
-      "added_ids": [
-        "2129065937961709777",
-        "2127873604507287977",
-        "2129264112425386087",
-        "2129335712495370519"
-      ],
-      "updated_ids": [
-        "2129440139050934328",
-        "2129433239815131255",
-        "2129413963678900316",
-        "2129404794133491809",
-        "2129383336044814666",
-        "2129366447058993217",
-        "2129363976093835551",
-        "2129361078824095909",
-        "2129347838047924438",
-        "2129340948458926555",
-        "2129332359329649136",
-        "2129326704438980941",
-        "2129326158348996961",
-        "2129313577160806751",
-        "2129293871779578302",
-        "2129277954030973087",
-        "2129233915202490390",
-        "2129222738979991568",
-        "2129218660300730525",
-        "2129206721054662787",
-        "2129078068656456059",
-        "2129061719028781308",
-        "2129048305552228838",
-        "2129048169946235225",
-        "2129034197155168268",
-        "2129014631012114730",
-        "2129003446439211404",
-        "2129002267952972166",
-        "2128972122584154353",
-        "2128968168060170547",
-        "2128904153137094901"
-      ],
-      "checked_urls": [
-        "https://www.teapaw.org/BillAckman",
-        "https://www.teapaw.org/BrooklynDA",
-        "https://www.teapaw.org/CMSusanZhuang",
-        "https://www.teapaw.org/GovKathyHochul",
-        "https://www.teapaw.org/JeniferRajkumar",
-        "https://www.teapaw.org/JohnMChell",
-        "https://www.teapaw.org/LiuNewYork",
-        "https://www.teapaw.org/MTA",
-        "https://www.teapaw.org/MarkLevineNYC",
-        "https://www.teapaw.org/MichaelforNY",
-        "https://www.teapaw.org/MrAndyNgo",
-        "https://www.teapaw.org/NYCComptroller",
-        "https://www.teapaw.org/NYCMayor",
-        "https://www.teapaw.org/NYPDnews",
-        "https://www.teapaw.org/RepGraceMeng",
-        "https://www.teapaw.org/RepJeffries",
-        "https://www.teapaw.org/RepTimmons",
-        "https://www.teapaw.org/RitchieTorres",
-        "https://www.teapaw.org/SamAntar",
-        "https://www.teapaw.org/SenDuckworth",
-        "https://www.teapaw.org/SenSchumer",
-        "https://www.teapaw.org/SpeakerMenin",
-        "https://www.teapaw.org/Valley101_Qian",
-        "https://www.teapaw.org/VickieforNYC",
-        "https://www.teapaw.org/nycpa",
-        "https://www.teapaw.org/quxiaoyin"
-      ],
-      "note": "逐来源状态见 monitoring.json；补入4条官员原帖，市长中文声明与英文帖关联，不重复计算探望事件。"
     },
     "thanks": {
       "status": "partial",
@@ -1039,7 +967,93 @@
           "updated_count": 4
         }
       },
-      "note": "全站首轮补查；新收录不等于刚发布。历史内容保留，未核实范围如实记录。"
+      "note": "全站首轮补查；新收录不等于刚发布。历史内容保留，未核实范围如实记录。",
+      "scope_tabs": [
+        "share",
+        "monitor",
+        "thanks",
+        "timeline",
+        "literacy",
+        "media"
+      ]
     }
-  ]
+  ],
+  "retired_tabs": {
+    "monitor": {
+      "retired_at": "2026-12-06T06:41:34Z",
+      "reason": "用户移除独立动态页；相关信息归入剩余五页。",
+      "last_check": {
+        "status": "partial",
+        "checked_at": "2026-12-06T06:28:02Z",
+        "added_ids": [
+          "2129065937961709777",
+          "2127873604507287977",
+          "2129264112425386087",
+          "2129335712495370519"
+        ],
+        "updated_ids": [
+          "2129440139050934328",
+          "2129433239815131255",
+          "2129413963678900316",
+          "2129404794133491809",
+          "2129383336044814666",
+          "2129366447058993217",
+          "2129363976093835551",
+          "2129361078824095909",
+          "2129347838047924438",
+          "2129340948458926555",
+          "2129332359329649136",
+          "2129326704438980941",
+          "2129326158348996961",
+          "2129313577160806751",
+          "2129293871779578302",
+          "2129277954030973087",
+          "2129233915202490390",
+          "2129222738979991568",
+          "2129218660300730525",
+          "2129206721054662787",
+          "2129078068656456059",
+          "2129061719028781308",
+          "2129048305552228838",
+          "2129048169946235225",
+          "2129034197155168268",
+          "2129014631012114730",
+          "2129003446439211404",
+          "2129002267952972166",
+          "2128972122584154353",
+          "2128968168060170547",
+          "2128904153137094901"
+        ],
+        "checked_urls": [
+          "https://www.teapaw.org/BillAckman",
+          "https://www.teapaw.org/BrooklynDA",
+          "https://www.teapaw.org/CMSusanZhuang",
+          "https://www.teapaw.org/GovKathyHochul",
+          "https://www.teapaw.org/JeniferRajkumar",
+          "https://www.teapaw.org/JohnMChell",
+          "https://www.teapaw.org/LiuNewYork",
+          "https://www.teapaw.org/MTA",
+          "https://www.teapaw.org/MarkLevineNYC",
+          "https://www.teapaw.org/MichaelforNY",
+          "https://www.teapaw.org/MrAndyNgo",
+          "https://www.teapaw.org/NYCComptroller",
+          "https://www.teapaw.org/NYCMayor",
+          "https://www.teapaw.org/NYPDnews",
+          "https://www.teapaw.org/RepGraceMeng",
+          "https://www.teapaw.org/RepJeffries",
+          "https://www.teapaw.org/RepTimmons",
+          "https://www.teapaw.org/RitchieTorres",
+          "https://www.teapaw.org/SamAntar",
+          "https://www.teapaw.org/SenDuckworth",
+          "https://www.teapaw.org/SenSchumer",
+          "https://www.teapaw.org/SpeakerMenin",
+          "https://www.teapaw.org/Valley101_Qian",
+          "https://www.teapaw.org/VickieforNYC",
+          "https://www.teapaw.org/nycpa",
+          "https://www.teapaw.org/quxiaoyin"
+        ],
+        "note": "逐来源状态见 monitoring.json；补入4条官员原帖，市长中文声明与英文帖关联，不重复计算探望事件。"
+      }
+    }
+  }
 }

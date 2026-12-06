@@ -15,7 +15,7 @@
       "single_page": false,
       "shared_header": true,
       "navigation_mode": "pages",
-      "page_count": 6
+      "page_count": 5
     },
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-05 22:26 PT",
@@ -30,11 +30,6 @@
       "id": "share",
       "label": "请转发支持",
       "href": "index.html"
-    },
-    {
-      "id": "monitor",
-      "label": "表态与行动",
-      "href": "monitor.html"
     },
     {
       "id": "thanks",
