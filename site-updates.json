@@ -3513,7 +3513,7 @@
         "checked_at": "2026-12-06T15:32:58Z",
         "bytes": 86294,
         "status": "checked",
-        "coverage": "直接原检方声明已读：已起诉谋杀未遂、将寻求谋杀指控、12/14庭期。未据此确认升级已经发生。新官方公告的覆盖范围见 official_sources 记录。",
+        "coverage": "直接原检方声明已读：已起诉谋杀未遂、将寻求谋杀指控、12/14庭期。未据此确认升级已经发生。新官方公告的覆盖范围见官员账号及司法状态核查记录。",
         "method": "direct public HTML; visible text and embedded article data inspected",
         "sha256": "45c4cefed2d39a034ca29470c89d28672677cd0505d6968390591ce5ab3e1af0"
       },
@@ -16552,7 +16552,7 @@
             "checked_at": "2026-12-06T15:32:58Z",
             "bytes": 86294,
             "status": "checked",
-            "coverage": "直接原检方声明已读：已起诉谋杀未遂、将寻求谋杀指控、12/14庭期。未据此确认升级已经发生。新官方公告的覆盖范围见 official_sources 记录。",
+            "coverage": "直接原检方声明已读：已起诉谋杀未遂、将寻求谋杀指控、12/14庭期。未据此确认升级已经发生。新官方公告的覆盖范围见官员账号及司法状态核查记录。",
             "method": "direct public HTML; visible text and embedded article data inspected",
             "sha256": "45c4cefed2d39a034ca29470c89d28672677cd0505d6968390591ce5ab3e1af0"
           },
