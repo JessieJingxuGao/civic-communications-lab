@@ -11,7 +11,7 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 37 selected X posts, with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
-- Five independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 15-entry guide to institutions and people on `literacy.html`. The nine follow-up milestones remain an appendix to the literacy page.
+- Five independent pages: one continuous post feed with optional demand pills on `index.html`, cross-community thanks on `thanks.html`, 18 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 15-entry guide to rights, public funds and institutional responsibilities (你的权利，谁的责任) on `literacy.html`. The nine follow-up milestones remain an appendix to the literacy page.
 - A date-ordered timeline with 24 events and category labels, preserved research sources and a six-page PDF archive, and nine follow-up milestones.
 - A shared header featuring the family-sourced hospital photograph; the homepage leads with three concrete demands. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 15-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
