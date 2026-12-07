@@ -7,7 +7,7 @@
     "language": "zh-Hans",
     "as_of_date": "2026-12-07",
     "metrics_checked": "2026-12-07 10:44 PT 起，各帖标注实际观察时间",
-    "metrics_note": "X 浏览量为核查时显示约数，不是实时数字。",
+    "metrics_note": "浏览量截至各帖所标时间，非实时数字。",
     "post_count": 106,
     "timeline_event_count": 46,
     "milestone_count": 7,
@@ -2740,7 +2740,7 @@
       "title": "GoFundMe 官方转发家属筹款：支持孩子、母亲与家人",
       "detail": "GoFundMe 通过官方账号介绍梁的家庭角色，并推广由表亲 Jiming Wu 发起的家属筹款。帖子明确将支持对象指向儿子、母亲及其他亲人，鼓励通过转发或捐款帮助家属。 12/7，平台新帖继续呼吁分享和支持，称当时已获逾7.5万名支持者、筹得近500万美元。 当天下午，平台再宣布已超过8万名支持者、筹款突破500万美元。",
       "target": "家属的持续生活与照护支持",
-      "ask": "转发已核实的家属筹款，让声援成为持续的实际帮助。",
+      "ask": "转发家属筹款，让声援成为持续的实际帮助。",
       "category_id": "family",
       "category_ids": [
         "family"
@@ -2750,7 +2750,7 @@
       "evidence_note": "Official GoFundMe homepage footer links twitter.com/gofundme. Tweet go.fund/4BcB7pJ was followed and resolves to the same previously verified Jiming Wu family fundraiser. Do not use tweet attack-date wording to resolve known source date discrepancy. Donation amount handed to media agent for timeline; not duplicated here.",
       "additional_sources": [
         {
-          "label": "平台最新：超过8万人支持、突破500万美元",
+          "label": "12/7 GoFundMe：逾8万人支持、突破500万美元",
           "url": "https://x.com/gofundme/status/2130008197100442015",
           "published_at": "2026-12-07T18:35:02Z",
           "views_snapshot": 371,
@@ -3444,9 +3444,9 @@
           },
           {
             "id": "justice-03",
-            "heading": "12/5 · 法医确认死因，继续追踪指控升级",
+            "heading": "12/5 · 法医确认死因为头部钝器伤并发症",
             "date_label": "12/5",
-            "title": "法医确认死因，继续追踪指控升级",
+            "title": "法医确认死因为头部钝器伤并发症",
             "detail": "法医认定他杀，死因为头部钝器伤并发症；检方仍拟寻求谋杀起诉。仇恨动机证据继续审查。",
             "source_key": "rally",
             "source_url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
@@ -3654,7 +3654,7 @@
             "date_label": "12/4",
             "sort_date": "2026-12-04",
             "title": "MTA 主席公开回应袭击",
-            "detail": "MTA 主席 Janno Lieber 谴责袭击；后续仍需追踪机构提出哪些可落实的安全措施。",
+            "detail": "MTA 主席 Janno Lieber 公开谴责袭击。",
             "source_url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
             "evidence_urls": [
               "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
@@ -3668,7 +3668,7 @@
             "date_label": "12/1",
             "sort_date": "2026-12-01",
             "title": "庄文怡与 Jeffries 协调家属签证",
-            "detail": "庄文怡称其办公室已与 Jeffries 合作协调家属签证，持续联络家属并转介社区援助；该帖记录办理行动。",
+            "detail": "庄文怡称其办公室已与 Jeffries 合作协调家属签证，持续联络家属并转介社区援助。",
             "source_url": "https://x.com/CMSusanZhuang/status/2127873604507287977"
           },
           {
@@ -3730,7 +3730,7 @@
             "date_label": "12/7 · 北京记者会",
             "sort_date": "2026-12-07",
             "title": "毛宁称驻纽约总领馆已向美方提出交涉",
-            "detail": "外交部12/7记者会实录显示，毛宁表示驻纽约总领馆已向美方提出交涉；她要求依法处理案件、采取措施防止歧视性暴力，并表示愿依法为家属提供必要协助。",
+            "detail": "外交部12月7日记者会上，毛宁表示驻纽约总领馆已向美方提出交涉；她要求依法处理案件、采取措施防止歧视性暴力，并表示愿依法为家属提供必要协助。",
             "source_url": "https://x.com/SpoxCHN_MaoNing/status/2129907453177594242",
             "published_at": "2026-12-07T07:26:00Z",
             "evidence_urls": [
@@ -3998,7 +3998,7 @@
             "sort_date": "2026-12-06",
             "heading": "12/6 04:31 ET · 家属募款超过 335 万美元",
             "title": "家属募款超过 335 万美元",
-            "detail": "GoFundMe 原页当时显示已筹得 $3,353,855，约 5.57 万笔捐款；善款用于家属生活、照护、医疗自付费用及赴美安排。",
+            "detail": "截至2026年12月6日04:31（纽约时间），家属筹款已达 $3,353,855，约5.57万笔捐款；善款用于家属生活、照护、医疗自付费用及赴美安排。",
             "source_url": "https://gofund.me/af64698d4",
             "evidence_urls": [
               "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
@@ -4016,7 +4016,7 @@
             "sort_date": "2026-12-06",
             "heading": "12/6 19:44 ET · 募款已超400万美元",
             "title": "募款已超400万美元",
-            "detail": "GoFundMe 原页此时显示已筹得 $4,212,467，约6.9万笔捐款，支持家属生活、照护及赴美安排。",
+            "detail": "截至2026年12月6日19:44（纽约时间），家属筹款已达 $4,212,467，累计68,978笔捐款，支持家属生活、照护及赴美安排。",
             "source_url": "https://gofund.me/af64698d4",
             "evidence_urls": [
               "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
@@ -4036,7 +4036,7 @@
             "sort_date": "2026-12-07",
             "heading": "12/7 · 募款突破500万美元，逾8万人支持",
             "title": "募款突破500万美元，逾8万人支持",
-            "detail": "GoFundMe 官方宣布，超过8万名支持者为梁杰才家属筹得逾500万美元；本轮原页显示约522万美元，用于家属生活、照护和赴美安排。",
+            "detail": "GoFundMe 宣布家属筹款突破500万美元、逾8万人支持。截至2026年12月7日13:47（纽约时间），筹款已达 $5,218,925，累计82,360笔捐款，用于家属生活、照护及赴美安排。",
             "source_url": "https://x.com/gofundme/status/2130008197100442015",
             "additional_sources": [
               {
@@ -4066,7 +4066,7 @@
       "title": "司法问责",
       "owner": "DA / 市法律局",
       "ask": "分别跟进三案指控、法院与庭期；说明仇恨动机调查的证据及理由。",
-      "proof": "跟进ABC7报道的17岁谋杀指控升级及12/14庭审；核实13岁案的指控调整与两名较小涉案者听证结果。",
+      "proof": "公布17岁被告指控升级与12月14日庭审进展，以及13岁涉案者的指控调整、两名较年轻涉案者的听证结果。",
       "source_key": "da",
       "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
     },
@@ -4093,7 +4093,7 @@
       "title": "联邦支持",
       "owner": "国会议员 / 民权部门",
       "ask": "跟进总统同意签证请求后的实际签发、家属抵美与受害者支持；有相关证据时请求联邦民权审查。",
-      "proof": "核验签证实际签发、家属抵达与持续援助；跟进Malliotakis 12/7联邦审查信是否获回复或启动审查。",
+      "proof": "公布签证签发、家属抵达与持续援助进展；联邦部门回应 Malliotakis 12月7日的审查请求。",
       "source_key": "ap",
       "source_url": "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81",
       "additional_sources": [
@@ -4285,7 +4285,7 @@
         "source_url": "https://www.52hrtt.com/klln/n/w/info/fifm2026120605051831499776",
         "profile_url": "https://x.com/NCAACoalition",
         "profile_label": "组织 X 主页",
-        "source_note": "署名声明 · 未核实相关 X 原帖",
+        "source_note": "署名声明",
         "identity_url": "https://www.ncaacoalition.org/",
         "x_links_checked": "2026-12-05 20:08 PT"
       },
@@ -4324,7 +4324,7 @@
         "source_url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s",
         "profile_url": "https://x.com/KirstenJohnFoy",
         "profile_label": "本人 X 主页",
-        "source_note": "现场发言 · 未核实相关 X 原帖",
+        "source_note": "现场发言",
         "identity_url": "https://thearcofjustice.com/about-us/",
         "x_links_checked": "2026-12-05 20:08 PT"
       },
@@ -5133,7 +5133,7 @@
       "title": "要求媒体说清事实",
       "subtitle": "按问题选帖：编辑标准、社媒措辞、报道时机，以及可以核对的事实错误。",
       "procedure_correction": {
-        "detail": "CNN 12/7 新稿已区分三案程序：17岁被告在州最高法院少年庭，另两案涉及家庭法院。12/4旧稿及12/5授权稿仍把三案一并写成家庭法院；旧稿的姓名更正说明已保留。",
+        "detail": "截至2026年12月7日13:51（纽约时间），CNN 当日新稿已区分三案程序：17岁被告在州最高法院少年庭，另两案涉及家庭法院；12月4日旧稿及12月5日授权稿仍将三案一并写成家庭法院。旧稿另附受害者姓名的更正说明。",
         "ask": "具体要求：同步修订旧稿与授权转载，注明更正时间及依据。",
         "sources": [
           {
@@ -5797,7 +5797,7 @@
             "date_label": "12/5 更新",
             "kind": "新闻报道",
             "title": "抢救九天后去世，家属决定捐献器官",
-            "summary": "最新稿补充法医死因和游行消息，并保留家属捐献器官的决定及 MTA 主席回应。",
+            "summary": "报道法医认定的死因、家属捐献器官的决定、游行消息及 MTA 主席的回应。",
             "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
             "updated_at": "2026-12-06T01:53:00Z",
             "checked_at": "2026-12-06T06:26:32Z"
@@ -5911,7 +5911,7 @@
             "sort_date": "2026-12-07",
             "kind": "通讯社报道",
             "title": "中国要求依法追责，披露领馆已向美方交涉",
-            "summary": "报道外交部要求严惩袭击者、预防歧视性暴力，并表示领馆将协助家属；是既有外交回应的国际报道。",
+            "summary": "报道外交部要求严惩袭击者、预防歧视性暴力，并表示领馆将协助家属。",
             "url": "https://apnews.com/article/938481103c649846969bd1b281ade301",
             "byline": "The Associated Press",
             "published_at": "2026-12-07T11:07:18Z",
@@ -6038,7 +6038,7 @@
             "sort_date": "2026-12-05",
             "kind": "家属采访",
             "title": "亲属来美与葬礼安排仍待确定",
-            "summary": "表亲接受采访：赴美申请尚未确定获批，葬礼日期未定；家属将由律师跟进案件，并寻求专业意见安排善款。",
+            "summary": "12月5日晚采访中，表亲称赴美申请与葬礼日期尚未确定；家属将由律师跟进案件，并寻求专业意见安排善款。",
             "url": "https://www.worldjournal.com/wj/story/121382/9922791",
             "published_at": "2026-12-06T00:47:23Z",
             "updated_at": "2026-12-06T02:23:00Z",
@@ -6135,7 +6135,7 @@
             "date_label": "12/4",
             "kind": "新闻报道",
             "title": "超过 1.5 万人捐款支持家属",
-            "summary": "报道梁杰才死讯及家属筹款进展：当时募款超过 97.5 万美元。",
+            "summary": "报道梁杰才死讯与家属筹款：截至12月4日报道时，募款超过97.5万美元。",
             "url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/"
           },
           {
@@ -6144,7 +6144,7 @@
             "date_label": "",
             "kind": "现场发言",
             "title": "Mark Treyger：亚裔与犹太社区相互保护",
-            "summary": "现场感谢华裔过去对犹太社区的支持，并公开声援亚裔社区。链接直接定位发言片段。",
+            "summary": "现场感谢华裔过去对犹太社区的支持，并公开声援亚裔社区。",
             "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s"
           },
           {
