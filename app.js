@@ -14,7 +14,7 @@
     {id:'family',label:'家属支持'},
     {id:'awareness',label:'扩大声量'}
   ];
-  let setShareFilter,setCommunityFilter;
+  let setShareFilter,setCommunityFilter,setPetitionFilter;
   function followHash({scroll=false}={}) {
     const hash=location.hash.slice(1);
     const route=page==='share'&&legacyRoutes[hash];
@@ -27,6 +27,11 @@
     if(page==='thanks'&&id.startsWith('community-')) {
       setCommunityFilter?.(['community-posts','community-asian'].includes(id)?'all':id.slice(10));
       if(scroll)document.getElementById('community-posts')?.scrollIntoView({behavior:'instant'});
+      return false;
+    }
+    if(page==='petitions'&&id.startsWith('petition-')) {
+      setPetitionFilter?.(id.slice(9));
+      if(scroll)document.getElementById('petitions')?.scrollIntoView({behavior:'instant'});
       return false;
     }
     if(page==='share') {
@@ -44,12 +49,15 @@
   if(followHash())return;
   window.addEventListener('hashchange',()=>followHash());
   const sharePosts = new Map();
+  const petitionSources = new Set();
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const allowedSource = url => {
     try {
       const link=new URL(url);
+      if(page==='petitions'&&link.href==='mailto:DAAction@brooklynda.org')return true;
       if(link.protocol!=='https:')return false;
       if(page==='media')return true;
+      if(page==='petitions'&&petitionSources.has(link.href))return true;
       return ['gofundme.com','www.gofundme.com','gofund.me'].includes(link.hostname)||
         (['x.com','www.x.com','twitter.com','www.twitter.com'].includes(link.hostname)&&/^\/[^/]+\/status\/\d+(?:\/|$)/.test(link.pathname));
     } catch {return false;}
@@ -139,6 +147,8 @@
     if(copyButton){copyThanks(copyButton);return;}
     const filterButton=event.target.closest('[data-post-filter]');
     if(filterButton){setShareFilter?.(filterButton.dataset.postFilter,{updateHash:true,trackEvent:true});return;}
+    const petitionFilter=event.target.closest('[data-petition-filter]');
+    if(petitionFilter){setPetitionFilter?.(petitionFilter.dataset.petitionFilter,{updateHash:true,trackEvent:true});return;}
     const retry=event.target.closest('[data-retry-preview]');
     if(retry){showPreview(retry.closest('.post-preview'));return;}
     const link=event.target.closest('a[data-track]');
@@ -146,6 +156,9 @@
   });
 
   function render(data) {
+    if(page==='petitions') {
+      [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
+    }
     data.posts.forEach(p=>sharePosts.set(p.id,p));
     const supporters=new Map(data.thanks.supporters.map(s=>[s.id,s]));
     const communityPostIds=new Set(data.thanks.supporters.map(s=>s.post_id).filter(Boolean));
@@ -230,6 +243,33 @@
       return intro(data.timeline.title,data.timeline.context)+`<div class="case-dates"><p><strong>11/25</strong><span>下班途中遇袭</span></p><p><strong>12/4</strong><span>抢救九天后去世</span></p><p><strong>12/5</strong><span>跨桥声援游行</span></p></div><div class="timeline-list">${history}</div><details class="context-details evidence-details"><summary>相关影像</summary><div class="evidence-strip"><figure><img loading="lazy" src="assets/jacky.jpg" width="640" height="360" alt="梁杰才生前照"><figcaption>生前照：Jimmy Wu / ABC</figcaption></figure><figure><img loading="lazy" src="assets/incident.jpg" width="640" height="640" alt="地铁站袭击画面"><figcaption>地铁站袭击画面</figcaption></figure></div></details><aside class="next-page"><h3>从公共承诺到你的权利</h3><a href="literacy.html" class="button button-green">了解你的权利，追问具体责任</a></aside>`;
     }
 
+    function petitionsPage() {
+      const p=data.petitions;
+      const labels=new Map(p.categories.map(c=>[c.id,c.label]));
+      const petitions=[...p.items].sort((a,b)=>(Number.isFinite(b.signature_count)?b.signature_count:-1)-(Number.isFinite(a.signature_count)?a.signature_count:-1));
+      const filters=[{id:'all',label:'全部联署'},...p.categories].map(c=>`<button type="button" class="post-filter" data-petition-filter="${esc(c.id)}" aria-pressed="${c.id==='all'}" aria-controls="petition-list">${esc(c.label)}</button>`).join('');
+      const dateLabel=value=>{
+        const match=String(value||'').match(/^(\d{4})-(\d{2})-(\d{2})/);
+        return match?`${match[1]}年${Number(match[2])}月${Number(match[3])}日`:'';
+      };
+      const petitionCard=item=>{
+        const hasCount=Number.isFinite(item.signature_count);
+        const published=dateLabel(item.published_date);
+        const time=hasCount&&item.signatures_checked_at?`<time datetime="${esc(item.signatures_checked_at)}">截至 ${esc(item.signature_as_of||dateLabel(item.signatures_checked_at))}</time>`:'';
+        const cta=item.status==='open'?'查看并签署 ↗':'查看请愿 ↗';
+        return `<article class="petition-card" id="${esc(item.id)}" data-petition-id="${esc(item.id)}" data-categories="${esc(item.category_ids.join(' '))}">
+          <div class="post-categories" aria-label="联署诉求">${item.category_ids.map(id=>`<span class="post-category">${esc(labels.get(id)||id)}</span>`).join('')}</div>
+          <h3>${esc(item.title)}</h3><p class="petition-summary">${esc(item.summary)}</p>
+          <dl class="petition-parties"><div><dt>发起者</dt><dd>${esc(item.organizer)}</dd></div><div><dt>诉求对象</dt><dd>${esc(item.recipient)}</dd></div></dl>
+          ${item.progress?`<div class="petition-progress"><p>${esc(item.progress.text)}</p>${sourceLink(item.progress.url,'查看发起人更新 ↗',item.id)}</div>`:''}
+          <div class="petition-support"><p>${hasCount?`<strong>${item.signature_count.toLocaleString('zh-CN')}</strong> 人签名`:'签名数见请愿页'}</p>${time}</div>
+          <div class="petition-footer"><p class="petition-status">${esc(item.platform)} · ${esc(item.status_label)}${published?`<span>发起于 ${published}</span>`:''}</p>${allowedSource(item.url)?`<a class="button button-green" href="${esc(item.url)}" target="_blank" rel="noopener" data-track="source_click" data-item-id="${esc(item.id)}">${cta}</a>`:''}</div>
+        </article>`;
+      };
+      const contacts=p.contacts?.length?`<section class="petition-contacts" aria-labelledby="petition-contact-title"><div class="section-intro"><h3 id="petition-contact-title">${esc(p.contact_title)}</h3>${p.contact_subtitle?`<p>${esc(p.contact_subtitle)}</p>`:''}</div><div class="contact-grid">${p.contacts.map(c=>`<article class="contact-card"><h4>${esc(c.name)}</h4><p>${esc(c.detail)}</p><div class="source-row">${sourceLink(c.url,c.label,c.id)}</div></article>`).join('')}</div></section>`:'';
+      return intro(p.title,p.subtitle)+`<section id="petitions"><div class="post-filters" role="group" aria-label="按诉求筛选联署">${filters}</div><div class="post-tools"><p class="post-count" id="petition-count" role="status" aria-live="polite" aria-atomic="true"></p></div><div class="card-grid petition-grid" id="petition-list" aria-describedby="petition-count">${petitions.map(petitionCard).join('')}</div></section>`+contacts;
+    }
+
     function literacyPage() {
       const l=data.literacy,m=data.milestones_context;
       const routes=[['案件与指控进展','检方 · 市法律局 · 法院','brooklyn-da'],['巡防、监控、及时通知','NYPD · MTA · 市府','nypd'],['改变少年司法制度','州议会 · 州长','state-legislature'],['家属赴美与联邦协助','国会议员办公室','federal-lawmakers']];
@@ -240,7 +280,7 @@
       const correction=`<details class="context-details media-context"><summary>CNN 程序表述：一项可核对的更正要求</summary><div><p>${esc(c.detail)}</p><p>${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p></div></details>`;
       return intro(coverage.title,coverage.subtitle)+coverage.groups.map(g=>`<section class="coverage-group"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="card-grid">${g.articles.map(a=>`<article class="coverage-card" id="${esc(a.id)}"><div class="coverage-meta"><strong>${esc(a.outlet)}</strong><span>${esc(a.kind)}${a.date_label?' · '+esc(a.date_label):''}</span></div><h4>${esc(a.title)}</h4><p>${esc(a.summary)}</p><div class="source-row">${sourceLink(a.url,a.kind==='评论'?'阅读评论':a.kind==='现场发言'?'观看现场录像':a.kind==='X 报道帖'?'查看报道原帖':'阅读报道',a.id)}</div></article>`).join('')}</div></section>`).join('')+correction+`<aside class="next-page"><h3>对媒体的具体追问</h3><p>围绕措辞、事实更正与编辑标准，选择值得转发的 X 帖子。</p><a class="button button-green" href="index.html#filter-media">查看媒体问责帖子</a></aside>`;
     }
-    const renderPage={share:sharePage,thanks:thanksPage,media:mediaPage,timeline:timelinePage,literacy:literacyPage};
+    const renderPage={share:sharePage,thanks:thanksPage,petitions:petitionsPage,media:mediaPage,timeline:timelinePage,literacy:literacyPage};
     document.getElementById('page-content').innerHTML=(renderPage[page]||sharePage)();
     if(page==='share') {
       const cards=[...document.querySelectorAll('#post-list > .post-card')];
@@ -290,6 +330,20 @@
       };
       document.querySelectorAll('[data-community-filter]').forEach(button=>button.addEventListener('click',()=>setCommunityFilter(button.dataset.communityFilter,{updateHash:true,trackEvent:true})));
       setCommunityFilter('all');
+    }
+    if(page==='petitions') {
+      const cards=[...document.querySelectorAll('[data-petition-id]')];
+      setPetitionFilter=(filter,{updateHash=false,trackEvent=false}={})=>{
+        const category=data.petitions.categories.find(c=>c.id===filter);
+        if(filter!=='all'&&!category)return;
+        let visible=0;
+        cards.forEach(card=>{card.hidden=filter!=='all'&&!card.dataset.categories.split(' ').includes(filter);if(!card.hidden)visible++;});
+        document.querySelectorAll('[data-petition-filter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.petitionFilter===filter)));
+        document.getElementById('petition-count').textContent=`${filter==='all'?'全部联署':category.label} · ${visible} 项 · 签名人数优先`;
+        if(updateHash)history.replaceState(null,'','#petition-'+filter);
+        if(trackEvent)track('filter_click',{filter_id:'petition-'+filter,visible_count:visible});
+      };
+      setPetitionFilter('all');
     }
     document.getElementById('post-sort')?.addEventListener('change',event=>{
       sortMode=event.target.value==='views'?'views':'recommended';

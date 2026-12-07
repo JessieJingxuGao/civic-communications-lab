@@ -4,6 +4,7 @@ import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'site-data.json').read_text())
@@ -77,8 +78,27 @@ unique(articles, 'media')
 require(len({a['url'] for a in articles}) == len(articles), 'Duplicate media article URL')
 require(data['meta']['timeline_event_count'] == len(events), 'Wrong timeline count')
 require(data['meta']['milestone_count'] == len(data['milestones']), 'Wrong milestone count')
+petitions = data['petitions']['items']
+unique(petitions, 'petitions')
+require(len({p['url'] for p in petitions}) == len(petitions), 'Duplicate petition URL')
+require(data['meta']['petition_count'] == len(petitions), 'Wrong petition count')
+petition_categories = unique(data['petitions']['categories'], 'petition categories')
+for petition in petitions:
+    pid = petition['id']
+    for field in ('title', 'original_title', 'organizer', 'recipient', 'summary', 'platform', 'signature_as_of'):
+        require(bool(petition.get(field)), pid + ': missing ' + field)
+    link = urlparse(petition['url'])
+    require(link.scheme == 'https' and bool(link.netloc) and bool(link.path) and not link.fragment, pid + ': invalid petition URL')
+    if link.netloc in ('change.org', 'www.change.org'):
+        require(link.netloc == 'www.change.org' and link.path.startswith('/p/') and not link.query, pid + ': noncanonical Change.org URL')
+    require(bool(petition['category_ids']) and set(petition['category_ids']) <= petition_categories, pid + ': invalid categories')
+    count = petition.get('signature_count')
+    require(count is None or (type(count) is int and count >= 0), pid + ': invalid signature count')
+    timestamp(petition['signatures_checked_at'], pid)
+    require(petition['status'] in ('open', 'closed'), pid + ': invalid petition status')
+
 pages = {item['id'] for item in data['navigation']}
-require(pages == {'share', 'thanks', 'timeline', 'literacy', 'media'}, 'Wrong tab set')
+require(pages == {'share', 'thanks', 'petitions', 'timeline', 'literacy', 'media'}, 'Wrong tab set')
 require(data['navigation'][-1]['id'] == 'media', 'Media must be last tab')
 require(data['meta']['layout']['page_count'] == len(pages), 'Wrong page count')
 versions = set()
@@ -100,5 +120,5 @@ for run in updates['runs']:
 
 if errors:
     raise SystemExit('\n'.join(errors))
-print('Site data valid: %d sharing posts, %d community posts, %d timeline events, 5 tab checks.' %
-      (len(sharing), len(community), len(events)))
+print('Site data valid: %d sharing posts, %d community posts, %d timeline events, %d petitions, %d tab checks.' %
+      (len(sharing), len(community), len(events), len(petitions), len(pages)))

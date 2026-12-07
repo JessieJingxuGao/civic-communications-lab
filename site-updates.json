@@ -2,7 +2,7 @@
   "schema_version": 1,
   "automation_id": "jacky-liang",
   "interval_hours": 3,
-  "scope": "all_five_tabs",
+  "scope": "all_six_tabs",
   "watchlist": {
     "query_terms": [
       "Jacky Liang",
@@ -172,7 +172,47 @@
     ],
     "discovered_community_accounts": [
       "elonmusk"
-    ]
+    ],
+    "petition_urls": [
+      "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+      "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+      "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+      "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+      "https://www.change.org/p/justice-for-liang",
+      "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+      "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+    ],
+    "petition_queries": [
+      "\"Jacky Liang\" petition change.org",
+      "\"Jie Cai Liang\" petition",
+      "\"梁杰才\" 请愿 联署",
+      "\"梁杰财\" 签名 请愿",
+      "site:change.org \"Jacky\" \"Liang\" -enough-is-enough -different-presiding -demand-justice-for-jacky -remove-justice-craig",
+      "\"Jiecai Liang\" petition",
+      "\"Liang Jie Cai\" \"petition\" -enough -judge -stricter -reddit -facebook -wiki",
+      "\"Jacky Liang\" \"petition\" -site:change.org -site:facebook.com -site:reddit.com -site:instagram.com",
+      "\"Liang\" \"petition\" site:change.org/p/ \"subway\"",
+      "\"Jacky Liang\" petition site:actionnetwork.org OR site:action.advancingjustice-aajc.org OR site:petitions.net OR site:ipetitions.com OR site:thepetitionsite.com",
+      "\"梁杰才\" 联署 公开信 签名 -site:facebook.com -site:instagram.com",
+      "\"Jacky Liang\" \"sign\" \"letter\" organization",
+      "site:change.org/p \"Liang\" \"Jackie\"",
+      "site:change.org/p \"Liang\" \"Jacky\" -enough-is-enough -different-presiding-judge -stricter-penalties -remove-justice-craig -urge-doj -justice-for-liang",
+      "\"Jacky Liang\" \"petition\" \"signatures\" -site:facebook.com -site:instagram.com -site:change.org -site:reddit.com",
+      "\"梁杰财\" \"联署\" \"签名\"",
+      "site:change.org/p \"Liang\" \"chef\" -enough-is-enough -different-presiding -stricter-penalties -remove-justice-craig -urge-doj -justice-for-liang -amend-new-york-penal",
+      "\"Jacky Liang\" petition site:ipetitions.com",
+      "\"Jie Cai Liang\" petition site:petitions.net",
+      "\"Jacky Liang\" petition site:thepetitionsite.com",
+      "\"Jacky Liang\" petition \"actionnetwork\"",
+      "\"Jie Cai Liang\" petition \"ipetitions\"",
+      "\"Jacky Liang\" petition \"Care2\"",
+      "\"Liang\" \"Stop Anti-Asian Violence\" petition",
+      "\"Jacky Liang\" \"sign petition\" -site:facebook.com -site:instagram.com -site:reddit.com -enough-is-enough -different-presiding -stricter-penalties -remove-justice-craig -urge-doj -justice-for-liang -amend-new-york-penal",
+      "\"Liang Jie Cai\" \"petition\" \"organizer\"",
+      "\"Justice for Jacky\" \"petition\" -site:facebook.com -site:reddit.com -site:instagram.com",
+      "\"梁杰才\" \"公开信\" \"签署\""
+    ],
+    "petition_discovery_note": "28 broad searches in English and Chinese, name variants Jacky/Jackie/Jie Cai/Jiecai/Liang Jie Cai and 梁杰才/梁杰财; Change.org, iPetitions, petitions.net, Care2/thepetitionsite, ActionNetwork and public organizational letters. No claim of internet exhaustiveness."
   },
   "tab_checks": {
     "share": {
@@ -937,6 +977,34 @@
         "https://www.teapaw.org/nytimes"
       ],
       "note": "49旧卡按元数据及重点段落实际范围尝试，不等于全部全文重读。新增CBS庭审、LAMag律师解释、TimesofIsrael社群声援3篇；ABC7/ABC/CNN/澳洲ABC4篇更新。TOI原站403但同原站索引可读；TheFP付费墙、部分原站限制和音视频未完整观看已记录。"
+    },
+    "petitions": {
+      "status": "checked",
+      "checked_at": "2026-12-07T20:48:59.461239Z",
+      "added_ids": [
+        "change-491650712",
+        "change-491653365",
+        "change-491652336",
+        "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+        "justice-for-liang",
+        "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+        "urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+      ],
+      "updated_ids": [],
+      "checked_urls": [
+        "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+        "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+        "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+        "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+        "https://www.change.org/p/justice-for-liang",
+        "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+        "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+        "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans/u/35753571",
+        "https://www.brooklynda.org/das-action-center/",
+        "https://www.nyc.gov/mayors-office/contact-the-mayor",
+        "https://www.governor.ny.gov/content/governor-contact-form"
+      ],
+      "note": "Direct public pages verified7openChange.org petitions, organizers, recipients, demands, dates and actual signatures. Broad name/platform discovery returned4additional petitions beyond user3. Officialcontactchannels verified separately. Other5tabs not re-researched."
     }
   },
   "source_checks": {
@@ -88193,6 +88261,136 @@
         "All49 community watchlist accounts and proactive sources freshly checked on public first pages and selected reply pages; public mirrors partial, no full48h guarantee. Extra account probes not identity confirmations. Root handles101main-post metrics. No records removed or repository edits.",
         "公开首屏及定向搜索不保证48h穷尽。未发现不等于未发声；失败/不变未刷新旧快照时间。"
       ]
+    },
+    {
+      "run_type": "user_requested_petition_page",
+      "started_at": "2026-12-07T20:44:00Z",
+      "completed_at": "2026-12-07T20:48:59.461239Z",
+      "scope_tabs": [
+        "petitions"
+      ],
+      "tabs": {
+        "petitions": {
+          "status": "checked",
+          "checked_at": "2026-12-07T20:48:59.461239Z",
+          "added_ids": [
+            "change-491650712",
+            "change-491653365",
+            "change-491652336",
+            "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "justice-for-liang",
+            "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+          ],
+          "updated_ids": [],
+          "checked_urls": [
+            "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+            "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+            "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+            "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "https://www.change.org/p/justice-for-liang",
+            "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+            "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans/u/35753571",
+            "https://www.brooklynda.org/das-action-center/",
+            "https://www.nyc.gov/mayors-office/contact-the-mayor",
+            "https://www.governor.ny.gov/content/governor-contact-form"
+          ],
+          "note": "Direct public pages verified7openChange.org petitions, organizers, recipients, demands, dates and actual signatures. Broad name/platform discovery returned4additional petitions beyond user3. Officialcontactchannels verified separately. Other5tabs not re-researched."
+        }
+      },
+      "status": "checked",
+      "queries": [
+        "\"Jacky Liang\" petition change.org",
+        "\"Jie Cai Liang\" petition",
+        "\"梁杰才\" 请愿 联署",
+        "\"梁杰财\" 签名 请愿",
+        "site:change.org \"Jacky\" \"Liang\" -enough-is-enough -different-presiding -demand-justice-for-jacky -remove-justice-craig",
+        "\"Jiecai Liang\" petition",
+        "\"Liang Jie Cai\" \"petition\" -enough -judge -stricter -reddit -facebook -wiki",
+        "\"Jacky Liang\" \"petition\" -site:change.org -site:facebook.com -site:reddit.com -site:instagram.com",
+        "\"Liang\" \"petition\" site:change.org/p/ \"subway\"",
+        "\"Jacky Liang\" petition site:actionnetwork.org OR site:action.advancingjustice-aajc.org OR site:petitions.net OR site:ipetitions.com OR site:thepetitionsite.com",
+        "\"梁杰才\" 联署 公开信 签名 -site:facebook.com -site:instagram.com",
+        "\"Jacky Liang\" \"sign\" \"letter\" organization",
+        "site:change.org/p \"Liang\" \"Jackie\"",
+        "site:change.org/p \"Liang\" \"Jacky\" -enough-is-enough -different-presiding-judge -stricter-penalties -remove-justice-craig -urge-doj -justice-for-liang",
+        "\"Jacky Liang\" \"petition\" \"signatures\" -site:facebook.com -site:instagram.com -site:change.org -site:reddit.com",
+        "\"梁杰财\" \"联署\" \"签名\"",
+        "site:change.org/p \"Liang\" \"chef\" -enough-is-enough -different-presiding -stricter-penalties -remove-justice-craig -urge-doj -justice-for-liang -amend-new-york-penal",
+        "\"Jacky Liang\" petition site:ipetitions.com",
+        "\"Jie Cai Liang\" petition site:petitions.net",
+        "\"Jacky Liang\" petition site:thepetitionsite.com",
+        "\"Jacky Liang\" petition \"actionnetwork\"",
+        "\"Jie Cai Liang\" petition \"ipetitions\"",
+        "\"Jacky Liang\" petition \"Care2\"",
+        "\"Liang\" \"Stop Anti-Asian Violence\" petition",
+        "\"Jacky Liang\" \"sign petition\" -site:facebook.com -site:instagram.com -site:reddit.com -enough-is-enough -different-presiding -stricter-penalties -remove-justice-craig -urge-doj -justice-for-liang -amend-new-york-penal",
+        "\"Liang Jie Cai\" \"petition\" \"organizer\"",
+        "\"Justice for Jacky\" \"petition\" -site:facebook.com -site:reddit.com -site:instagram.com",
+        "\"梁杰才\" \"公开信\" \"签署\""
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:44:47.502425Z",
+          "signature_count": 101605
+        },
+        {
+          "url": "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:44:47.501538Z",
+          "signature_count": 21048
+        },
+        {
+          "url": "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:44:47.680618Z",
+          "signature_count": 426
+        },
+        {
+          "url": "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:45:19.615839Z",
+          "signature_count": 292
+        },
+        {
+          "url": "https://www.change.org/p/justice-for-liang",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:45:19.307628Z",
+          "signature_count": 149
+        },
+        {
+          "url": "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:45:54.897371Z",
+          "signature_count": 120
+        },
+        {
+          "url": "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+          "status": "verified",
+          "checked_at": "2026-12-07T20:45:19.408434Z",
+          "signature_count": 116
+        }
+      ],
+      "limitations": [
+        "Search scope does not guarantee internet completeness. No additional matching public signature form found on searched other platforms. CAF organizational appeal has no separate signature form and is not counted.",
+        "Petition claims are attributed advocacy, not judicial findings or enacted law; source inaccuracies retained in internal verification notes.",
+        "Existing5tab research timestamps andXcounts retained."
+      ],
+      "resolved_access_failures": [
+        {
+          "source": "web.open for 3 newly found Change.org pages and icitynews source",
+          "failure": "Internal Error/not accessible",
+          "resolution": "All subsequently verified by direct public HTML HTTP200; retained source copies"
+        },
+        {
+          "source": "initial sandbox urllib fetch",
+          "failure": "network DNS unavailable",
+          "resolution": "Escalated public-source read succeeded"
+        }
+      ]
     }
   ],
   "retired_tabs": {
@@ -88278,6 +88476,7 @@
     "last_checked_at": "2026-12-07T18:55:27.890197Z",
     "status": "partial",
     "coverage": "101旧帖取得100条计数：99变化、1不变；GoFundMe旧主帖失败保留原值。新增5条X帖、3篇报道、3时间线节点，并更新后续事项。逐源访问及覆盖限制已记录。",
-    "stop_at": "2026-12-16T06:32:37Z"
+    "stop_at": "2026-12-16T06:32:37Z",
+    "last_petitions_check_at": "2026-12-07T20:48:59.461239Z"
   }
 }

@@ -15,7 +15,7 @@
       "single_page": false,
       "shared_header": true,
       "navigation_mode": "pages",
-      "page_count": 5
+      "page_count": 6
     },
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-07 10:55 PT",
@@ -23,7 +23,8 @@
     "post_ordering": "recorded_views_descending_by_default_with_optional_editorial_recommendation",
     "share_post_count": 61,
     "community_post_count": 45,
-    "latest_content_check_at": "2026-12-07T18:55:27.890197Z"
+    "latest_content_check_at": "2026-12-07T18:55:27.890197Z",
+    "petition_count": 7
   },
   "navigation": [
     {
@@ -33,8 +34,13 @@
     },
     {
       "id": "thanks",
-      "label": "跨社群支持",
+      "label": "联合跨社群力量",
       "href": "thanks.html"
+    },
+    {
+      "id": "petitions",
+      "label": "联署支持",
+      "href": "petitions.html"
     },
     {
       "id": "timeline",
@@ -4153,12 +4159,12 @@
     "boundary_note": "下表把已有诉求转成验收建议；具体时限与指标不代表家属共同立场或官方承诺。"
   },
   "thanks": {
-    "title": "请转发跨社群支持",
+    "title": "联合跨社群力量",
     "thank_you_wording": {
       "zh": "感谢你为梁杰才发声，与华人和亚裔社群站在一起。让我们继续携手争取公正，让每个人都能安全回家。#JusticeForJackyLiang",
       "en": "Thank you for speaking up for Jacky Liang and standing with Chinese and Asian communities. Let’s keep working together for justice and safe rides home for all. #JusticeForJackyLiang"
     },
-    "subtitle": "转发具体的声援与行动，也向支持者表达感谢。按社群筛选，查看他们为谁发声、提出了什么要求。",
+    "subtitle": "让更多社群共同推动正义与安全。转发具体声援、连接行动，也向愿意站出来的支持者表达感谢。",
     "intro": "他们已公开声援家属、要求追责或推动通勤安全。",
     "reader_action": "查看原帖或发言，点赞、留言、转发或关注，感谢具体支持，也继续跟进后续行动。",
     "supporters": [
@@ -6427,6 +6433,280 @@
       {
         "title": "媒体责任",
         "detail": "要求 CNN、ABC、NYT 回应报道争议、纠正错误，准确呈现华人受害者的经历与亚裔社群的安全诉求，并持续追踪庭审、安全整改与承诺兑现。"
+      }
+    ]
+  },
+  "petitions": {
+    "title": "联署支持",
+    "subtitle": "让诉求留下名字，让责任方给出回应。了解每份请愿的具体主张，选择认同的诉求签名或分享。",
+    "categories": [
+      {
+        "id": "general",
+        "label": "综合诉求"
+      },
+      {
+        "id": "judicial",
+        "label": "司法与法官"
+      },
+      {
+        "id": "youth",
+        "label": "少年司法"
+      },
+      {
+        "id": "federal",
+        "label": "联邦审查"
+      },
+      {
+        "id": "safety",
+        "label": "地铁安全"
+      }
+    ],
+    "items": [
+      {
+        "id": "change-491650712",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+        "original_title": "ENOUGH IS ENOUGH: JUSTICE FOR JIE CAI LIANG — STOP THE VIOLENCE AGAINST ASIAN AMERICANS",
+        "title": "停止反亚裔暴力：彻查动机、司法问责与安全保障",
+        "organizer": "N. Chan & P. Lee",
+        "recipient": "纽约州长 Kathy Hochul、市长 Zohran Mamdani、布鲁克林检察官 Eric Gonzalez；诉求同时涉及州议会、市议会、NYPD 与 MTA。",
+        "summary": "要求彻查是否存在反亚裔歧视动机，审视严重少年暴力的法律责任，公开案件处理依据；推动公共听证、地铁多语求助及受害者援助，让亚裔与移民获得同等保护。",
+        "category_ids": [
+          "general",
+          "youth",
+          "safety"
+        ],
+        "signature_count": 101605,
+        "signatures_checked_at": "2026-12-07T20:44:47.502425Z",
+        "signature_as_of": "2026年12月7日15:44（纽约时间）",
+        "published_date": "2026-12-04",
+        "published_at": "2026-12-04T20:59:58Z",
+        "status": "open",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+          "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans/u/35753571"
+        ],
+        "verification_note": "信件送达/收件及官员正式回应未独立核实；只归属发起人公布。请求调查种族偏见，不能写成已确认仇恨犯罪。",
+        "signature_history": [
+          {
+            "count": 101605,
+            "observed_at": "2026-12-07T20:44:47.502425Z"
+          }
+        ],
+        "progress": {
+          "text": "发起人于12月6日宣布，已向州长、市长、州议员、市议员及布鲁克林检方寄送联署与诉求信，要求正式回应。",
+          "url": "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans/u/35753571",
+          "published_at": "2026-12-07T00:27:55.000Z"
+        }
+      },
+      {
+        "id": "change-491653365",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+        "original_title": "Justice for Jie Cai Liang: Request a Different Presiding Judge",
+        "title": "独立审查庭审，依法申请更换主审法官",
+        "organizer": "Lingfang Wang",
+        "recipient": "Kings County Supreme Court 刑事庭行政法官、纽约州法院行政办公室（OCA）",
+        "summary": "要求独立审查 Craig Walker 法官的庭审记录、言论与裁定，依法将相关程序改派其他法官，并公开审查结果；确保家属及时获知进展、获得翻译与受害者支持。",
+        "category_ids": [
+          "judicial"
+        ],
+        "signature_count": 21048,
+        "signatures_checked_at": "2026-12-07T20:44:47.501538Z",
+        "signature_as_of": "2026年12月7日15:44（纽约时间）",
+        "published_date": "2026-12-06",
+        "published_at": "2026-12-06T19:29:33Z",
+        "status": "open",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge"
+        ],
+        "verification_note": "这是联署要求，不表示法官已经被撤换或存在被认定的违法偏见。原文明确不要求预定裁决或处罚。",
+        "signature_history": [
+          {
+            "count": 21048,
+            "observed_at": "2026-12-07T20:44:47.501538Z"
+          }
+        ]
+      },
+      {
+        "id": "change-491652336",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+        "original_title": "Demand justice for Jacky and enforce stricter penalties on youth crime",
+        "title": "加强严重少年暴力问责与早期干预",
+        "organizer": "Elena Klimenko",
+        "recipient": "纽约州长 Kathy Hochul、州参议员 Zellnor Myrie、州众议员 Jeffrey Dinowitz、布鲁克林检察官 Eric Gonzalez",
+        "summary": "呼吁重新检视少年司法政策，提高严重暴力行为的法律后果；同时投入拘押设施、教育与导师干预、社区警务和高风险区域巡逻，减少再次伤人。",
+        "category_ids": [
+          "youth",
+          "safety"
+        ],
+        "signature_count": 426,
+        "signatures_checked_at": "2026-12-07T20:44:47.680618Z",
+        "signature_as_of": "2026年12月7日15:44（纽约时间）",
+        "published_date": "2026-12-05",
+        "published_at": "2026-12-06T01:22:48Z",
+        "status": "open",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime"
+        ],
+        "verification_note": "原文声称青少年暴力犯罪五年增长25%，未附可核实统计，不用于卡片事实。原文要求市长和市议会调整刑罚，但州刑事/少年司法法律改革职责不可误写为市长可单独改变。最新原页决策对象有4位，搜索缓存只有州长。",
+        "signature_history": [
+          {
+            "count": 426,
+            "observed_at": "2026-12-07T20:44:47.680618Z"
+          }
+        ]
+      },
+      {
+        "id": "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+        "original_title": "“Remove Justice Craig Walker for Insensitive Comments in the Murder of Chinese Chef Jacky",
+        "title": "要求调查 Walker 法官，并考虑纪律处分",
+        "organizer": "Long Z. Liu, Esq.",
+        "recipient": "纽约州司法行为委员会（Commission on Judicial Conduct）",
+        "summary": "发起人质疑 Craig Walker 在本案中的言论及过往裁定，要求司法行为委员会调查，并考虑撤职或调离严重暴力刑事与少年案件。",
+        "signature_count": 292,
+        "signatures_checked_at": "2026-12-07T20:45:19.615839Z",
+        "status": "open",
+        "verification_note": "Separate from Lingfang Wang petition: this asks Commission on Judicial Conduct for investigation and disciplinary action, whereas Wang requests court administration reassignment. Organizer identifies himself as California attorney; not independently checked against bar record. Petition allegations are not established findings; do not assert disciplinary inquiry has opened.",
+        "category_ids": [
+          "judicial"
+        ],
+        "signature_as_of": "2026年12月7日15:45（纽约时间）",
+        "published_date": "2026-12-06",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky"
+        ],
+        "signature_history": [
+          {
+            "count": 292,
+            "observed_at": "2026-12-07T20:45:19.615839Z"
+          }
+        ]
+      },
+      {
+        "id": "justice-for-liang",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/justice-for-liang",
+        "original_title": "JUSTICE FOR LIANG",
+        "title": "依法追究全部涉案者责任",
+        "organizer": "Evan Bousman",
+        "recipient": "布鲁克林检察官、市政府与纽约州议员",
+        "summary": "要求检方对所有涉案者提出法律与证据支持的指控；检讨严重少年暴力案件的处理，并改善公共交通安全。",
+        "signature_count": 149,
+        "signatures_checked_at": "2026-12-07T20:45:19.307628Z",
+        "status": "open",
+        "verification_note": "Petition names Eric Gonzalez as decision maker; its body also addresses NYC officials and NY lawmakers. Do not copy historical age in the petition as current age.",
+        "category_ids": [
+          "judicial",
+          "youth",
+          "safety"
+        ],
+        "signature_as_of": "2026年12月7日15:45（纽约时间）",
+        "published_date": "2026-12-05",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/justice-for-liang"
+        ],
+        "signature_history": [
+          {
+            "count": 149,
+            "observed_at": "2026-12-07T20:45:19.307628Z"
+          }
+        ]
+      },
+      {
+        "id": "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+        "original_title": "Amend New York Penal Law 30.00 and RTA legislation for serious crimes",
+        "title": "要求修改严重暴力犯罪的年龄限制",
+        "organizer": "carmen perez",
+        "recipient": "纽约州长 Kathy Hochul；相关州立法机关",
+        "summary": "请求修订纽约州《刑法》30.00 及 Raise the Age 相关制度，取消谋杀等极严重犯罪的年龄追诉限制，让司法后果与行为严重程度相称。",
+        "signature_count": 120,
+        "signatures_checked_at": "2026-12-07T20:45:54.897371Z",
+        "status": "open",
+        "verification_note": "This is organizer proposed legislation, not enacted law or accurate description of what RTA controls. Recipient field lists Kathy Hochul; legislature is implied policy authority but no named legislators shown.",
+        "category_ids": [
+          "youth"
+        ],
+        "signature_as_of": "2026年12月7日15:45（纽约时间）",
+        "published_date": "2026-12-05",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes"
+        ],
+        "signature_history": [
+          {
+            "count": 120,
+            "observed_at": "2026-12-07T20:45:54.897371Z"
+          }
+        ]
+      },
+      {
+        "id": "urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+        "platform": "Change.org",
+        "url": "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+        "original_title": "Urge DOJ to pursue justice for Jackie Liang's murder",
+        "title": "呼吁联邦司法部介入审查",
+        "organizer": "Spiky M",
+        "recipient": "美国司法部（DOJ）",
+        "summary": "请求 DOJ 评估介入本案的法律途径、审视对严重少年暴力的追责，并寻求与伤害程度相称的法律后果。",
+        "signature_count": 116,
+        "signatures_checked_at": "2026-12-07T20:45:19.408434Z",
+        "status": "open",
+        "verification_note": "Source incorrectly states suspects are 12 and 13 and says maximum 18 months without qualification. Do not repeat those claims; federal intervention remains an advocacy request, not proof of jurisdiction or an opened investigation.",
+        "category_ids": [
+          "federal",
+          "youth"
+        ],
+        "signature_as_of": "2026年12月7日15:45（纽约时间）",
+        "published_date": "2026-12-05",
+        "status_label": "开放联署",
+        "evidence_urls": [
+          "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+        ],
+        "signature_history": [
+          {
+            "count": 116,
+            "observed_at": "2026-12-07T20:45:19.408434Z"
+          }
+        ]
+      }
+    ],
+    "contact_title": "向责任部门表达诉求",
+    "contact_subtitle": "联署之外，也可以直接联系检方、市长与州长，要求具体回应与后续行动。",
+    "contacts": [
+      {
+        "id": "contact-da",
+        "name": "布鲁克林检方",
+        "detail": "向 District Attorney’s Action Center 表达案件关切，要求依法调查、说明处理进展并保障家属获得信息和援助。",
+        "url": "mailto:DAAction@brooklynda.org",
+        "label": "DAAction@brooklynda.org ↗",
+        "evidence_urls": [
+          "https://www.brooklynda.org/das-action-center/"
+        ]
+      },
+      {
+        "id": "contact-mayor",
+        "name": "纽约市长办公室",
+        "detail": "要求市府说明夜间地铁巡防、语言服务与受害者支持的具体措施、负责人和执行时间。",
+        "url": "https://www.nyc.gov/mayors-office/contact-the-mayor",
+        "label": "给市长留言 ↗"
+      },
+      {
+        "id": "contact-governor",
+        "name": "纽约州长办公室",
+        "detail": "要求州政府回应严重少年暴力的法律改革与预防措施，并推动公共交通安全投入。",
+        "url": "https://www.governor.ny.gov/content/governor-contact-form",
+        "label": "给州长留言 ↗"
       }
     ]
   }

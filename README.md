@@ -11,11 +11,11 @@ This repository brings source-based research into readable, shareable public res
 A Chinese-language guide to the Jacky Liang case, organized by public demands, government and media accountability, and cross-community support.
 
 - 106 selected X posts across two separate feeds (61 demand-focused posts and 45 cross-community posts), with poster identities, specific demands, and recorded view counts. Each has an expandable native X preview, with the summary and source link retained if embedding fails.
-- A local Codex scheduled task checks all five tabs every three hours while the computer and app are running, until **2026-12-15 at 22:32 PT** (**2026-12-16 at 06:32 UTC**). New media and official statements go into the relevant existing page; `site-updates.json` records actual per-tab checks and partial failures. See `MONITORING.md`.
-- Five independent pages: one continuous post feed with optional demand pills on `index.html`, a cross-community sharing feed on `thanks.html`, 52 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 10-entry guide to your rights, public services and the duties of public institutions and elected officials (了解你的权利，认识政府职责) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page. The former statements-and-actions tab has been removed; `monitor.html` only redirects old links to the home page.
+- A local Codex scheduled task checks all six tabs every three hours while the computer and app are running, until **2026-12-15 at 22:32 PT** (**2026-12-16 at 06:32 UTC**). New media and official statements go into the relevant existing page; `site-updates.json` records actual per-tab checks and partial failures. See `MONITORING.md`.
+- Six independent pages: one continuous post feed with optional demand pills on `index.html`, a cross-community sharing feed on `thanks.html`, seven verified public petitions with signature counts and demand filters on `petitions.html`, 52 media reports and commentaries on `media.html`, the case timeline on `timeline.html`, and a 10-entry guide to your rights, public services and the duties of public institutions and elected officials (了解你的权利，认识政府职责) on `literacy.html`. The seven government follow-up milestones remain an appendix to the literacy page. The former statements-and-actions tab has been removed; `monitor.html` only redirects old links to the home page.
 - The community page includes one general thank-you example in Chinese and English, each with its own copy button and accessible success/failure feedback. Preserve this user-requested example; other removed response templates stay removed.
 - A date-ordered timeline with 46 events and category labels, preserved research sources and a six-page PDF archive, and seven government follow-up milestones.
-- All five pages use the same compact header with the family-sourced hospital photograph. Concrete demands, accountability and action are emphasized beneath the title; a small GoFundMe text link sits below the photograph. The sharing introduction and three demands appear below the navigation, inside the first tab; the header does not repeat tab-entry buttons. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 10-entry responsibility guide use concise reader-facing copy.
+- All six pages use the same compact header with the family-sourced hospital photograph. Concrete demands, accountability and action are emphasized beneath the title; a small GoFundMe text link sits below the photograph. The sharing introduction and three demands appear below the navigation, inside the first tab; the header does not repeat tab-entry buttons. Cards separate the issue, target, summary, author and actions; post previews expand on demand. Supporter summaries and the 10-entry responsibility guide use concise reader-facing copy.
 - Research and X view counts were checked on **2026-12-05 at 19:14 PT**. Counts are snapshots, not live updates.
 - On **2026-12-05 at 20:08 PT**, added verified X posts for Jenifer Rajkumar and Passengers United, with new view-count snapshots. No verified case-specific X post is claimed for Foy and NC Asian American Coalition. Their summaries remain on the thanks page without outbound links; the FOX5 footage is on the media page.
 - Original statements, reported facts, and suggested next steps are distinguished in the content. Inclusion of a post is not an endorsement of all of its author's views.
@@ -36,13 +36,13 @@ Open `http://localhost:4173`. The sharing page shows 61 unique demand-focused po
 
 | File | Purpose |
 | --- | --- |
-| `index.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html` | Five static page shells with shared visual design and navigation |
+| `index.html`, `thanks.html`, `media.html`, `timeline.html`, `literacy.html`, `petitions.html` | Six static page shells with shared visual design and navigation |
 | `monitor.html` | Compatibility redirect to the home page; not a content page or navigation tab |
 | `monitoring.json` | Historical research archive of statements, sources and past checks; read for discovery and verification, not a separately maintained feed |
-| `scripts/validate_site.py` | Pre-publication validation for the five-page site and scheduled updates |
+| `scripts/validate_site.py` | Pre-publication validation for the six-page site and scheduled updates |
 | `scripts/validate_monitor.py` | Validation of the historical research archive when that archive is deliberately changed |
-| `site-updates.json` | All-site watchlist, five-tab coverage and recent update history |
-| `site-data.json` | Posts, sources, timeline, supporters, literacy guide and milestones |
+| `site-updates.json` | All-site watchlist, six-tab coverage and recent update history |
+| `site-data.json` | Posts, petitions, sources, timeline, supporters, literacy guide and milestones |
 | `app.js` | Page rendering, post sorting, lazy X widgets and legacy redirects |
 | `styles.css` | Responsive desktop and mobile layout |
 | `assets/` | Source-attributed photographs and downloadable PDF |
@@ -51,7 +51,7 @@ Open `http://localhost:4173`. The sharing page shows 61 unique demand-focused po
 
 Keep claim attribution, source URLs, and verification dates with updates. Do not label historical counts as current. Photographs and linked posts remain subject to their original owners' rights.
 
-When publishing UI changes, update the `v=` release token on the stylesheet and app script in all five content HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface. Routine data requests bypass cache.
+When publishing UI changes, update the `v=` release token on the stylesheet and app script in all six content HTML files. The app uses that same token for its content request so existing readers receive the new JSON with the new interface. Routine data requests bypass cache.
 
 ## Analytics
 
@@ -64,7 +64,7 @@ The integration is ready to record:
 | Event | Meaning | Parameters |
 | --- | --- | --- |
 | `page_view` | One page load | Page title and clean site URL |
-| `nav_click` | Navigation between the five pages | `page_id`, `destination` |
+| `nav_click` | Navigation between the six pages | `page_id`, `destination` |
 | `section_click` | Jumps to a responsible institution | `page_id`, `item_id` |
 | `filter_click` | Filters the sharing feed by demand | `page_id`, `filter_id`, `visible_count`, `total_count` |
 | `sort_change` | Changes between editorial recommendation and recorded views | `page_id`, `sort_mode`, `filter_id` |
@@ -104,7 +104,7 @@ Legacy `index.html#filter-thanks` links redirect to the separate community feed.
 
 ## All-tab upkeep
 
-The existing `jacky-liang` automation maintains all five tabs every three hours, ending **2026-12-15 at 22:32 PT**. Do not extend the schedule or restore the deleted statements-and-actions tab. Every run searches beyond the existing watchlist, preserves historical posts, deduplicates new material and records actual coverage of the five tabs in `site-updates.json`. Route official and media material by purpose: demand-focused X posts to sharing, cross-community solidarity to thanks, dated actions and developments to the timeline, public responsibilities and verifiable commitments to literacy, and original reporting or commentary to media.
+The existing `jacky-liang` automation maintains all six tabs every three hours, ending **2026-12-15 at 22:32 PT**. Do not extend the schedule or restore the deleted statements-and-actions tab. Every run searches beyond the existing watchlist, preserves historical posts, deduplicates new material and records actual coverage of the six tabs in `site-updates.json`. Route official and media material by purpose: demand-focused X posts to sharing, cross-community solidarity to thanks, dated actions and developments to the timeline, public responsibilities and verifiable commitments to literacy, original reporting or commentary to media, and verified petitions to petitions. Petitions use actual signature counts and dated observations, with canonical URLs, organizer and recipient attribution; sort by signatures descending and preserve failed-count snapshots. The petitions page also lists verified official contact channels separately from petitions.
 
 The first all-tab pass, before the standalone statements tab was removed, added four demand posts, four community posts, four official records, five media articles and five timeline events; refreshed the 61 previously stored unique X posts; and added two public oversight offices plus verified bill statuses. Historical statement records remain in `monitoring.json`. Newly collected records are not necessarily newly published. Incomplete source checks remain explicit.
 
@@ -133,3 +133,5 @@ The **2026-12-07 04:43 PT** pass refreshed all 92 existing X snapshots. It added
 The **2026-12-07 07:46 PT** pass obtained 94 of 95 existing X metrics; 93 changed, one was unchanged, and the failed old GoFundMe post retained its prior snapshot. Six verified X posts and four media reports were added. Four existing articles and the family-visa event were revised; the old GoFundMe card now also links the platform’s latest post. Family Court coverage remains a preview, not a verified completed hearing. Per-source limits are in `site-updates.json`.
 
 The **2026-12-07 10:43 PT** pass obtained 100 of 101 existing X snapshots; 99 changed, one was unchanged, and the failed old GoFundMe post retained its prior count and timestamp. Five verified X posts, three reports, and three timeline events were added. Follow-ups cover Family Court proceedings and attributed charge-update reports, Malliotakis’s federal-review letter, and the fundraiser exceeding $5 million. Historical judicial entries remain intact; hearing outcomes, formal updated charging records, federal action and actual visa issuance remain tracked separately. Per-source coverage and limitations are in `site-updates.json`.
+
+The community page is titled **联合跨社群力量**. **联署支持** (`petitions.html`) groups public petitions by demand, with organizer, recipient, observed signatures and direct links. Signature totals are snapshots, not real-time counters; they are separate from X views. Other non-media pages retain the X/GoFundMe-only external-link policy.
