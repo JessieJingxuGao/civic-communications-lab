@@ -1,5 +1,7 @@
 # Civic Communications Lab
 
+> **网站已迁移**：本站已迁移至 [middlewalk94 新站](https://middlewalk94.github.io/civic-communications-lab/)。此仓库仅为旧网址提供兼容跳转；后续内容更新在新组织仓库进行。现有研究数据、来源存档、图片、PDF 和 Git 历史继续保留，以下说明保留为原站记录。
+
 Research on media, political communication, civic capacity, and cross-community action.
 
 This repository brings source-based research into readable, shareable public resources. It can grow to include new cases, comparative research, communication analysis, and civic action guides.
@@ -22,7 +24,7 @@ A Chinese-language guide to the Jacky Liang case, organized by public demands, g
 
 ## Site
 
-[Open the website](https://JessieJingxuGao.github.io/civic-communications-lab/)
+[Open the website](https://middlewalk94.github.io/civic-communications-lab/)
 
 Buildless HTML, CSS, and JavaScript, hosted with GitHub Pages. The page does not require a server, database, package install, or build step.
 
