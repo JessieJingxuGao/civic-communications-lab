@@ -88478,5 +88478,26 @@
     "coverage": "101旧帖取得100条计数：99变化、1不变；GoFundMe旧主帖失败保留原值。新增5条X帖、3篇报道、3时间线节点，并更新后续事项。逐源访问及覆盖限制已记录。",
     "stop_at": "2026-12-16T06:32:37Z",
     "last_petitions_check_at": "2026-12-07T20:48:59.461239Z"
-  }
+  },
+  "editorial_changes": [
+    {
+      "at": "2026-12-07T20:58:22.762217Z",
+      "type": "user_requested_card_source_cleanup",
+      "pages": [
+        "share",
+        "thanks"
+      ],
+      "updated_record_ids": [
+        "2129349926530499016",
+        "2129034874950693114",
+        "2129638014225645579",
+        "2129464160626860464",
+        "2129718740275327236",
+        "elonmusk",
+        "IAACouncil",
+        "mrnguyen007"
+      ],
+      "note": "Removed unqualified third-party commentary/context links from five X cards and their community overrides. Preserved originals, same-author followups, credible public figures and official primary context. Removed links retained only in archived_additional_sources; no metrics or research freshness times changed."
+    }
+  ]
 }

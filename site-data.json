@@ -211,7 +211,7 @@
       "id": "2129349926530499016",
       "new": false,
       "title": "ABC：要求更正道歉，已有创办人回应撤广告",
-      "detail": "Qu 要求 ABC 更正“succumbed to his injuries”并道歉，公布撤广告步骤。Lindy 创办人 Flo Crivello 引用撤广告呼吁并写下“Done”；ChatSlide 创办人 @quanlai_li 称已停止在 ABC 及其联播网投放。她把措辞争议转为广告主可采取的具体行动。",
+      "detail": "Qu 要求 ABC 更正“succumbed to his injuries”并道歉，并公布撤广告步骤。Lindy 创办人 Flo Crivello 引用她的呼吁并写下“Done”。她把措辞争议转为广告主可采取的具体行动。",
       "x_views_display": "5,472,090",
       "metrics_checked": "2026-12-07 10:44 PT",
       "new_this_revision": false,
@@ -252,8 +252,13 @@
           "url": "https://x.com/Altimor/status/2129725548960374901",
           "published_at": "2026-12-06T23:51:53Z",
           "views_snapshot": 29574,
-          "metrics_checked_at": "2026-12-07T09:46:58.259156Z"
-        },
+          "metrics_checked_at": "2026-12-07T09:46:58.259156Z",
+          "identity_evidence_url": "https://www.lindy.ai/engineering/authors/flo-crivello"
+        }
+      ],
+      "content_updated_at": "2026-12-07T09:47:58.628498Z",
+      "evidence_note": "New advertiser participation is attributed to founders’ public statements, not independently audited ad spend or measured financial loss. Lindy role verified on company author page; ChatSlide role explicitly self-described in author bio.",
+      "archived_additional_sources": [
         {
           "label": "ChatSlide 创办人自述已停止投放",
           "url": "https://x.com/quanlai_li/status/2129811978114027608",
@@ -261,9 +266,7 @@
           "views_snapshot": 11134,
           "metrics_checked_at": "2026-12-07T09:47:58.628498Z"
         }
-      ],
-      "content_updated_at": "2026-12-07T09:47:58.628498Z",
-      "evidence_note": "New advertiser participation is attributed to founders’ public statements, not independently audited ad spend or measured financial loss. Lindy role verified on company author page; ChatSlide role explicitly self-described in author bio."
+      ]
     },
     {
       "category": "NYT｜族裔信息遗漏",
@@ -293,7 +296,8 @@
       "additional_sources": [
         {
           "label": "Melissa Chen 对报道标准的后续评论",
-          "url": "https://x.com/MsMelChen/status/2129530943199142337"
+          "url": "https://x.com/MsMelChen/status/2129530943199142337",
+          "identity_evidence_url": "https://archives.battleofideas.org.uk/2024/speaker/melissa-chen/"
         }
       ]
     },
@@ -1818,7 +1822,8 @@
       "verified_at": "2026-12-06T12:33:18.428256Z",
       "metrics_checked_at": "2026-12-07T18:44:13.465021Z",
       "metrics_checked": "2026-12-07 10:44 PT",
-      "additional_sources": [
+      "additional_sources": [],
+      "archived_additional_sources": [
         {
           "label": "Heidi：“Chinese lives matter”原帖",
           "url": "https://x.com/HeidiBriones/status/2129016006614073622"
@@ -2097,15 +2102,16 @@
       "metrics_checked_at": "2026-12-07T18:44:13.742388Z",
       "verified_at": "2026-12-06T21:41:56.148777Z",
       "published_at": "2026-12-06T18:04:04Z",
-      "additional_sources": [
+      "additional_sources": [],
+      "evidence_urls": [
+        "https://a16z.com/author/daniel-penny/",
+        "https://rvivr.com/2026/08/the-laymans-case-for-data-centers/"
+      ],
+      "archived_additional_sources": [
         {
           "label": "Lee Kuan Yimby 对选择性关注的评论",
           "url": "https://x.com/LeeKuanYimby/status/2129661519906684939"
         }
-      ],
-      "evidence_urls": [
-        "https://a16z.com/author/daniel-penny/",
-        "https://rvivr.com/2026/08/the-laymans-case-for-data-centers/"
       ]
     },
     {
@@ -2504,7 +2510,7 @@
       "name": "Indian American Advocacy Council",
       "role": "印度裔志愿社群倡议团体 · 官方账号",
       "title": "印度裔组织：不能按受害者身份选择性伸张正义",
-      "detail": "IAAC 明确与华人及亚裔社群站在一起，要求公正、问责与实际保护。创办人 Sidharth 在市长公布签证进展后欢迎援助，同时追问：普通家庭能否通过常态机制及时获得紧急人道协助，而不必等待总统电话或舆论热点？",
+      "detail": "IAAC 明确与华人及亚裔社群站在一起，要求公正、问责与实际保护，反对按受害者身份选择性伸张正义。",
       "target": "跨社群声援",
       "ask": "",
       "category_id": "thanks",
@@ -2522,7 +2528,11 @@
       "verified_at": "2026-12-07T03:42:46.639959Z",
       "published_at": "2026-12-06T06:33:14Z",
       "statement_date": "2026-12-06",
-      "additional_sources": [
+      "additional_sources": [],
+      "identity_url": "https://iaacouncil.com/",
+      "identity_basis": "Official site explicitly names Indian American Advocacy Council and directly links x.com/IAACouncil. FX bio calls it voluntary community-driven group and explicitly not registered 501(c)(3)/tax-exempt. Do not call it registered charity. Quoted author Cloudwatch199 self-identifies Founder @iaacouncil and links same official site.",
+      "content_updated_at": "2026-12-07T06:49:44.271413Z",
+      "archived_additional_sources": [
         {
           "label": "所引用的创办人 Sidharth 声援原帖",
           "url": "https://x.com/Cloudwatch199/status/2129463670703018440",
@@ -2544,10 +2554,7 @@
           "metrics_checked_at": "2026-12-07T06:49:44.271413Z",
           "label": "所引用的市长说明：总统同意签证请求"
         }
-      ],
-      "identity_url": "https://iaacouncil.com/",
-      "identity_basis": "Official site explicitly names Indian American Advocacy Council and directly links x.com/IAACouncil. FX bio calls it voluntary community-driven group and explicitly not registered 501(c)(3)/tax-exempt. Do not call it registered charity. Quoted author Cloudwatch199 self-identifies Founder @iaacouncil and links same official site.",
-      "content_updated_at": "2026-12-07T06:49:44.271413Z"
+      ]
     },
     {
       "id": "2129718740275327236",
@@ -2555,7 +2562,7 @@
       "name": "Kenny Nguyen",
       "role": "越裔美国人 · 个人账号",
       "title": "拟组织越裔代表赴纽约，为梁家争取公正",
-      "detail": "Nguyen 在 12/6 帖中称，将于次日与全美越裔社区协会负责人召开 Zoom 会议，并计划派代表团赴纽约见政府官员，为梁及家属争取公正。Art Edwards 随后以越文公开支持这一计划。",
+      "detail": "Nguyen 在 12/6 帖中称，将于次日与全美越裔社区协会负责人召开 Zoom 会议，并计划派代表团赴纽约见政府官员，为梁及家属争取公正。",
       "target": "跨社群声援",
       "ask": "",
       "category_id": "thanks",
@@ -2573,7 +2580,10 @@
       "verified_at": "2026-12-07T03:40:48.414137Z",
       "published_at": "2026-12-06T23:24:50Z",
       "statement_date": "2026-12-06",
-      "additional_sources": [
+      "additional_sources": [],
+      "identity_url": "https://x.com/mrnguyen007/status/2129727760730132820",
+      "identity_basis": "Same author explicitly says “As a Vietnamese American doctor, father, & grandfather” in independently FX-verified 2129727760730132820. Vietnamese identity is self-described; medical credential is not independently verified and not used in role. No inference from name. Do not promote unproven motive claim in identity-source post.",
+      "archived_additional_sources": [
         {
           "label": "Art Edwards：以越文支持越裔代表团计划",
           "url": "https://x.com/realArtEdwards/status/2129770340041839103",
@@ -2581,9 +2591,7 @@
           "views_snapshot": 118,
           "metrics_checked_at": "2026-12-07T03:40:48.363887Z"
         }
-      ],
-      "identity_url": "https://x.com/mrnguyen007/status/2129727760730132820",
-      "identity_basis": "Same author explicitly says “As a Vietnamese American doctor, father, & grandfather” in independently FX-verified 2129727760730132820. Vietnamese identity is self-described; medical credential is not independently verified and not used in role. No inference from name. Do not promote unproven motive claim in identity-source post."
+      ]
     },
     {
       "id": "2129353182790984050",
@@ -4572,7 +4580,8 @@
         "source_kind": "x_post",
         "source_url": "https://x.com/elonmusk/status/2129034874950693114",
         "statement_date": "2026-12-05",
-        "additional_sources": [
+        "additional_sources": [],
+        "archived_additional_sources": [
           {
             "label": "Heidi：“Chinese lives matter”原帖",
             "url": "https://x.com/HeidiBriones/status/2129016006614073622"
@@ -4745,14 +4754,15 @@
         "post_id": "2129464160626860464",
         "name": "Indian American Advocacy Council",
         "role": "印度裔志愿社群倡议团体 · 官方账号",
-        "summary": "IAAC 明确与华人及亚裔社群站在一起，要求公正、问责与实际保护。创办人 Sidharth 在市长公布签证进展后欢迎援助，同时追问：普通家庭能否通过常态机制及时获得紧急人道协助，而不必等待总统电话或舆论热点？",
+        "summary": "IAAC 明确与华人及亚裔社群站在一起，要求公正、问责与实际保护，反对按受害者身份选择性伸张正义。",
         "source_kind": "x_post",
         "source_url": "https://x.com/IAACouncil/status/2129464160626860464",
         "profile_url": "https://x.com/IAACouncil",
         "identity_url": "https://iaacouncil.com/",
         "identity_basis": "Official site explicitly names Indian American Advocacy Council and directly links x.com/IAACouncil. FX bio calls it voluntary community-driven group and explicitly not registered 501(c)(3)/tax-exempt. Do not call it registered charity. Quoted author Cloudwatch199 self-identifies Founder @iaacouncil and links same official site.",
         "statement_date": "2026-12-06",
-        "additional_sources": [
+        "additional_sources": [],
+        "archived_additional_sources": [
           {
             "label": "所引用的创办人 Sidharth 声援原帖",
             "url": "https://x.com/Cloudwatch199/status/2129463670703018440",
@@ -4781,14 +4791,15 @@
         "post_id": "2129718740275327236",
         "name": "Kenny Nguyen",
         "role": "越裔美国人 · 个人账号",
-        "summary": "Nguyen 在 12/6 帖中称，将于次日与全美越裔社区协会负责人召开 Zoom 会议，并计划派代表团赴纽约见政府官员，为梁及家属争取公正。Art Edwards 随后以越文公开支持这一计划。",
+        "summary": "Nguyen 在 12/6 帖中称，将于次日与全美越裔社区协会负责人召开 Zoom 会议，并计划派代表团赴纽约见政府官员，为梁及家属争取公正。",
         "source_kind": "x_post",
         "source_url": "https://x.com/mrnguyen007/status/2129718740275327236",
         "profile_url": "https://x.com/mrnguyen007",
         "identity_url": "https://x.com/mrnguyen007/status/2129727760730132820",
         "identity_basis": "Same author explicitly says “As a Vietnamese American doctor, father, & grandfather” in independently FX-verified 2129727760730132820. Vietnamese identity is self-described; medical credential is not independently verified and not used in role. No inference from name. Do not promote unproven motive claim in identity-source post.",
         "statement_date": "2026-12-06",
-        "additional_sources": [
+        "additional_sources": [],
+        "archived_additional_sources": [
           {
             "label": "Art Edwards：以越文支持越裔代表团计划",
             "url": "https://x.com/realArtEdwards/status/2129770340041839103",
