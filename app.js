@@ -50,7 +50,7 @@
       const link=new URL(url);
       if(link.protocol!=='https:')return false;
       if(page==='media')return true;
-      return ['gofundme.com','www.gofundme.com'].includes(link.hostname)||
+      return ['gofundme.com','www.gofundme.com','gofund.me'].includes(link.hostname)||
         (['x.com','www.x.com','twitter.com','www.twitter.com'].includes(link.hostname)&&/^\/[^/]+\/status\/\d+(?:\/|$)/.test(link.pathname));
     } catch {return false;}
   };

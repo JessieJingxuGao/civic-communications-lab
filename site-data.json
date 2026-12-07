@@ -2765,7 +2765,7 @@
         },
         {
           "label": "家属 GoFundMe 筹款",
-          "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
+          "url": "https://gofund.me/af64698d4"
         }
       ],
       "content_updated_at": "2026-12-07T15:48:33.147113Z",
@@ -3935,7 +3935,7 @@
             "title": "家属 GoFundMe 筹款启动",
             "detail": "表亲 Jiming Wu 发起募捐，帮助梁及直系亲属承担经济负担。",
             "source_key": "family",
-            "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+            "source_url": "https://gofund.me/af64698d4",
             "sort_date": "2026-12-01"
           },
           {
@@ -3999,7 +3999,7 @@
             "heading": "12/6 04:31 ET · 家属募款超过 335 万美元",
             "title": "家属募款超过 335 万美元",
             "detail": "GoFundMe 原页当时显示已筹得 $3,353,855，约 5.57 万笔捐款；善款用于家属生活、照护、医疗自付费用及赴美安排。",
-            "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+            "source_url": "https://gofund.me/af64698d4",
             "evidence_urls": [
               "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
             ],
@@ -4017,7 +4017,7 @@
             "heading": "12/6 19:44 ET · 募款已超400万美元",
             "title": "募款已超400万美元",
             "detail": "GoFundMe 原页此时显示已筹得 $4,212,467，约6.9万笔捐款，支持家属生活、照护及赴美安排。",
-            "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+            "source_url": "https://gofund.me/af64698d4",
             "evidence_urls": [
               "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
               "https://www.amny.com/news/gofundme-slain-chinese-chef-nearly-reaches-goal/"
@@ -4041,7 +4041,7 @@
             "additional_sources": [
               {
                 "label": "家属筹款",
-                "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
+                "url": "https://gofund.me/af64698d4"
               }
             ],
             "evidence_urls": [
@@ -5160,7 +5160,7 @@
     }
   },
   "sources": {
-    "family": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+    "family": "https://gofund.me/af64698d4",
     "abc": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
     "video": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
     "da": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
